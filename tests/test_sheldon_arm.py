@@ -197,6 +197,31 @@ def test_requests_go_to_gemini_with_our_thinking_level():
     assert backend._usage(resp(150)).output_tokens == 50  # already inside completion_tokens
 
 
+def test_vertex_backend_refreshes_its_token_and_names_the_model_as_vertex_does():
+    from ccagent.llm.sheldon_client import VERTEX_MODEL, _VertexBackend, vertex_base_url
+
+    class Creds:
+        valid, token, refreshed = False, None, 0
+
+        def refresh(self, _request):
+            self.refreshed += 1
+            self.valid, self.token = True, f"tok{self.refreshed}"
+
+    creds = Creds()
+    backend = _VertexBackend("cs224-test", credentials=creds)
+    assert str(backend.client.base_url).rstrip("/") == vertex_base_url("cs224-test")
+    assert vertex_base_url("p").endswith("/v1/projects/p/locations/global/endpoints/openapi")
+    assert backend.client.api_key == "tok1" and creds.refreshed == 1
+    assert backend._token() == "tok1" and creds.refreshed == 1  # still valid: no refresh
+    creds.valid = False
+    assert backend._token() == "tok2"  # expired: refreshed
+    req = SheldonLLM(model=MODEL, effort=EFFORT)._request("hi", "sys", MODEL, EFFORT, 100,
+                                                          True, True)
+    params = backend._params(req, None)
+    assert params["model"] == VERTEX_MODEL == f"google/{MODEL}"
+    assert params["reasoning_effort"] == "medium"
+
+
 def test_real_sheldon_client_is_gated():
     with pytest.raises(LLMNotAllowed):
         make_llm("real", allow_llm=False, env={"LLM_API_KEY": "k"})

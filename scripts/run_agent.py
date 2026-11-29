@@ -66,6 +66,10 @@ def main() -> None:
     parser.add_argument("--est-cost", type=float, default=3.0,
                         help="expected cost of one real run; a seed is skipped if it would "
                              "push logged spend past the budget")
+    parser.add_argument("--max-usd", type=float, default=6.0,
+                        help="stop a seed once it has cost this much (about 2.5x the estimate)")
+    parser.add_argument("--tier", choices=["standard", "flex"], default="standard",
+                        help="flex: Vertex's half-price tier, falling back to standard when busy")
     parser.add_argument("--overwrite", action="store_true",
                         help="rerun seeds whose outputs already exist (skipped by default)")
     add_llm_args(parser)
@@ -98,7 +102,7 @@ def main() -> None:
             continue
         client = FakeLLMClient(responder=top_k_responder) if args.client == "fake" \
             else get_client("real", allow_llm=args.allow_llm, run_id=f"{name}_seed{seed}",
-                            key=args.key)
+                            key=args.key, max_run_usd=args.max_usd, tier=args.tier)
         agent = build_agent(client, args.ablation, seed, args.target)
         log = run_selection(SimLab.from_files(), agent, seed=seed)
         predictions = agent.predict_heldout()  # after the last pick; genetics only

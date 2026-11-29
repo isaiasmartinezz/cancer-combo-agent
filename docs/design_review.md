@@ -222,8 +222,8 @@ famous-drug share; masking hides names, not identity (class and targets stay vis
 
 | Item | Choice | Status |
 |---|---|---|
-| Model | Gemini 4 Argon, thinking level medium, Gemini Interactions API (google-genai 3.3.0); same for every arm and SHELDON | [decided Nov 27; replaced Sonnet 5.5] |
-| Price | $2 / $10 per million input / output tokens until Nov 30, then doubled: every paid run must finish by Nov 30 | [plan] |
+| Model | Gemini 4 Hydrogen, thinking level medium, through Vertex AI (project cs224-487714, education credit), Interactions API (google-genai 3.3.0); same for every arm and SHELDON | [decided Nov 28; replaced Argon and Sonnet 5.5] |
+| Price | $1.50 / $7.50 per million input / output tokens on Vertex; no scheduled change listed | [fixed] |
 | Refusals | No server-side fallback on Gemini: a blocked or unfinished answer counts as a failed answer (retry, then BO's batch for select) and is reported | [fixed] |
 | Gate | Real calls need `--allow-llm` and `LLM_API_KEY` | [fixed] |
 | Spend cap | $30 per key, each with its own spend log (`--key 1`: LLM_API_KEY, runs/llm_spend.jsonl; `--key 2`: LLM_API_KEY_2, runs/llm_spend_key2.jsonl), checked before every call; a seed is skipped if a whole seed won't fit | [built Nov 27] |

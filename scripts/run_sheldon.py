@@ -22,7 +22,7 @@ import time
 from pathlib import Path
 
 from ccagent.llm import settings
-from ccagent.llm.guard import add_llm_args, spend_log
+from ccagent.llm.guard import add_llm_args, spend_log, uses_vertex
 from ccagent.llm.real import SpendLedger, rates
 from ccagent.llm.sheldon_client import BASE_URL, EFFORT, MODEL, PROVIDER, make_llm
 from ccagent.sheldon_arm import NAME, scripted_bo_responder
@@ -49,10 +49,10 @@ def build_config(seed: int, max_usd: float, rounds: int, literature: bool, out: 
     return cfg
 
 
-def usd(usage: dict) -> float:
+def usd(usage: dict, vertex: bool = False) -> float:
     """What the run cost at our list prices, never undercounted: cached input is charged at the
     full input rate, as for the agent (ccagent/llm/real.py)."""
-    inp, out = rates(MODEL)
+    inp, out = rates(MODEL, endpoint="vertex" if vertex else "gemini-api")
     prompt = sum(usage.get(k, 0) or 0 for k in
                  ("input_tokens", "cache_read_tokens", "cache_write_tokens"))
     return prompt * inp + (usage.get("output_tokens", 0) or 0) * out
@@ -84,6 +84,7 @@ def main() -> None:
         print(f"model {MODEL}, effort {EFFORT}; key {args.key} spent so far "
               f"${ledger.total():.2f} of ${ledger.budget_usd:.2f}", flush=True)
 
+    vertex = args.client == "real" and uses_vertex(args.key)  # after load_dotenv
     for seed in args.seeds:
         done = out / f"sheldon_joint_seed{seed}.csv"
         if done.exists() and not args.overwrite and not args.dry_run:
@@ -115,13 +116,13 @@ def main() -> None:
                            "cache_write_tokens")}
                 ledger.record({"run_id": f"sheldon_joint_seed{seed}", "step": "sheldon_total",
                                "model": MODEL, "calls": billed.calls, **tokens,
-                               "cost_usd": round(usd(tokens), 5),
+                               "cost_usd": round(usd(tokens, vertex), 5),
                                "sheldon_estimate_usd": round(billed.cost_usd, 5)})
         m = summary.get("metrics", {})
         print(f"seed {seed}: {summary.get('score', 0):.0f} strong in "
               f"{m.get('experiments_run', 0):.0f} experiments, "
               f"{summary.get('usage', {}).get('calls', 0)} model calls, "
-              f"${usd(summary.get('usage', {})):.2f}, {time.time() - started:.0f}s; "
+              f"${usd(summary.get('usage', {}), vertex):.2f}, {time.time() - started:.0f}s; "
               f"errors {summary.get('errors', 0)}", flush=True)
 
 

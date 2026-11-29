@@ -10,19 +10,20 @@ from pathlib import Path
 
 from ccagent.llm import settings
 
-# Cost of one seed before any real run (Nov 27 estimates), replaced by the measured mean once an
-# arm has finished seeds. Keys are run-id prefixes ("agent_real_<ablation>_joint", "sheldon_joint").
-ESTIMATE = {"agent_real_none_joint": 2.33, "agent_real_no_literature_joint": 1.82,
-            "agent_real_masked_names_joint": 2.33, "agent_real_no_critique_joint": 1.50,
-            "sheldon_joint": 9.00}
-# The proposed plan: (key, arm, seeds). Edit as decisions change.
-PLAN = [("1", "agent_real_none_joint", range(0, 5)),
-        ("1", "agent_real_no_literature_joint", range(0, 5)),
-        ("1", "agent_real_masked_names_joint", range(0, 5)),
-        ("1", "agent_real_no_critique_joint", range(0, 5)),
-        ("2", "agent_real_none_joint", range(5, 10)),
-        ("2", "agent_real_no_literature_joint", range(5, 10)),
-        ("2", "sheldon_joint", range(0, 2))]
+# Cost of one seed before it has run, replaced by the measured mean once an arm has finished
+# seeds. From the Nov 28 smoke run on Hydrogen, Vertex standard: rounds cost $0.16-0.24 and rise,
+# so about $6.50 per literature seed; the others scaled from the earlier ratios. SHELDON from
+# iteration 1's billed run scaled to Hydrogen. Keys are run-id prefixes.
+ESTIMATE = {"agent_real_none_joint": 6.50, "agent_real_no_literature_joint": 5.10,
+            "agent_real_masked_names_joint": 6.50, "agent_real_no_critique_joint": 4.20,
+            "sheldon_joint": 12.00}
+# The plan (Nov 28, option A): slot 1 is Isaias's education credit, slot 2 Ryan's if he has one.
+# SHELDON is required and comes before the ablations. Edit as decisions change.
+PLAN = [("1", "agent_real_none_joint", range(0, 3)),
+        ("1", "agent_real_no_literature_joint", range(0, 3)),
+        ("2", "sheldon_joint", range(0, 2)),
+        ("2", "agent_real_none_joint", range(3, 4)),
+        ("2", "agent_real_no_literature_joint", range(3, 4))]
 PRACTICE_SEEDS = 100  # seeds from 100 up are for tuning and short checks
 SEED = re.compile(r"^(?P<arm>.+)_seed(?P<seed>\d+)$")
 
@@ -42,13 +43,22 @@ def by_run(entries: list[dict]) -> dict[tuple[str, int], float]:
     return dict(out)
 
 
-def report(logs: dict[str, Path], cap: float = settings.BUDGET_USD, plan=PLAN) -> str:
+RUN_DIRS = (Path("runs/agent"), Path("runs/sheldon"))
+
+
+def finished(arm: str, seed: int, dirs=RUN_DIRS) -> bool:
+    """A seed is done once its run log exists (written last); a stopped seed only cost money."""
+    return any((d / f"{arm}_seed{seed}.csv").exists() for d in dirs)
+
+
+def report(logs: dict[str, Path], cap: float = settings.BUDGET_USD, plan=PLAN,
+           dirs=RUN_DIRS) -> str:
     runs = {key: by_run(read(path)) for key, path in logs.items()}
-    done = {(arm, seed) for r in runs.values() for arm, seed in r}
+    done = {(arm, seed) for r in runs.values() for arm, seed in r if finished(arm, seed, dirs)}
     per_arm = defaultdict(list)
     for r in runs.values():
         for (arm, seed), cost in r.items():
-            if seed < PRACTICE_SEEDS:  # short checks run on practice seeds; not a full seed
+            if seed < PRACTICE_SEEDS and (arm, seed) in done:  # full, finished seeds only
                 per_arm[arm].append(cost)
     rate = {arm: sum(c) / len(c) for arm, c in per_arm.items()}
     lines = []

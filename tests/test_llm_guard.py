@@ -23,7 +23,8 @@ def test_real_client_refused_without_key():
 def test_real_client_built_only_with_flag_and_key(monkeypatch):
     built = []
     monkeypatch.setattr(guard, "_build_real_client",
-                        lambda api_key, run_id="", key="1": built.append((api_key, key)) or key)
+                        lambda api_key, run_id="", key="1", max_run_usd=None, **kw:
+                        built.append((api_key, key)) or key)
     assert get_client("real", allow_llm=True, env={guard.API_KEY_ENV: "k"}) == "1"
     assert built == [("k", "1")]
 
@@ -31,7 +32,8 @@ def test_real_client_built_only_with_flag_and_key(monkeypatch):
 def test_each_key_has_its_own_variable_and_spend_log(monkeypatch):
     built = []
     monkeypatch.setattr(guard, "_build_real_client",
-                        lambda api_key, run_id="", key="1": built.append((api_key, key)))
+                        lambda api_key, run_id="", key="1", max_run_usd=None, **kw:
+                        built.append((api_key, key)))
     with pytest.raises(LLMNotAllowed, match="LLM_API_KEY_2"):  # key 1 set, key 2 not
         get_client("real", allow_llm=True, env={"LLM_API_KEY": "k1"}, key="2")
     get_client("real", allow_llm=True, env={"LLM_API_KEY_2": "k2"}, key="2")
@@ -46,7 +48,8 @@ def test_the_real_client_gets_its_keys_ledger(monkeypatch):
     captured = {}
 
     class Stub:
-        def __init__(self, api_key, run_id="", ledger=None):
+        def __init__(self, api_key, run_id="", ledger=None, max_run_usd=None,
+                     vertex_project=None, tier="standard"):
             captured["ledger"] = ledger
 
     monkeypatch.setattr(real, "RealClient", Stub)
@@ -79,3 +82,17 @@ def test_fake_client_never_invents_a_reply():
 def test_network_is_blocked_in_tests():
     with pytest.raises(RuntimeError):
         socket.create_connection(("example.com", 80))
+
+
+def test_a_vertex_project_is_used_instead_of_an_api_key(monkeypatch):
+    built = []
+    monkeypatch.setattr(guard, "_build_real_client",
+                        lambda api_key, run_id="", key="1", max_run_usd=None,
+                        vertex_project=None, **kw: built.append((api_key, key, vertex_project)))
+    get_client("real", allow_llm=True, env={"LLM_VERTEX_PROJECT": "proj", "LLM_API_KEY": "k"})
+    get_client("real", allow_llm=True, env={"LLM_VERTEX_PROJECT_2": "proj2"}, key="2")
+    assert built == [(None, "1", "proj"), (None, "2", "proj2")]
+    with pytest.raises(LLMNotAllowed, match="LLM_VERTEX_PROJECT or LLM_API_KEY"):
+        get_client("real", allow_llm=True, env={})
+    with pytest.raises(LLMNotAllowed):  # a project alone is not enough without the flag
+        get_client("real", allow_llm=False, env={"LLM_VERTEX_PROJECT": "proj"})
