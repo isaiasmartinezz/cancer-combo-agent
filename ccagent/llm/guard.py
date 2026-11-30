@@ -56,11 +56,14 @@ def add_llm_args(parser: argparse.ArgumentParser) -> None:
 
 def _build_real_client(api_key: str | None, run_id: str = "", key: str = "1",
                        max_run_usd: float | None = None,
-                       vertex_project: str | None = None, tier: str = "standard") -> LLMClient:
+                       vertex_project: str | None = None, tier: str = "standard",
+                       budget_usd: float | None = None) -> LLMClient:
     # Kept separate so tests can prove the gate without building a client.
     from ccagent.llm.real import RealClient, SpendLedger
 
-    return RealClient(api_key, run_id=run_id, ledger=SpendLedger(spend_log(key)),
+    ledger = SpendLedger(spend_log(key)) if budget_usd is None else \
+        SpendLedger(spend_log(key), budget_usd=budget_usd)
+    return RealClient(api_key, run_id=run_id, ledger=ledger,
                       max_run_usd=max_run_usd, vertex_project=vertex_project, tier=tier)
 
 
@@ -72,6 +75,7 @@ def get_client(
     key: str = "1",
     max_run_usd: float | None = None,
     tier: str = "standard",
+    budget_usd: float | None = None,
 ) -> LLMClient:
     """Return the fake client by default; the real one only if explicitly allowed."""
     if mode == "fake":
@@ -85,8 +89,9 @@ def get_client(
     project = env.get(project_name, "")
     if project:  # Vertex AI, signed in with the machine's Google login
         return _build_real_client(None, run_id, key, max_run_usd, vertex_project=project,
-                                  tier=tier)
+                                  tier=tier, budget_usd=budget_usd)
     api_key = env.get(name, "")
     if not api_key:
         raise LLMNotAllowed(f"real model calls need {project_name} or {name} to be set")
-    return _build_real_client(api_key, run_id, key, max_run_usd, tier=tier)
+    return _build_real_client(api_key, run_id, key, max_run_usd, tier=tier,
+                              budget_usd=budget_usd)

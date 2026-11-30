@@ -45,6 +45,10 @@ SCHEMAS = {
         "level": {"type": "string", "enum": list(LEVELS)}, "reason": _STR})}}),
     "predict_heldout": _obj({"predictions": {"type": "array", "items": _obj({
         "hypothesis_id": _STR, "predicted_responders": _STRS, "reason": _STR})}}),
+    # SHELDON's final hypotheses restated in the agent's format (ccagent/sheldon_heldout.py)
+    "restate_sheldon": _obj({"items": {"type": "array", "items": _obj({
+        "source_id": _STR, "drugs": _STRS, "statement": _STR, "predicted_responders": _STRS,
+        "responder_feature": _STR})}}),
 }
 
 

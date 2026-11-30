@@ -90,6 +90,24 @@ an empty list is right when no line fits. One prediction per hypothesis:
 "one sentence"}}]}}"""
 
 
+# SHELDON keeps free-text hypotheses; this restates its final ones in the agent's format so the
+# held-out step above can run on them unchanged (ccagent/sheldon_heldout.py). A restatement,
+# not new reasoning: code checks every drug and line it names against the source text.
+RESTATE_SHELDON = """Below are the final hypotheses of another experiment-selection system, in \
+its own words. Restate them in this lab's hypothesis format without adding anything: use only \
+the text, not your own knowledge. For each drug pair a hypothesis predicts will score high, \
+give one item:
+- "source_id": the hypothesis it comes from
+- "drugs": the two drug IDs, written exactly as in the text
+- "statement": one sentence giving the mechanism the text states for that pair
+- "predicted_responders": the cell lines the text says respond to that pair, at most \
+{max_responders}
+- "responder_feature": the genetic or tissue feature the text says the responders share, in a \
+few words; "" if the text names none
+Leave out pairs the text mentions only as comparisons, failures, or lines that resist. Answer \
+as {{"items": [...]}}."""
+
+
 # Shown with the literature only (the no-literature arm's prompts are unchanged). In iteration 1,
 # hypotheses with literature named famous drugs 63% of the time, against 36% without it.
 READING_NOTE = """How to read the literature: how much has been published about a drug \
