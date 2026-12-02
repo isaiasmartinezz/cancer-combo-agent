@@ -9,6 +9,8 @@ removes SHELDON's web search, web fetch and shell). Money: each seed's SHELDON c
 the smaller of --max-usd and what the key's budget has left, and the spend is written to that
 key's spend log (settings.KEYS; --key 2 uses LLM_API_KEY_2) at our list prices, so its $30 cap
 counts it. A seed whose run log already exists is skipped unless --overwrite is given.
+--budget-usd raises the key's total cap for this script only (Dec 1, at Isaias's go-ahead to pay
+past the credit).
 
 Writes runs/sheldon/sheldon_joint_seed<N>.csv (run log); SHELDON's own run folders, traces and
 model-call cache go under runs/sheldon/.
@@ -72,11 +74,15 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="print the config and stop")
     parser.add_argument("--overwrite", action="store_true",
                         help="rerun seeds whose run log already exists (skipped by default)")
+    parser.add_argument("--budget-usd", type=float, default=None,
+                        help="one-off override of the key's total cap (settings.BUDGET_USD); "
+                             "only with the account holder's go-ahead")
     add_llm_args(parser)
     args = parser.parse_args()
     out = Path(args.out)
     os.environ["SHELDON_RUNS"] = str(out / "sheldon_runs")
-    ledger = SpendLedger(spend_log(args.key))
+    ledger = SpendLedger(spend_log(args.key)) if args.budget_usd is None else \
+        SpendLedger(spend_log(args.key), budget_usd=args.budget_usd)
     if args.client == "real":
         from dotenv import load_dotenv
 
