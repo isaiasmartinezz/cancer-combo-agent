@@ -1,0 +1,22 @@
+{
+  "id": "r473",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09847",
+      "E05523",
+      "E02944",
+      "E02593",
+      "E03495",
+      "E16889",
+      "E04487",
+      "E11521",
+      "E11514",
+      "E09886"
+    ],
+    "reason": "Benchmark AZD1775+MITOMYCINE specificity and AZD1775+kinase/BEZ-235 claims across h19 contrast lines (NCIH2122, OVCAR3, A375, MSTO, HCT116)."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

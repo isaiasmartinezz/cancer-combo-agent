@@ -1,0 +1,22 @@
+{
+  "id": "r105",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13351",
+      "E13369",
+      "E13353",
+      "E13362",
+      "E13634",
+      "E13673",
+      "E21395",
+      "E11840",
+      "E13400",
+      "E08915"
+    ],
+    "reason": "Test GELDANAMYCIN+PACLITAXEL in remaining shortlisted lineages (including LNCAP and SW-620 named in h1) alongside OV90 matched microtubule-destabilizer and non-chaperone comparators."
+  },
+  "summary": "not on the latest shortlist: ['E08915', 'E11840', 'E13351', 'E13353', 'E13362']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

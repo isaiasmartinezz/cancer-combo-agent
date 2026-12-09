@@ -1,0 +1,22 @@
+{
+  "id": "r496",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E11521",
+      "E11535",
+      "E11508",
+      "E02944",
+      "E02593",
+      "E10744",
+      "E17257",
+      "E09844",
+      "E09858",
+      "E09852"
+    ],
+    "reason": "Benchmark AKT (MK-2206) vs PI3K/mTOR (BEZ-235) and alternative high-scoring partners (ERLOTINIB, AZD1775, DINACICLIB+MITOMYCINE) across NCIH2122, MSTO, SKMES1, A427, and OVCAR3 to test h18 pathway specificity and lung/mesothelial ceiling claims."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "r438",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E10562",
+      "E12181",
+      "E12200",
+      "E22711",
+      "E04381",
+      "E04400",
+      "E05161",
+      "E00052"
+    ],
+    "reason": "Test all four remaining ZOLINZA pairs on the shortlist (DINACICLIB+ZOLINZA in SW837, ERLOTINIB+ZOLINZA in LNCAP and SW837, VINORELBINE+ZOLINZA in LNCAP) plus key LNCAP/SW837 AZD1775, BEZ-235, and DOXORUBICIN/BORTEZOMIB comparators to probe h18 boundaries and peak synergy."
+  },
+  "summary": "8 results (8 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nDINACICLIB,ZOLINZA,SW837,-6.018,67.611\nERLOTINIB,ZOLINZA,LNCAP,6.256,80.788\nERLOTINIB,ZOLINZA,SW837,10.229,71.28\nVINORELBINE,ZOLINZA,LNCAP,11.102,83.726\nBEZ-235,MK-5108,LNCAP,-41.134,23.955\nBEZ-235,MK-5108,SW837,-38.092,58.228\nBORTEZOMIB,DOXORUBICIN,LNCAP,-0.012,77.65\n5-FU,AZD1775,LNCAP,-0.043,72.895\n",
+  "ok": true,
+  "evidence": []
+}

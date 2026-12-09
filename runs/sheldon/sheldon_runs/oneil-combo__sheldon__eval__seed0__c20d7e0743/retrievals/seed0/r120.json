@@ -1,0 +1,22 @@
+{
+  "id": "r120",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04626",
+      "E04634",
+      "E04275",
+      "E04435",
+      "E04429",
+      "E04442",
+      "E04411",
+      "E02286",
+      "E02294",
+      "E02290"
+    ],
+    "reason": "Test BEZ-235+PD325901 head-to-head against BEZ-235+MK-8669 in OVCAR3 (PI3K-altered) and SW837 (KRAS-mutant), plus BEZ-235+MK-2206 (OVCAR3), BEZ-235+MK-8669 (SK-OV-3, OCUBM, UWB1289, CAOV3), and AZD1775+BEZ-235 comparators."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

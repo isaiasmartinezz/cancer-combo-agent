@@ -1,0 +1,8 @@
+{
+  "id": "r31",
+  "tool": "results_so_far",
+  "arguments": {},
+  "summary": "10 experiments run so far.\nHighest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nBEZ-235,GELDANAMYCIN,DLD1,3.831,67.283,0.523\nABT-888,BEZ-235,T-47D,-0.675,51.545,0.26\n5-FU,LAPATINIB,OVCAR3,2.961,33.596,-0.137\nBORTEZOMIB,VINBLASTINE,EFM192B,-7.836,54.963,-0.188\nMK-4541,TOPOTECAN,CAOV3,-11.167,86.463,-0.437\nMK-5108,MRK-003,OVCAR3,5.901,26.012,-0.567\nERLOTINIB,MK-4827,T-47D,0.031,28.59,-0.712\nL778123,MK-4541,DLD1,4.156,25.163,-1.081\n\nLowest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nERLOTINIB,MK-4827,T-47D,0.031,28.59,-0.712\nL778123,MK-4541,DLD1,4.156,25.163,-1.081\nABT-888,MK-5108,SW837,0.993,6.219,-1.355\nCYCLOPHOSPHAMIDE,DINACICLIB,MDAMB436,-40.957,36.585,-2.662\n\nTested pairs involving shortlisted drugs (pct_in_line: rank within the cell line, 1 = best):\ndrug_a,drug_b,lines_tested,mean_pct_in_line,best_line\nABT-888,BEZ-235,1,1.0,T-47D\nBEZ-235,GELDANAMYCIN,1,1.0,DLD1\nCYCLOPHOSPHAMIDE,DINACICLIB,1,1.0,MDAMB436\n",
+  "ok": true,
+  "evidence": []
+}

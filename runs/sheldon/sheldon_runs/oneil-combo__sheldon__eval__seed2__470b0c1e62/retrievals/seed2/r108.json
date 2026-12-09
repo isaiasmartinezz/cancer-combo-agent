@@ -1,0 +1,19 @@
+{
+  "id": "r108",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "UACC62",
+      "OV90",
+      "DLD1",
+      "NCIH1650",
+      "EFM192B",
+      "COLO320DM",
+      "ES2",
+      "SKMES1"
+    ]
+  },
+  "summary": "UACC62: Melanoma; MSI: MSS; driver mutations: TRRAP S722F, BRAF V600E, PTEN P248fs*5; amplified drug targets: none\nOV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nNCIH1650: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: EGFR E746_A750delELREA; amplified drug targets: EGFR, SRC, TOP1\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nCOLO320DM: genetics unknown (no confident Cell Model Passports match)\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

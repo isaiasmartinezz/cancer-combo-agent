@@ -1,0 +1,19 @@
+{
+  "id": "r44",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04621",
+      "E17179",
+      "E17160",
+      "E17176",
+      "E17169",
+      "E01911",
+      "E21528"
+    ],
+    "reason": "Test BEZ-235+PD325901 in KRAS-mutant NCIH2122 (h2) alongside top shortlist PD325901/ZOLINZA pairs across MAPK/PI3K-altered and WT lines for comparison and shortlist updating."
+  },
+  "summary": "not on the latest shortlist: ['E01911', 'E04621', 'E17160', 'E17169', 'E17176']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

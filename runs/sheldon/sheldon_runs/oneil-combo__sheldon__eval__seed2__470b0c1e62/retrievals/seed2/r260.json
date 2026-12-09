@@ -1,0 +1,22 @@
+{
+  "id": "r260",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03636",
+      "E03644",
+      "E04240",
+      "E04243",
+      "E04235",
+      "E04230",
+      "E08101",
+      "E08099",
+      "E08103",
+      "E08098"
+    ],
+    "reason": "Benchmark h13's comparator BEZ-235 + BORTEZOMIB in HCT116 and NCI-H460 and test BEZ-235 or DASATINIB with MITOMYCINE across ovarian (SK-OV-3, OV90, PA1), colorectal (SW-620, RKO), and lung (NCIH1650, SKMES1) lines named in h13."
+  },
+  "summary": "10 results (129 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,BORTEZOMIB,HCT116,-2.052,64.424\nBEZ-235,BORTEZOMIB,NCI-H460,5.57,86.396\nBEZ-235,MITOMYCINE,SK-OV-3,6.076,72.043\nBEZ-235,MITOMYCINE,SW-620,7.122,73.367\nBEZ-235,MITOMYCINE,OV90,3.492,61.081\nBEZ-235,MITOMYCINE,NCIH1650,5.687,62.455\nDASATINIB,MITOMYCINE,SK-OV-3,5.582,68.562\nDASATINIB,MITOMYCINE,RKO,3.356,47.302\nDASATINIB,MITOMYCINE,SKMES1,-0.939,72.465\nDASATINIB,MITOMYCINE,PA1,12.702,90.596\n",
+  "ok": true,
+  "evidence": []
+}

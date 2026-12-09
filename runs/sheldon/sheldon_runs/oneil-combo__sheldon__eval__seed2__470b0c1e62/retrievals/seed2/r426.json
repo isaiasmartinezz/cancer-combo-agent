@@ -1,0 +1,16 @@
+{
+  "id": "r426",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "A427",
+      "OV90",
+      "ES2",
+      "SW-620",
+      "DLD1"
+    ]
+  },
+  "summary": "A427: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12D; amplified drug targets: PIK3CA\nOV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown",
+  "ok": true,
+  "evidence": []
+}

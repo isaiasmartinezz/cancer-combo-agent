@@ -1,0 +1,22 @@
+{
+  "id": "r268",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03775",
+      "E03763",
+      "E04090",
+      "E04056",
+      "E04075",
+      "E04073",
+      "E04699",
+      "E08543",
+      "E04229",
+      "E04894"
+    ],
+    "reason": "Test h13 BEZ-235+DASATINIB in SW-620 and NCIH2122, test h11 BEZ-235+L778123 across BRAF melanoma (UACC62, A2058) vs KRAS NSCLC (NCIH2122, NCI-H460) plus SORAFENIB comparators, and benchmark against BEZ-235+MITOMYCINE/VINORELBINE."
+  },
+  "summary": "10 results (109 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DASATINIB,SW-620,-11.554,63.69\nBEZ-235,DASATINIB,NCIH2122,-39.092,57.131\nBEZ-235,L778123,UACC62,1.074,62.306\nBEZ-235,L778123,A2058,11.443,69.976\nBEZ-235,L778123,NCIH2122,13.735,76.718\nBEZ-235,L778123,NCI-H460,11.816,67.871\nBEZ-235,SORAFENIB,NCIH2122,-3.746,68.379\nDASATINIB,SORAFENIB,A375,11.317,86.743\nBEZ-235,MITOMYCINE,NCI-H460,6.957,79.536\nBEZ-235,VINORELBINE,NCIH2122,-0.008,72.824\n",
+  "ok": true,
+  "evidence": []
+}

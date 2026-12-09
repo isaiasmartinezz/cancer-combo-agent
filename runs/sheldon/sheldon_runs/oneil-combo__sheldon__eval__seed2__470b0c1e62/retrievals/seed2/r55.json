@@ -1,0 +1,22 @@
+{
+  "id": "r55",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17396",
+      "E18956",
+      "E05618",
+      "E13106",
+      "E19032",
+      "E19041",
+      "E19049",
+      "E19048",
+      "E19045",
+      "E19047"
+    ],
+    "reason": "Sample MK-2206 + MK-4827 and diverse MK-4827 combinations across tissues and genetic backgrounds to calibrate the statistical model and unlock PI3K/AKT + MEK pairs on the shortlist."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

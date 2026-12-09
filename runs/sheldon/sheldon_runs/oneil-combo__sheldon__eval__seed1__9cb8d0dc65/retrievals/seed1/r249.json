@@ -1,0 +1,11 @@
+{
+  "id": "r249",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DEXAMETHASONE",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DEXAMETHASONE + ZOLINZA: together\n\n[PMID:22507794] (2012) Novel therapeutics in multiple myeloma.\n...Pomalidomide when used with dexamethasone has activity in 30-60% of patients depending on disease stage. Carfilzomib is an irreversible proteasome inhibitor with favorable toxicity profile (minimal neuropathy) and response rates of 17-54% depending on the disease stage treated. Novel targets are also being explored. Histone deacetylase inhibitors such as vorinostat and panobinostat are in phase II testing although results from a randomized trial combining vorinostat with bortezomib were disappointing. Other small molecules or monoclonal antibodies with novel targets such as kinase inhibitors(AKT, CDK5) and cell surface receptors (e.g. elotuzumab) are undergoing active investigation.\n\n[PMID:41692013] (2026) Bortezomib and vorinostat in combination with mitoxantrone, dexamethasone, and pegasparaginase during induction and reinduction for infants with acute lymphoblastic leukaemia: a multicentre single-arm phase 1/2 study.\n...Four patients had treatment-related deaths, all infectious events (parainfluenza [n=1; during induction], cytomegalovirus [n=2; one in consolidation and one in maintenance], and Aspergillus fumigatus [n=1; in maintenance]). Adverse events during induction and reinduction were consistent with those reported in previous infant acute lymphoblastic leukaemia studies. Infections remain a substantial cause of morbidity and mortality in this immunocompromised patient population and extended beyond the induction and reinduction chemotherapy phases. American Lebanese Syrian Associated Charities, Gateway for Cancer Research, Lucile Packard Foundation for Children's Health, National Institutes of Health.",
+  "ok": true,
+  "evidence": []
+}

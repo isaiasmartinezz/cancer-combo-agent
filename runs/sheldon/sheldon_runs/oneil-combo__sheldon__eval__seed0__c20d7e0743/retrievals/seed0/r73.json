@@ -1,0 +1,22 @@
+{
+  "id": "r73",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04407",
+      "E04441",
+      "E04424",
+      "E04416",
+      "E04433",
+      "E04410",
+      "E04430",
+      "E04409",
+      "E04439",
+      "E04435"
+    ],
+    "reason": "Test h1 comparator BEZ-235 + MK-8669 across all 7 co-altered KRAS/BRAF+PI3K/PTEN lines named in h1 (A2058, UACC62, NCI-H460, HCT116, RKO, A427, OV90) plus single-pathway controls (A375 BRAF-only, SW837 KRAS-only, SK-OV-3 PIK3CA-only)."
+  },
+  "summary": "not on the latest shortlist: ['E04409', 'E04430']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

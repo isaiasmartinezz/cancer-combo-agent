@@ -1,0 +1,885 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H3",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 combined with GELDANAMYCIN will achieve high joint scores in untested PIK3CA-altered cell lines, extending the activity already observed in PIK3CA-mutant NCI-H460 (joint 0.125).",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H5",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 combined with GELDANAMYCIN will achieve high joint scores in ERBB2-amplified cell lines.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H7",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 achieves high joint scores broadly across cell lines regardless of PI3K/AKT/mTOR alteration status, including top scores in PI3K/AKT/mTOR-wild-type lines (NCIH2122, MSTO) as well as PI3K-altered lines (T-47D, OVCAR3, OCUBM).",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H11",
+   "drugs": [
+    "BEZ-235",
+    "MRK-003"
+   ],
+   "statement": "BEZ-235 combined with MRK-003 will achieve high joint scores in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H15",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "statement": "BEZ-235 combined with DINACICLIB will achieve high joint scores in KRAS-mutant cell lines by co-targeting PI3K/mTOR survival signaling and CDK-driven cell-cycle progression.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H16",
+   "drugs": [
+    "BEZ-235",
+    "METHOTREXATE"
+   ],
+   "statement": "BEZ-235 combined with METHOTREXATE will achieve high joint scores in KRAS-mutant cell lines by pairing PI3K/mTOR blockade with DHFR-mediated nucleotide depletion.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H17",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 has achieved high joint scores in PIK3R1-mutant OVCAR3 (0.981) and LNCAP (0.746) and is predicted to score high in untested PIK3R1-mutant MDAMB436, though higher scores occur in PIK3R1-wildtype lines such as MSTO (1.485), NCIH2122 (1.387), and T-47D (1.184).",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a reported PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H18",
+   "drugs": [
+    "MK-8669",
+    "PACLITAXEL"
+   ],
+   "statement": "MK-8669 combined with PACLITAXEL will achieve high joint scores in ovarian carcinoma cell lines by pairing mTOR inhibition with taxane-induced mitotic arrest.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "Both A2780 and UWB1289+BRCA1 are ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H19",
+   "drugs": [
+    "BEZ-235",
+    "LAPATINIB"
+   ],
+   "statement": "BEZ-235 combined with LAPATINIB can achieve high joint scores in select cell lines such as NCIH2122 (0.808) independent of ERBB2 amplification, while its activity in ERBB2-amplified lines like OCUBM and SK-OV-3 requires confirmation given mixed results across 8 tests.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H20",
+   "drugs": [
+    "LAPATINIB",
+    "MK-8669"
+   ],
+   "statement": "LAPATINIB combined with MK-8669 will achieve high joint scores in breast carcinoma cell lines such as OCUBM and T-47D.",
+   "responder_feature": "breast tissue",
+   "status": "open",
+   "predicted_responders": [
+    "KPL1",
+    "ZR751"
+   ],
+   "reason": "Both KPL1 and ZR751 are breast carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H27",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "AZD1775 combined with BEZ-235 will achieve high joint scores in cell lines harboring TP53 missense mutations by pairing G2/M checkpoint abrogation with PI3K/mTOR inhibition.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) each harbor a TP53 missense mutation."
+  },
+  {
+   "hypothesis_id": "H30",
+   "drugs": [
+    "BEZ-235",
+    "MK-4827"
+   ],
+   "statement": "BEZ-235 combined with MK-4827 will achieve high joint scores in ATM-mutant cell lines by compounding homologous recombination repair defects with PARP inhibition.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a reported ATM mutation."
+  },
+  {
+   "hypothesis_id": "H31",
+   "drugs": [
+    "AZD1775",
+    "MK-8669"
+   ],
+   "statement": "AZD1775 combined with MK-8669 will achieve high joint scores in cell lines harboring TP53 missense mutations by pairing WEE1 G2/M checkpoint abrogation with mTOR inhibition.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) each carry a TP53 missense mutation."
+  },
+  {
+   "hypothesis_id": "H34",
+   "drugs": [
+    "BORTEZOMIB",
+    "MK-8669"
+   ],
+   "statement": "BORTEZOMIB combined with MK-8669 will achieve high joint scores in cell lines with PIK3CA mutation or amplification by combining mTOR blockade with proteasome-inhibition-induced proteotoxic stress.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "refuted",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H36",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "statement": "BEZ-235 combined with DASATINIB will achieve high joint scores in the remaining untested breast carcinoma cell lines (EFM192B, MDAMB436, OCUBM), consistent with T-47D being its best line across 7 tested cell lines while non-breast line NCIH2122 scored poorly.",
+   "responder_feature": "breast tissue",
+   "status": "open",
+   "predicted_responders": [
+    "KPL1",
+    "ZR751"
+   ],
+   "reason": "Both KPL1 and ZR751 are breast carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H40",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "statement": "BEZ-235 combined with DASATINIB will achieve higher joint scores in PIK3CA-mutant or PIK3CA-amplified cell lines than its 0.454 overall score across 7 tested lines by pairing PI3K/mTOR blockade with SRC/RTK feedback inhibition.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H44",
+   "drugs": [
+    "BORTEZOMIB",
+    "MK-8669"
+   ],
+   "statement": "BORTEZOMIB combined with MK-8669 will achieve high joint scores in KRAS-mutant cell lines such as A427, NCI-H460, and NCIH2122 by pairing proteasome inhibition with mTOR blockade.",
+   "responder_feature": "KRAS mutation",
+   "status": "refuted",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H47",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 combined with BORTEZOMIB will achieve high joint scores in PIK3CA-mutant cell lines such as OCUBM by combining PI3K/mTOR suppression with proteasome inhibition.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (E365K) and HT29 (P449T) are the untested lines with PIK3CA mutations."
+  },
+  {
+   "hypothesis_id": "H51",
+   "drugs": [
+    "BEZ-235",
+    "PACLITAXEL"
+   ],
+   "statement": "BEZ-235 combined with PACLITAXEL will achieve high joint scores in cell lines with PIK3CA mutation or amplification, including shortlist lines OCUBM and UWB1289, by pairing PI3K/mTOR blockade with taxane-induced mitotic arrest.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H52",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 combined with DOXORUBICIN will achieve high joint scores in PTEN-mutant cell lines such as shortlist line A2058 by suppressing PI3K/AKT survival signaling during topoisomerase II-induced DNA damage.",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested line with a PTEN mutation (L108R)."
+  },
+  {
+   "hypothesis_id": "H53",
+   "drugs": [
+    "METFORMIN",
+    "MK-8669"
+   ],
+   "statement": "METFORMIN combined with MK-8669 will achieve high joint scores in STK11-mutant lung carcinoma cell lines NCI-H460 and NCIH2122 by combining mitochondrial complex I inhibition with direct mTOR blockade.",
+   "responder_feature": "STK11 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested line with an STK11 mutation (W332*)."
+  },
+  {
+   "hypothesis_id": "H54",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "statement": "BEZ-235 combined with MK-8776 will achieve high joint scores in PIK3CA-altered cell lines such as shortlist line T-47D by pairing dual PI3K/mTOR inhibition with CHK1 checkpoint abrogation.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H59",
+   "drugs": [
+    "AZD1775",
+    "MK-8669"
+   ],
+   "statement": "AZD1775 combined with MK-8669 will achieve high joint scores in TP53-missense-mutant cell lines such as NCIH2122 by combining WEE1-mediated G2/M checkpoint abrogation with mTOR inhibition.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) each carry a TP53 missense mutation."
+  },
+  {
+   "hypothesis_id": "H61",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 combined with PD325901 will achieve high joint scores in KRAS-mutant cell lines by simultaneously blocking PI3K/mTOR and MEK1/2 effector pathways downstream of mutant KRAS.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H65",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 combined with ERLOTINIB achieves high joint scores across tested lines (0.77 mean percentile across 9 lines) and may be active in EGFR-altered lines (NCIH1650, SW-620), though its top observed response is in EGFR-wild-type NCIH2122.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H66",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 combined with SORAFENIB will achieve high joint scores in BRAF V600E-mutant cell lines by concurrently inhibiting RAF/MAPK signaling and parallel PI3K/mTOR survival pathways.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "Both HT29 and RPMI7951 harbor the BRAF V600E mutation."
+  },
+  {
+   "hypothesis_id": "H67",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 combined with SORAFENIB will achieve high joint scores in BRAF V600E-mutant cell lines by simultaneously inhibiting BRAF-driven MAPK signaling and compensatory PI3K/mTOR survival signaling.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "Both HT29 and RPMI7951 carry the BRAF V600E mutation."
+  },
+  {
+   "hypothesis_id": "H68",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 combined with MK-2206 has achieved a 0.64 mean within-line percentile across 8 tested lines, with its highest score (0.979) in PIK3CA-wildtype NCIH2122, and may also show activity in PIK3CA-mutant lines via PI3K/AKT/mTOR blockade.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (E365K) and HT29 (P449T) are the untested lines carrying PIK3CA mutations."
+  },
+  {
+   "hypothesis_id": "H70",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 combined with GEMCITABINE will achieve high joint scores in KRAS-mutant cell lines by impairing PI3K/mTOR-mediated DNA replication stress tolerance during gemcitabine-induced nucleotide depletion.",
+   "responder_feature": "KRAS mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H72",
+   "drugs": [
+    "5-FU",
+    "BEZ-235"
+   ],
+   "statement": "5-FU combined with BEZ-235 will achieve high joint scores in KRAS-mutant cell lines by impairing PI3K/mTOR-mediated replication stress tolerance during thymidylate synthase inhibition.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H74",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 combined with PD325901 will achieve high joint scores in BRAF-mutant cell lines by simultaneously blocking hyperactive MAPK signaling and compensatory PI3K/mTOR pathway activation.",
+   "responder_feature": "BRAF mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E, while SKMEL30 carries BRAF D287H and E275K."
+  },
+  {
+   "hypothesis_id": "H80",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 combined with MITOMYCINE will achieve high joint scores in cell lines with PIK3CA mutation or amplification by suppressing PI3K/mTOR-mediated survival and DNA-damage recovery.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H81",
+   "drugs": [
+    "BEZ-235",
+    "MK-4541"
+   ],
+   "statement": "BEZ-235 combined with MK-4541 will achieve high joint scores in prostate carcinoma cell lines by co-targeting androgen receptor signaling and reciprocal PI3K/mTOR pathway activation.",
+   "responder_feature": "prostate tissue",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines are prostate carcinoma lines."
+  },
+  {
+   "hypothesis_id": "H82",
+   "drugs": [
+    "PACLITAXEL",
+    "SORAFENIB"
+   ],
+   "statement": "PACLITAXEL combined with SORAFENIB will achieve high joint scores in KRAS-mutant cell lines by pairing RAF-pathway inhibition with microtubule stabilization to trigger mitotic arrest.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H87",
+   "drugs": [
+    "BEZ-235",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "BEZ-235 combined with TEMOZOLOMIDE will achieve high joint scores in KRAS-mutant cell lines by suppressing PI3K/mTOR survival signaling during DNA alkylation damage.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H88",
+   "drugs": [
+    "AZD1775",
+    "PACLITAXEL"
+   ],
+   "statement": "AZD1775 combined with PACLITAXEL will achieve high joint scores in cell lines with KRAS and TP53 co-mutation by forcing premature mitotic catastrophe during taxane-induced mitotic arrest.",
+   "responder_feature": "KRAS and TP53 co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested line with both KRAS (G12C) and TP53 (M246I) mutations."
+  },
+  {
+   "hypothesis_id": "H90",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 combined with MK-2206 achieves moderate overall activity and remains untested in AKT2-amplified cell lines (OV90, OVCAR3), with its cited activity in NCIH2122 occurring independently of AKT2 amplification.",
+   "responder_feature": "AKT2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have AKT2 amplification."
+  },
+  {
+   "hypothesis_id": "H94",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 combined with BEZ-235 will achieve high joint scores in ATM-mutant cell lines by pairing impaired DNA double-strand break repair with PI3K/mTOR-mediated suppression of homologous recombination.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a reported ATM mutation."
+  },
+  {
+   "hypothesis_id": "H95",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "statement": "BEZ-235 combined with L778123 will achieve high joint scores in KRAS-mutant cell lines by concurrently blocking RAS-family prenylation and downstream PI3K/mTOR survival signaling.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H97",
+   "drugs": [
+    "MK-2206",
+    "MK-8669"
+   ],
+   "statement": "MK-2206 combined with MK-8669 will achieve high joint scores in cell lines with PIK3CA mutation or amplification by blocking AKT and mTOR downstream of hyperactive PI3K signaling, though response can also occur without PIK3CA alteration as seen in MSTO.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H100",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 combined with BEZ-235 will achieve high joint scores in KRAS-mutant cell lines by impairing PI3K/mTOR-mediated DNA damage repair during PARP inhibition.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H102",
+   "drugs": [
+    "LAPATINIB",
+    "PACLITAXEL"
+   ],
+   "statement": "LAPATINIB combined with PACLITAXEL will achieve high joint scores in cell lines with ERBB2 amplification by blocking HER2/EGFR survival signaling during mitotic arrest.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H103",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 combined with SORAFENIB will achieve high joint scores in BRAF-mutant cell lines by simultaneously inhibiting RAF/MAPK and PI3K/mTOR survival pathways.",
+   "responder_feature": "BRAF mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E, and SKMEL30 harbors BRAF D287H and E275K."
+  },
+  {
+   "hypothesis_id": "H104",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "statement": "BEZ-235 combined with DINACICLIB will achieve high joint scores in cell lines with MTOR or AKT2 amplification by coupling PI3K/mTOR pathway suppression with CDK1/2/5/9-mediated cell-cycle and transcriptional arrest.",
+   "responder_feature": "MTOR or AKT2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have MTOR or AKT2 amplification."
+  },
+  {
+   "hypothesis_id": "H109",
+   "drugs": [
+    "BEZ-235",
+    "LAPATINIB"
+   ],
+   "statement": "BEZ-235 combined with LAPATINIB will achieve high joint scores in ERBB2-amplified cell lines (OCUBM, SK-OV-3) by blocking HER2 and PI3K/mTOR signaling, though high activity can also occur independently of ERBB2 amplification as seen in NCIH2122.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H110",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 combined with SORAFENIB will achieve high joint scores in KRAS-mutant cell lines such as shortlist line NCIH2122 by concurrently inhibiting RAF and PI3K/mTOR effector pathways.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H111",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 combined with GEMCITABINE may achieve high joint scores in PIK3CA-altered cell lines such as T-47D by impairing PI3K/mTOR-dependent replication stress tolerance, though its best observed response so far is in PIK3CA-wild-type NCIH2122.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H115",
+   "drugs": [
+    "AZD1775",
+    "MK-2206"
+   ],
+   "statement": "AZD1775 combined with MK-2206 will achieve high joint scores in both KRAS-mutant cell lines and KRAS-wild-type mesothelioma (MSTO) by pairing WEE1 checkpoint abrogation with AKT survival blockade.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H118",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "AZD1775 combined with GEMCITABINE will achieve high joint scores in lung carcinoma and mesothelioma cell lines by forcing cells with gemcitabine-stalled replication forks into premature mitosis via WEE1 inhibition.",
+   "responder_feature": "lung tissue",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 and NCIH520 are the untested lung carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H120",
+   "drugs": [
+    "AZD1775",
+    "DOXORUBICIN"
+   ],
+   "statement": "AZD1775 combined with DOXORUBICIN will achieve high joint scores in TP53 and KRAS co-mutated cell lines such as NCIH2122 by abrogating the WEE1-mediated G2/M checkpoint during DNA double-strand break repair.",
+   "responder_feature": "TP53 and KRAS co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested line with both TP53 (M246I) and KRAS (G12C) mutations."
+  },
+  {
+   "hypothesis_id": "H121",
+   "drugs": [
+    "MK-2206",
+    "SN-38"
+   ],
+   "statement": "MK-2206 combined with SN-38 will achieve high joint scores in PIK3CA-altered cell lines such as A427 and T-47D by blocking AKT-mediated survival and DNA damage response signaling.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H122",
+   "drugs": [
+    "AZD1775",
+    "GELDANAMYCIN"
+   ],
+   "statement": "AZD1775 combined with GELDANAMYCIN will achieve high joint scores in KRAS-mutant cell lines on the shortlist (NCI-H460, NCIH2122, and SW-620) by collapsing G2/M checkpoint stability under replication stress.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO carries KRAS G13D and NCIH23 carries KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H126",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will achieve high joint scores in cell lines with PIK3CA mutation or amplification that lack downstream KRAS or BRAF bypass mutations, though activity is not restricted to PIK3CA-altered lines given its 0.976 joint score in PIK3CA-wild-type NCIH2122.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 (which also carries BRAF V600E) have PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H127",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will achieve high joint scores in PTEN-mutant cell lines that lack downstream BRAF or MAP2K1 activating mutations (such as LNCAP), though the only tested responder so far (NCIH2122) is PTEN wild-type.",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 carries a PTEN L108R mutation and lacks BRAF or MAP2K1 mutations."
+  },
+  {
+   "hypothesis_id": "H128",
+   "drugs": [
+    "AZD1775",
+    "ERLOTINIB"
+   ],
+   "statement": "AZD1775 combined with ERLOTINIB will achieve high joint scores in EGFR-dependent cell lines lacking downstream KRAS mutations (such as NCIH1650), though the only tested responder (MSTO, 0.94 percentile) lacks EGFR alterations.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H129",
+   "drugs": [
+    "AZD1775",
+    "ERLOTINIB"
+   ],
+   "statement": "AZD1775 combined with ERLOTINIB will achieve high joint scores in KRAS-mutant cell lines via WEE1-targeted replication-stress vulnerability rather than EGFR dependence, though its only tested responder so far (MSTO, 0.94 percentile) is KRAS wild-type.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C."
+  },
+  {
+   "hypothesis_id": "H132",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will achieve high joint scores in both EGFR-altered and EGFR-wild-type cell lines, including MSTO and NCIH2122, by blocking upstream receptor input and downstream AKT survival signaling.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H133",
+   "drugs": [
+    "ETOPOSIDE",
+    "MK-2206"
+   ],
+   "statement": "ETOPOSIDE combined with MK-2206 will achieve high joint scores in PTEN- or PIK3R1-mutant cell lines by blocking AKT-mediated survival signaling during topoisomerase II-induced DNA damage.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested line with a PTEN or PIK3R1 mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H139",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "statement": "ERLOTINIB combined with ZOLINZA may achieve high joint scores in EGFR-altered cell lines such as NCIH1650 and SW-620 as well as EGFR-wildtype lines such as MSTO by pairing EGFR inhibition with HDAC inhibition to suppress survival signaling.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H140",
+   "drugs": [
+    "MK-2206",
+    "TOPOTECAN"
+   ],
+   "statement": "MK-2206 combined with TOPOTECAN may achieve high joint scores in PIK3CA- or PIK3R1-altered cell lines as well as wildtype lines such as MSTO by blocking AKT survival signaling during topoisomerase I-induced DNA damage.",
+   "responder_feature": "PIK3CA or PIK3R1 alteration",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  }
+ ]
+}

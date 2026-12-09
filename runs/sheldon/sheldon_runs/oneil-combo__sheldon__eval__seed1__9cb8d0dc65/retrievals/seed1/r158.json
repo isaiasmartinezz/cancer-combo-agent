@@ -1,0 +1,22 @@
+{
+  "id": "r158",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17332",
+      "E17348",
+      "E17333",
+      "E17334",
+      "E17353",
+      "E17349",
+      "E04933",
+      "E04930",
+      "E04220",
+      "E09847"
+    ],
+    "reason": "Test MITOMYCINE+ZOLINZA in h6 MAPK-WT (MSTO) and MAPK-mut (SW837, NCI-H460, NCIH1650) plus VCAP (vs PACLITAXEL+ZOLINZA) and T-47D; test BEZ-235+ZOLINZA in NCIH2122 and pathway-WT MSTO, BEZ-235+MITOMYCINE in ES2, and DINACICLIB+MITOMYCINE in NCIH2122 to weigh h2, h3, h4, and h6."
+  },
+  "summary": "10 results (170 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMITOMYCINE,ZOLINZA,MSTO,16.14,95.666\nMITOMYCINE,ZOLINZA,SW837,3.514,70.53\nMITOMYCINE,ZOLINZA,NCI-H460,3.485,77.039\nMITOMYCINE,ZOLINZA,NCIH1650,1.313,64.929\nMITOMYCINE,ZOLINZA,VCAP,5.214,55.296\nMITOMYCINE,ZOLINZA,T-47D,7.282,60.848\nBEZ-235,ZOLINZA,NCIH2122,6.006,76.757\nBEZ-235,ZOLINZA,MSTO,16.084,94.616\nBEZ-235,MITOMYCINE,ES2,11.542,75.647\nDINACICLIB,MITOMYCINE,NCIH2122,9.396,84.21\n",
+  "ok": true,
+  "evidence": []
+}

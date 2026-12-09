@@ -1,0 +1,16 @@
+{
+  "id": "r186",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MK-4541",
+      "L778123",
+      "GELDANAMYCIN",
+      "ERLOTINIB"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r208",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "DINACICLIB"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + DINACICLIB: their drug classes together (not these exact compounds)\n\n[PMID:30943845] (2019) p21 limits S phase DNA damage caused by the Wee1 inhibitor MK1775.\n...Cell cycle analysis revealed that these effects were due to an S-phase function of p21, but MK1775-induced S-phase CDK activity was not altered as measured by CDK-dependent phosphorylations. In the p21 deficient cancer cells MK1775-induced cell death was also increased. Moreover, p21 deficiency sensitized to combined treatment of MK1775 and the CHK1-inhibitor AZD6772, and to the combination of MK1775 with ionizing radiation. These results show that p21 protects cancer cells against Wee1 inhibition and suggest that S-phase functions of p21 contribute to mediate such protection. As p21 can be epigenetically downregulated in human cancer, we propose that p21 levels may be considered during future applications of Wee1 inhibitors.\n\n[PMID:31209198] (2019) Targeting the cell cycle in head and neck cancer by Chk1 inhibition: a novel concept of bimodal cell death.\n...Interestingly, CDK1 expression correlates with treatment outcome. Moreover, sensitivity to Chk1 inhibition requires functional CDK1 and CDK4/6 to drive cell cycle progression, arguing against combining Chk1 inhibitors with CDK inhibitors. In contrast, Wee1 inhibitor Adavosertib progresses the cell cycle and thereby increases lethality to Chk1 inhibition in HNSCC cell lines. We conclude that Chk1 has become a key molecule in HNSCC cell cycle regulation and a very promising therapeutic target. Chk1 inhibition leads to S-phase apoptosis or death in mitosis. We provide a potential efficacy biomarker and combination therapy to follow-up in clinical setting.",
+  "ok": true,
+  "evidence": []
+}

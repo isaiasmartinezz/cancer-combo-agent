@@ -1,0 +1,22 @@
+{
+  "id": "r278",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03931",
+      "E03300",
+      "E04205",
+      "E03658",
+      "E02550",
+      "E02559",
+      "E02567",
+      "E03876",
+      "E04734",
+      "E04732"
+    ],
+    "reason": "Run top shortlisted BEZ-235 and AZD1775 combinations across DDR/PI3K-altered (LNCAP, MDAMB436, OVCAR3) and intact (SW837, SW-620) lines to identify strong hits and test DDR vs PI3K stratification."
+  },
+  "summary": "10 results (116 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ERLOTINIB,SW-620,-7.177,68.52\nAZD1775,PD325901,OVCAR3,2.182,66.662\nBEZ-235,METHOTREXATE,SW837,2.674,66.404\nBEZ-235,BORTEZOMIB,SW-620,4.016,82.605\nAZD1775,DOXORUBICIN,MDAMB436,0.933,55.346\nAZD1775,DOXORUBICIN,OVCAR3,12.203,92.914\nAZD1775,DOXORUBICIN,SW837,2.435,69.728\nBEZ-235,DOXORUBICIN,MDAMB436,4.951,58.04\nBEZ-235,SUNITINIB,MDAMB436,10.867,65.158\nBEZ-235,SUNITINIB,LNCAP,9.547,78.108\n",
+  "ok": true,
+  "evidence": []
+}

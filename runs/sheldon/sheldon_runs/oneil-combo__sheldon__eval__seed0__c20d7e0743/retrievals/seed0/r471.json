@@ -1,0 +1,15 @@
+{
+  "id": "r471",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04342",
+      "E04108",
+      "E10582"
+    ],
+    "reason": "Test BEZ-235 with PARP (MK-4827) and HER2/EGFR (LAPATINIB) inhibition in PTEN/PIK3R1/ATM-mutant, ERBB2/EGFR/AKT2/MTOR-unamplified LNCAP to benchmark against BEZ-235+MK-8669, plus top-ranked shortlist pair DOXORUBICIN+ERLOTINIB in LNCAP."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

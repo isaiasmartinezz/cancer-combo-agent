@@ -1,0 +1,22 @@
+{
+  "id": "r115",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03094",
+      "E13975",
+      "E19981",
+      "E20137",
+      "E03835",
+      "E04433",
+      "E04416",
+      "E04431",
+      "E04439",
+      "E04411"
+    ],
+    "reason": "Profile AZD1775, DINACICLIB, and replication-stress cytotoxics in TP53-WT/ATM-mutant LNCAP while comparing BEZ-235+MK-8669 across TP53-mutant (OVCAR3, SW837, CAOV3) and TP53-WT (HCT116, RKO) lines to reduce MK-8669 shortlist dominance and test checkpoint/TP53 selectivity."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

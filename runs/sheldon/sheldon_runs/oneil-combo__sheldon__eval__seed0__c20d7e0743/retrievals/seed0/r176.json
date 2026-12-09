@@ -1,0 +1,15 @@
+{
+  "id": "r176",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "DINACICLIB",
+      "BEZ-235",
+      "AZD1775",
+      "GEMCITABINE"
+    ]
+  },
+  "summary": "DINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)",
+  "ok": true,
+  "evidence": []
+}

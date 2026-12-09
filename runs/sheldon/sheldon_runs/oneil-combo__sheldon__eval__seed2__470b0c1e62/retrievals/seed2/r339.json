@@ -1,0 +1,22 @@
+{
+  "id": "r339",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03769",
+      "E03760",
+      "E03774",
+      "E03750",
+      "E03749",
+      "E08097",
+      "E07824",
+      "E08092",
+      "E08090",
+      "E03893"
+    ],
+    "reason": "Test BEZ-235+DASATINIB across alteration-negative ovary (PA1), mesothelial (MSTO), lung squamous (SKMES1), and colorectal (DLD1, COLO320DM); benchmark DASATINIB partners in OVCAR3; and test DASATINIB+MITOMYCINE and BEZ-235+DOXORUBICIN in KRAS-mutant lung/CRC lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "r11",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PD325901",
+      "MITOMYCINE",
+      "SN-38"
+    ]
+  },
+  "summary": "PD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r96",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03019",
+      "E04345",
+      "E04329",
+      "E04357",
+      "E04364",
+      "E04344",
+      "E04348",
+      "E04643",
+      "E03629",
+      "E03643"
+    ],
+    "reason": "Test AZD1775+MK-4827 in TP53/ATM-intact MSTO, stratify BEZ-235+MK-4827 across TP53/ATM-deficient vs intact lines, and resolve high-uncertainty BEZ-235+BORTEZOMIB/SN-38 pairs to shift the shortlist toward untested DDR pairs."
+  },
+  "summary": "not on the latest shortlist: ['E03019', 'E03629', 'E03643', 'E04329', 'E04344']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

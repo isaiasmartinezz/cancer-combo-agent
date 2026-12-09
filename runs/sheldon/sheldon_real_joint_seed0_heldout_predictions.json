@@ -1,0 +1,836 @@
+{
+ "standing": [
+  "h12",
+  "h20",
+  "h21",
+  "h22"
+ ],
+ "shelved": [
+  {
+   "id": "h1",
+   "status": "shelved",
+   "reason": "refined into h7"
+  },
+  {
+   "id": "h2",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h6"
+  },
+  {
+   "id": "h3",
+   "status": "shelved",
+   "reason": "refined into h8"
+  },
+  {
+   "id": "h4",
+   "status": "shelved",
+   "reason": "refined into h9"
+  },
+  {
+   "id": "h5",
+   "status": "shelved",
+   "reason": "None of the four literal h5 pairs ever entered the top-50 shortlist across 50 experiments (o1, o25, o49), and when METFORMIN, ZOLINZA, BORTEZOMIB, and ETOPOSIDE finally appeared paired with BEZ-235 in OVCAR3/SW837, every entry carried a negative predicted joint mean (-0.24 to -0.01; o49). Experimentally, BORTEZOMIB underperformed even with top partner MK-8669 in LNCAP (2.151 synergy vs 19.352 for BEZ-235+MK-8669; o25, o29) and was antagonistic with VINBLASTINE (o51), while STK11-mutant NSCLC sensitivity was inconsistent\u2014NCI-H460 scored lower than STK11-WT A427 and NCIH1650 on BEZ-235+MK-8669, and NCIH2122 already achieved 29.087 synergy and 83.5% inhibition without METFORMIN (o26, o50). Supporting evidence (o2, o28, o48) is strictly indirect (other drugs or non-NSCLC literature). Shelving h5 in favor of high-performing kinase/checkpoint hypotheses."
+  },
+  {
+   "id": "h6",
+   "status": "shelved",
+   "reason": "refined into h17"
+  },
+  {
+   "id": "h7",
+   "status": "shelved",
+   "reason": "not selected in round 2"
+  },
+  {
+   "id": "h8",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h13"
+  },
+  {
+   "id": "h9",
+   "status": "shelved",
+   "reason": "Both primary PARP combinations (MK-4827+BEZ-235 and ABT-888+BEZ-235) remained completely absent from the top-50 shortlist across all consecutive snapshots (o74, o97, o109) and lack direct pair literature (o97), blocking experimental comparison. Furthermore, ABT-888+BEZ-235 yielded negative synergy in ARID1A+PIK3CA-mutant T-47D (o75), and while AZD1775+MK-4827 (o109) and BEZ-235+SUNITINIB/DOXORUBICIN (o98) showed higher synergy in ATM/ARID1A-defective LNCAP/MDAMB436 than SW837 (confounded by PTEN/PIK3R1/MSI), ATM/ARID1A-intact lines (OVCAR3, SW837, SW-620, A2058, UACC62) matched or outperformed ATM/ARID1A-defective lines across tested BEZ-235 and DNA-damage/checkpoint combinations (o75, o99, o100, o101, o110, o112)."
+  },
+  {
+   "id": "h10",
+   "status": "shelved",
+   "reason": "Although comparator AZD1775+SUNITINIB failed in SW-620 (o110), both mitotic-spindle arms failed directly: BEZ-235+PACLITAXEL produced negative Loewe synergy in LNCAP (o69, o87, o91: -0.197, triggering h10's explicit falsification condition) and in TP53-mutant SW837 (o111: -1.186), while AZD1775+PACLITAXEL in MDAMB436 (+1.685) and AZD1775+VINBLASTINE in SW837 (+1.905) yielded weak synergy and low kill (o111, o114). Non-spindle comparators\u2014including BEZ-235+MK-8669, BORTEZOMIB, ZOLINZA, GEMCITABINE, and ETOPOSIDE in LNCAP (o69, o71, o72, o87), BEZ-235+ERLOTINIB and AZD1775+BEZ-235 in SW837 (o70, o88, o91, o111), BEZ-235+SUNITINIB in SW-620 (o110), and AZD1775+MK-8776/GEMCITABINE (o111, o114)\u2014decisively outperformed spindle-stabilizing pairs."
+  },
+  {
+   "id": "h11",
+   "status": "shelved",
+   "reason": "refined into h14"
+  },
+  {
+   "id": "h13",
+   "status": "shelved",
+   "reason": "refined into h15"
+  },
+  {
+   "id": "h14",
+   "status": "shelved",
+   "reason": "refined into h18"
+  },
+  {
+   "id": "h15",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h16"
+  },
+  {
+   "id": "h16",
+   "status": "shelved",
+   "reason": "refined into h19"
+  },
+  {
+   "id": "h17",
+   "status": "shelved",
+   "reason": "refined into h20"
+  },
+  {
+   "id": "h18",
+   "status": "shelved",
+   "reason": "refined into h21"
+  },
+  {
+   "id": "h19",
+   "status": "shelved",
+   "reason": "refined into h22"
+  }
+ ],
+ "restated": [
+  {
+   "id": "S1",
+   "statement": "Co-targeting CDK1/2/5/9 with DINACICLIB and PI3K/mTOR with BEZ-235 produces synergy because CDK9 transcriptional repression synergizes with PI3K/mTOR translation blockade.",
+   "drugs": [
+    "DINACICLIB",
+    "BEZ-235"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "PI3K/PTEN-driven",
+   "rationale": "Restated from SHELDON hypothesis h12.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 4,
+   "score": 0.674,
+   "responder_gap": 0.248,
+   "critiqued_at": null,
+   "source_id": "h12"
+  },
+  {
+   "id": "S2",
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with direct mTOR inhibition (MK-8669) achieves top-8 joint-score yield in LNCAP without requiring ERBB2, EGFR, AKT2, or MTOR amplification.",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "PI3K-pathway-mutant",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 16,
+   "score": 0.494,
+   "responder_gap": 0.526,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S3",
+   "statement": "Combining WEE1 inhibition (AZD1775) with PI3K/mTOR blockade (BEZ-235) maintains a high within-line rank across diverse mutant cell lines without requiring ERBB2, EGFR, AKT2, or MTOR amplification.",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "HCT116",
+    "LNCAP",
+    "MDAMB436",
+    "NCIH2122",
+    "OV90",
+    "OVCAR3",
+    "RKO",
+    "SW837",
+    "UACC62"
+   ],
+   "responder_feature": "PI3K-pathway, KRAS/BRAF, or TP53/MSI/DDR-altered",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 10,
+   "score": 0.659,
+   "responder_gap": 0.123,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S4",
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with SUNITINIB ties AZD1775+BEZ-235 in mean within-line rank across 7 tested cell lines.",
+   "drugs": [
+    "BEZ-235",
+    "SUNITINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 7,
+   "score": 0.735,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S5",
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with ZOLINZA achieves a 0.77 mean within-line rank across 3 tested cell lines.",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 3,
+   "score": 0.801,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S6",
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with DASATINIB achieves a 0.74 mean within-line rank across 4 tested cell lines.",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 4,
+   "score": 0.681,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S7",
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with DINACICLIB achieves a 0.73 mean within-line rank across 4 tested cell lines.",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h20.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 4,
+   "score": 0.674,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h20"
+  },
+  {
+   "id": "S8",
+   "statement": "Combining ZOLINZA with WEE1 inhibition (AZD1775) achieves high-kill Loewe synergy in TP53-WT MSI LNCAP and positive synergy across several other lines.",
+   "drugs": [
+    "ZOLINZA",
+    "AZD1775"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "DLD1",
+    "LNCAP",
+    "MDAMB436",
+    "SK-OV-3",
+    "SW837"
+   ],
+   "responder_feature": "TP53-WT/PTEN/PIK3R1/ARID1A/ATM-mutant MSI",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 7,
+   "score": 0.648,
+   "responder_gap": 0.212,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S9",
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via BEZ-235 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "drugs": [
+    "ZOLINZA",
+    "BEZ-235"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP",
+    "OVCAR3",
+    "SW837"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 3,
+   "score": 0.801,
+   "responder_gap": 0.212,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S10",
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via MK-2206 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "drugs": [
+    "ZOLINZA",
+    "MK-2206"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP",
+    "OVCAR3",
+    "SW837"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 4,
+   "score": 0.504,
+   "responder_gap": 0.539,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S11",
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via MK-8669 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "drugs": [
+    "ZOLINZA",
+    "MK-8669"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP",
+    "OVCAR3",
+    "SW837"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 1,
+   "score": 0.384,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S12",
+   "statement": "Combining EGFR inhibition (ERLOTINIB) with ZOLINZA achieves high-kill positive synergy in both LNCAP and SW837.",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP",
+    "SW837"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 2,
+   "score": 0.892,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S13",
+   "statement": "Combining the non-kinase TopoII inhibitor DOXORUBICIN with ZOLINZA retains context-specific positive synergy in LNCAP, ranking #6 overall.",
+   "drugs": [
+    "DOXORUBICIN",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h21.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 5,
+   "score": 0.604,
+   "responder_gap": 0.47,
+   "critiqued_at": null,
+   "source_id": "h21"
+  },
+  {
+   "id": "S14",
+   "statement": "Combining AZD1775 with GEMCITABINE achieves top joint scores and high Loewe synergy in sensitive TP53-mutant MSS cell lines.",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "MDAMB436",
+    "OCUBM",
+    "OVCAR3",
+    "SW-620",
+    "UWB1289",
+    "VCAP"
+   ],
+   "responder_feature": "TP53-mutant MSS",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 19,
+   "score": 0.522,
+   "responder_gap": 0.55,
+   "critiqued_at": null,
+   "source_id": "h22"
+  },
+  {
+   "id": "S15",
+   "statement": "Dual WEE1 and CHK1 inhibition with AZD1775 and MK-8776 achieves high Loewe synergy across confirmed TP53-WT MSS, unannotated, TP53-WT MSI, and sensitive TP53-mutant cohorts.",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "COLO320DM",
+    "DLD1",
+    "HCT116",
+    "MDAMB436",
+    "MSTO",
+    "NCI-H460",
+    "NCIH1650",
+    "OV90",
+    "OVCAR3",
+    "PA1",
+    "SK-OV-3"
+   ],
+   "responder_feature": "TP53-WT MSS/MSI and sensitive TP53-mutant",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 23,
+   "score": 0.622,
+   "responder_gap": 0.102,
+   "critiqued_at": null,
+   "source_id": "h22"
+  },
+  {
+   "id": "S16",
+   "statement": "Combining AZD1775 with ZOLINZA peaks at #1 overall in TP53-WT MSI LNCAP.",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "TP53-WT MSI",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 7,
+   "score": 0.648,
+   "responder_gap": 0.411,
+   "critiqued_at": null,
+   "source_id": "h22"
+  },
+  {
+   "id": "S17",
+   "statement": "Combining AZD1775 with ETOPOSIDE produces a strong response in TP53-WT MSI LNCAP.",
+   "drugs": [
+    "AZD1775",
+    "ETOPOSIDE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "TP53-WT MSI",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 1,
+   "score": 0.516,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h22"
+  },
+  {
+   "id": "S18",
+   "statement": "Combining BEZ-235 with MK-8669 achieves a #4 overall response in TP53-WT MSI LNCAP.",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "LNCAP"
+   ],
+   "responder_feature": "TP53-WT MSI",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 16,
+   "score": 0.494,
+   "responder_gap": 0.526,
+   "critiqued_at": null,
+   "source_id": "h22"
+  },
+  {
+   "id": "S19",
+   "statement": "Combining AZD1775 with DASATINIB achieves +15.805 Loewe synergy in KRAS/TP53-mutant SW837.",
+   "drugs": [
+    "AZD1775",
+    "DASATINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "SW837"
+   ],
+   "responder_feature": "KRAS/TP53-mutant",
+   "rationale": "Restated from SHELDON hypothesis h22.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 3,
+   "score": 0.513,
+   "responder_gap": 0.334,
+   "critiqued_at": null,
+   "source_id": "h22"
+  }
+ ],
+ "predictions": [
+  {
+   "hypothesis_id": "S1",
+   "source_id": "h12",
+   "drugs": [
+    "DINACICLIB",
+    "BEZ-235"
+   ],
+   "statement": "Co-targeting CDK1/2/5/9 with DINACICLIB and PI3K/mTOR with BEZ-235 produces synergy because CDK9 transcriptional repression synergizes with PI3K/mTOR translation blockade.",
+   "responder_feature": "PI3K/PTEN-driven",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1",
+    "ZR751"
+   ],
+   "reason": "These lines carry PI3K-pathway alterations (PTEN L108R in ZR751, PIK3CA mutations in A2780 and HT29, and PIK3CA amplification in NCIH520 and UWB1289+BRCA1) matching the PI3K/PTEN-driven responder feature."
+  },
+  {
+   "hypothesis_id": "S2",
+   "source_id": "h20",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with direct mTOR inhibition (MK-8669) achieves top-8 joint-score yield in LNCAP without requiring ERBB2, EGFR, AKT2, or MTOR amplification.",
+   "responder_feature": "PI3K-pathway-mutant",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "LOVO",
+    "ZR751"
+   ],
+   "reason": "These four lines harbor PI3K-pathway mutations (PIK3CA in A2780 and HT29, PIK3CB in LOVO, and PTEN in ZR751) without ERBB2, EGFR, AKT2, or MTOR amplification."
+  },
+  {
+   "hypothesis_id": "S3",
+   "source_id": "h20",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "Combining WEE1 inhibition (AZD1775) with PI3K/mTOR blockade (BEZ-235) maintains a high within-line rank across diverse mutant cell lines without requiring ERBB2, EGFR, AKT2, or MTOR amplification.",
+   "responder_feature": "PI3K-pathway, KRAS/BRAF, or TP53/MSI/DDR-altered",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "LOVO",
+    "NCIH23",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "These lines carry PI3K-pathway, KRAS/BRAF, or TP53/MSI/DDR alterations without ERBB2, EGFR, AKT2, or MTOR amplification."
+  },
+  {
+   "hypothesis_id": "S4",
+   "source_id": "h20",
+   "drugs": [
+    "BEZ-235",
+    "SUNITINIB"
+   ],
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with SUNITINIB ties AZD1775+BEZ-235 in mean within-line rank across 7 tested cell lines.",
+   "responder_feature": "",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified for this hypothesis."
+  },
+  {
+   "hypothesis_id": "S5",
+   "source_id": "h20",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with ZOLINZA achieves a 0.77 mean within-line rank across 3 tested cell lines.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified for this hypothesis."
+  },
+  {
+   "hypothesis_id": "S6",
+   "source_id": "h20",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with DASATINIB achieves a 0.74 mean within-line rank across 4 tested cell lines.",
+   "responder_feature": "",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified for this hypothesis."
+  },
+  {
+   "hypothesis_id": "S7",
+   "source_id": "h20",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "statement": "Combining PI3K/mTOR blockade (BEZ-235) with DINACICLIB achieves a 0.73 mean within-line rank across 4 tested cell lines.",
+   "responder_feature": "",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified for this hypothesis."
+  },
+  {
+   "hypothesis_id": "S8",
+   "source_id": "h21",
+   "drugs": [
+    "ZOLINZA",
+    "AZD1775"
+   ],
+   "statement": "Combining ZOLINZA with WEE1 inhibition (AZD1775) achieves high-kill Loewe synergy in TP53-WT MSI LNCAP and positive synergy across several other lines.",
+   "responder_feature": "TP53-WT/PTEN/PIK3R1/ARID1A/ATM-mutant MSI",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is TP53-WT, MSI, and ARID1A-mutant, directly matching the TP53-WT/PTEN/PIK3R1/ARID1A/ATM-mutant MSI responder feature."
+  },
+  {
+   "hypothesis_id": "S9",
+   "source_id": "h21",
+   "drugs": [
+    "ZOLINZA",
+    "BEZ-235"
+   ],
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via BEZ-235 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified beyond named tested lines, so no untested line can be confidently assigned."
+  },
+  {
+   "hypothesis_id": "S10",
+   "source_id": "h21",
+   "drugs": [
+    "ZOLINZA",
+    "MK-2206"
+   ],
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via MK-2206 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified beyond named tested lines, so no untested line can be confidently assigned."
+  },
+  {
+   "hypothesis_id": "S11",
+   "source_id": "h21",
+   "drugs": [
+    "ZOLINZA",
+    "MK-8669"
+   ],
+   "statement": "Combining ZOLINZA with PI3K/AKT/mTOR inhibition via MK-8669 achieves positive Loewe synergy in responsive lines while failing in SW-620.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified beyond named tested lines, so no untested line can be confidently assigned."
+  },
+  {
+   "hypothesis_id": "S12",
+   "source_id": "h21",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "statement": "Combining EGFR inhibition (ERLOTINIB) with ZOLINZA achieves high-kill positive synergy in both LNCAP and SW837.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified beyond named tested lines, so no untested line can be confidently assigned."
+  },
+  {
+   "hypothesis_id": "S13",
+   "source_id": "h21",
+   "drugs": [
+    "DOXORUBICIN",
+    "ZOLINZA"
+   ],
+   "statement": "Combining the non-kinase TopoII inhibitor DOXORUBICIN with ZOLINZA retains context-specific positive synergy in LNCAP, ranking #6 overall.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No genetic responder feature is specified beyond named tested lines, so no untested line can be confidently assigned."
+  },
+  {
+   "hypothesis_id": "S14",
+   "source_id": "h22",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "Combining AZD1775 with GEMCITABINE achieves top joint scores and high Loewe synergy in sensitive TP53-mutant MSS cell lines.",
+   "responder_feature": "TP53-mutant MSS",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "All five lines are confirmed TP53-mutant and MSS."
+  },
+  {
+   "hypothesis_id": "S15",
+   "source_id": "h22",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "Dual WEE1 and CHK1 inhibition with AZD1775 and MK-8776 achieves high Loewe synergy across confirmed TP53-WT MSS, unannotated, TP53-WT MSI, and sensitive TP53-mutant cohorts.",
+   "responder_feature": "TP53-WT MSS/MSI and sensitive TP53-mutant",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "KPL1",
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "These lines span the TP53-WT MSS (A2780), TP53-WT MSI (LOVO), unannotated (KPL1), and TP53-mutant (HT29, NCIH23) responder cohorts."
+  },
+  {
+   "hypothesis_id": "S16",
+   "source_id": "h22",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "statement": "Combining AZD1775 with ZOLINZA peaks at #1 overall in TP53-WT MSI LNCAP.",
+   "responder_feature": "TP53-WT MSI",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is the only untested line that is both TP53-WT and MSI."
+  },
+  {
+   "hypothesis_id": "S17",
+   "source_id": "h22",
+   "drugs": [
+    "AZD1775",
+    "ETOPOSIDE"
+   ],
+   "statement": "Combining AZD1775 with ETOPOSIDE produces a strong response in TP53-WT MSI LNCAP.",
+   "responder_feature": "TP53-WT MSI",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is the only untested line that is both TP53-WT and MSI."
+  },
+  {
+   "hypothesis_id": "S18",
+   "source_id": "h22",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "Combining BEZ-235 with MK-8669 achieves a #4 overall response in TP53-WT MSI LNCAP.",
+   "responder_feature": "TP53-WT MSI",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is the only untested line that is both TP53-WT and MSI."
+  },
+  {
+   "hypothesis_id": "S19",
+   "source_id": "h22",
+   "drugs": [
+    "AZD1775",
+    "DASATINIB"
+   ],
+   "statement": "Combining AZD1775 with DASATINIB achieves +15.805 Loewe synergy in KRAS/TP53-mutant SW837.",
+   "responder_feature": "KRAS/TP53-mutant",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 carries both KRAS G12C and TP53 M246I mutations, matching the KRAS/TP53-mutant responder feature."
+  }
+ ]
+}

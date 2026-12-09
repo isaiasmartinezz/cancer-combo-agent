@@ -1,0 +1,22 @@
+{
+  "id": "r356",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E08783",
+      "E08800",
+      "E08794",
+      "E08812",
+      "E08806",
+      "E08785",
+      "E04727",
+      "E03869",
+      "E11162",
+      "E14009"
+    ],
+    "reason": "Test cross-lineage generalization of DASATINIB+ZOLINZA (including PA1 and HT144) for h15 and head-to-head ES2 partner specificity for BEZ-235, ZOLINZA, and MK-8776 (h15, h17, h19)."
+  },
+  "summary": "10 results (63 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nDASATINIB,ZOLINZA,ES2,-5.485,60.872\nDASATINIB,ZOLINZA,PA1,-0.658,84.335\nDASATINIB,ZOLINZA,NCIH2122,-36.506,17.223\nDASATINIB,ZOLINZA,VCAP,1.692,44.308\nDASATINIB,ZOLINZA,SW-620,-5.74,31.837\nDASATINIB,ZOLINZA,HT144,-11.222,46.913\nBEZ-235,SUNITINIB,ES2,1.676,67.065\nBEZ-235,DOXORUBICIN,ES2,-0.237,68.244\nDOXORUBICIN,ZOLINZA,ES2,2.869,76.039\nGEMCITABINE,MK-8776,ES2,2.238,83.8\n",
+  "ok": true,
+  "evidence": []
+}

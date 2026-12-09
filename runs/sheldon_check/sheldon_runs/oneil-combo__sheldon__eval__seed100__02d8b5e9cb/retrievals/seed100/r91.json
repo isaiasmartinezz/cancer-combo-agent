@@ -1,0 +1,22 @@
+{
+  "id": "r91",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E19952",
+      "E04625",
+      "E13400",
+      "E13205",
+      "E04001",
+      "E21395",
+      "E11879",
+      "E13403",
+      "E13369",
+      "E13362"
+    ],
+    "reason": "Test two direct h3 pairs (MK-8669+PD325901 and BEZ-235+PD325901) in dual-mutant OV90 alongside matched single-pathway comparators in OV90/RKO and top shortlist baselines in SW-620/OVCAR3."
+  },
+  "summary": "10 results (210 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMK-8669,PD325901,OV90,9.177,60.66\nBEZ-235,PD325901,OV90,8.545,73.133\nGELDANAMYCIN,PD325901,OV90,2.053,72.868\nGELDANAMYCIN,MK-8669,OV90,6.956,69.962\nBEZ-235,GELDANAMYCIN,OV90,7.074,80.846\nPACLITAXEL,PD325901,OV90,8.644,61.696\nERLOTINIB,PD325901,OV90,0.353,50.396\nGELDANAMYCIN,PD325901,RKO,8.3,75.298\nGELDANAMYCIN,PACLITAXEL,SW-620,2.63,79.661\nGELDANAMYCIN,PACLITAXEL,OVCAR3,-11.342,61.101\n",
+  "ok": true,
+  "evidence": []
+}

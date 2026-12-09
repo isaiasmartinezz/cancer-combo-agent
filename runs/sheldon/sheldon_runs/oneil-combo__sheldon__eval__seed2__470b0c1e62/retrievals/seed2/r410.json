@@ -1,0 +1,22 @@
+{
+  "id": "r410",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02615",
+      "E02616",
+      "E02629",
+      "E02643",
+      "E02637",
+      "E03317",
+      "E03318",
+      "E03474",
+      "E03490",
+      "E08309"
+    ],
+    "reason": "Test h22 across AZD1775+ETOPOSIDE (5 lines), AZD1775+TOP1 inhibitors SN-38/TOPOTECAN (4 slots), and DASATINIB+MK-8776 in A375."
+  },
+  "summary": "not on the latest shortlist: ['E02637', 'E03318', 'E03474', 'E03490', 'E08309']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

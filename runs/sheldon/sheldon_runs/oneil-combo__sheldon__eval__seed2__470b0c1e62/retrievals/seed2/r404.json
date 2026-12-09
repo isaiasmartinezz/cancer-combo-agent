@@ -1,0 +1,11 @@
+{
+  "id": "r404",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DASATINIB",
+    "drug_b": "MK-8776"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

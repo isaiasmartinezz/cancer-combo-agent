@@ -1,0 +1,11 @@
+{
+  "id": "r36",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-4827",
+    "drug_b": "PD325901"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MK-4827 + PD325901: their drug classes together (not these exact compounds)\n\n[PMID:40782795] (2025) Combined MEK and PARP inhibition enhances radiation response in rectal cancer.\n...Mechanistically, MEK inhibitors suppress radiation-induced activation of RAS-MAPK signaling and selectively downregulate RAD51, a component of the homologous recombination DNA repair pathway. Through testing drug-drug-radiation combinations in organoids and cell lines, we identify that a combined poly ADP-ribose polymerase (PARP) and MEK inhibition can further enhance radiosensitivity of colorectal cancers, which we confirm in mouse xenograft models. Our data support clinical testing of MEK and PARP combination therapy with radiation in locally advanced rectal cancers as an alternative to chemoradiation.\n\n[PMID:37345194] (2023) Immune Checkpoint Inhibitors Combined with Targeted Therapy: The Recent Advances and Future Potentials.\n...Combining ICIs with EGFR inhibitors in non-small-cell lung cancer (NSCLC) with EGFR mutations only triggered toxicities and did not improve efficacy. Therefore, the efficacies of combinations of ICIs and different targeted agents are distinct. This review firstly and comprehensively covered the current status of studies on the combination of ICIs mainly referring to PD-1 and PD-L1 inhibitors and targeted drugs, including angiogenesis inhibitors, EGFR/HER2 inhibitors, PARP inhibitors and MAPK/ERK signaling pathway inhibitors, in the treatment of solid tumors. We discussed the underlying mechanisms, clinical efficacies, side effects, and potential predictive biomarkers to give an integrated view of the combination strategy and provide perspectives for future directions in solid tumors.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,668 @@
+{
+ "standing": [
+  "h16",
+  "h23",
+  "h24",
+  "h25",
+  "h26",
+  "h27"
+ ],
+ "shelved": [
+  {
+   "id": "h1",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h6"
+  },
+  {
+   "id": "h2",
+   "status": "shelved",
+   "reason": "h2 remains experimentally untested in the screen: across consecutive shortlist snapshots, neither BEZ-235 + PD325901 nor MK-2206 + PD325901 ever entered the top-50 shortlist due to model anchoring on MK-4827, BEZ-235 non-MEK partners, and A375 (o5, o25, o72). Published abstracts provide mechanistic plausibility for dual PI3K/AKT and MEK1/2 inhibition in MAPK/PI3K-altered models (o6, o29), and genomic verification confirmed the concurrent MAPK+PI3K alterations in A2058, HCT116, RKO, NCI-H460, and UACC62 while correcting ES2 to MAPK-only (o4, o28). Indirect PI3K/mTOR+AKT testing via BEZ-235 + MK-2206 showed antagonism in BRAF-only A375 vs synergy in pathway-WT MSTO (o26, o71), suggesting pathway-mutant stratification may not be monotonic, so h2 should be shelved until PD325901 pairs become shortlist-accessible."
+  },
+  {
+   "id": "h3",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h7"
+  },
+  {
+   "id": "h4",
+   "status": "shelved",
+   "reason": "refined into h8"
+  },
+  {
+   "id": "h5",
+   "status": "shelved",
+   "reason": "refined into h9"
+  },
+  {
+   "id": "h6",
+   "status": "shelved",
+   "reason": "While BEZ-235 + MK-4827 retained a narrow joint-score edge over MK-4827 + TEMOZOLOMIDE in A375 (0.835 vs 0.763 at N=50; 0.917 at N=80; o55, o66) and reached 86.45% inhibition / 6.233 synergy in MSTO (o26), the broader hypothesis is decisively refuted: BEZ-235 + MK-4827 fell below the claimed >1.0 threshold and had lower Loewe synergy than MK-4827 + TEMOZOLOMIDE in A375 (o55, o70), failed to surpass MK-4827 + TEMOZOLOMIDE in MSTO (1.138) or achieve top-8 scores in 3 additional tested lines (mean_pct_in_line dropping to 0.81 at N=50 and 0.71 at N=80; o36, o56, o67), was strongly antagonistic in PTEN-mutant MSS UACC62 (-21.329 synergy; o26), failed to convert PIK3R1/AKT2-altered OVCAR3 (o58), was outranked by BEZ-235 paired with MITOMYCINE, AZD1775, DOXORUBICIN, BORTEZOMIB, MK-2206, and DASATINIB (o40, o57, o58, o67, o70), and was dropped completely from the top-50 shortlist (o39, o59). Because the single remaining win is a modest within-A375 margin over MK-4827 + TEMOZOLOMIDE (weak single-line evidence) and the pair is off the shortlist, h6 is shelved."
+  },
+  {
+   "id": "h7",
+   "status": "shelved",
+   "reason": "refined into h10"
+  },
+  {
+   "id": "h8",
+   "status": "shelved",
+   "reason": "refined into h14"
+  },
+  {
+   "id": "h9",
+   "status": "shelved",
+   "reason": "not selected in round 2"
+  },
+  {
+   "id": "h10",
+   "status": "shelved",
+   "reason": "not selected in round 2"
+  },
+  {
+   "id": "h11",
+   "status": "shelved",
+   "reason": "refined into h15"
+  },
+  {
+   "id": "h12",
+   "status": "shelved",
+   "reason": "All three A375 experiments directly falsified h12's prediction of antagonistic Loewe synergy (<0) and low joint scores (<0.2) for BEZ-235 + microtubule poisons (o73, o74): BEZ-235 + VINORELBINE (E04877: 8.403 synergy, 77.455% inhibition, 0.728 joint, 89th percentile in A375), BEZ-235 + VINBLASTINE (E04838: 7.63 synergy, 74.032% inhibition, 81st percentile), and BEZ-235 + PACLITAXEL (E04565: 2.973 synergy, 72.52% inhibition) all yielded positive synergy and >72% inhibition, overturning the model's negative high-uncertainty priors (o76) and showing no G1-arrest shielding effect in A375 (even though vinca alkaloids outperformed paclitaxel and trailed MITOMYCINE/AZD1775; o74, o75). Because the hypothesis fails completely on its directional claim, it should be shelved."
+  },
+  {
+   "id": "h13",
+   "status": "shelved",
+   "reason": "refined into h16"
+  },
+  {
+   "id": "h14",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h17"
+  },
+  {
+   "id": "h15",
+   "status": "shelved",
+   "reason": "refined into h18"
+  },
+  {
+   "id": "h17",
+   "status": "shelved",
+   "reason": "refined into h19"
+  },
+  {
+   "id": "h18",
+   "status": "shelved",
+   "reason": "refined into h23"
+  },
+  {
+   "id": "h19",
+   "status": "shelved",
+   "reason": "refined into h24"
+  },
+  {
+   "id": "h20",
+   "status": "shelved",
+   "reason": "refined into h25"
+  },
+  {
+   "id": "h21",
+   "status": "shelved",
+   "reason": "refined into h26"
+  },
+  {
+   "id": "h22",
+   "status": "shelved",
+   "reason": "refined into h27"
+  }
+ ],
+ "restated": [
+  {
+   "id": "S1",
+   "statement": "Combining dual PI3K/mTOR inhibition (BEZ-235) with SRC/ABL/EPHA2 inhibition (DASATINIB) achieves high Loewe synergy and growth inhibition in ovarian carcinoma and BRAF V600E/ATM-WT melanoma lines.",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "OVCAR3",
+    "SK-OV-3"
+   ],
+   "responder_feature": "ovarian carcinoma or BRAF V600E/ATM-WT melanoma",
+   "rationale": "Restated from SHELDON hypothesis h16.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 10,
+   "score": 0.399,
+   "responder_gap": 0.576,
+   "critiqued_at": null,
+   "source_id": "h16"
+  },
+  {
+   "id": "S2",
+   "statement": "Dual PI3K/mTOR inhibition (BEZ-235) combined with MITOMYCINE provides broad multi-tissue synergy across skin, ovary, colorectal, and lung cancer lines.",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "NCIH1650",
+    "SW-620"
+   ],
+   "responder_feature": "skin, ovary, colorectal, and lung",
+   "rationale": "Restated from SHELDON hypothesis h16.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 14,
+   "score": 0.664,
+   "responder_gap": -0.098,
+   "critiqued_at": null,
+   "source_id": "h16"
+  },
+  {
+   "id": "S3",
+   "statement": "Co-targeting PI3K/mTOR (BEZ-235) with farnesyltransferase/GGTase-I inhibition (L778123) achieves high Loewe synergy and growth inhibition across BRAF V600E melanoma and lung/mesothelial lines.",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "HT144",
+    "MSTO",
+    "NCIH2122",
+    "SKMES1"
+   ],
+   "responder_feature": "BRAF V600E melanoma and lung/mesothelial",
+   "rationale": "Restated from SHELDON hypothesis h23.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 11,
+   "score": 0.657,
+   "responder_gap": 0.298,
+   "critiqued_at": null,
+   "source_id": "h23"
+  },
+  {
+   "id": "S4",
+   "statement": "Dual PI3K/mTOR inhibition (BEZ-235) with ERLOTINIB produces compound-specific sensitization in A375 and extends to NCIH2122 and MSTO.",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "MSTO",
+    "NCIH2122"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h23.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 11,
+   "score": 0.639,
+   "responder_gap": 0.315,
+   "critiqued_at": null,
+   "source_id": "h23"
+  },
+  {
+   "id": "S5",
+   "statement": "Vertical EGFR and AKT co-blockade (ERLOTINIB + MK-2206) produces strong ERLOTINIB sensitization.",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h23.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 7,
+   "score": 0.561,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h23"
+  },
+  {
+   "id": "S6",
+   "statement": "Combining AZD1775 with BEZ-235 maintains cross-line consistency and achieves high Loewe synergy and joint scores in BRAF/PIK3CA/MSI-high and TP53-WT solid-tumor lines.",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "HCT116",
+    "MSTO",
+    "RKO"
+   ],
+   "responder_feature": "BRAF/PIK3CA/MSI-high and TP53-WT",
+   "rationale": "Restated from SHELDON hypothesis h24.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 11,
+   "score": 0.693,
+   "responder_gap": 0.354,
+   "critiqued_at": null,
+   "source_id": "h24"
+  },
+  {
+   "id": "S7",
+   "statement": "Combining AZD1775 with MITOMYCINE achieves high synergy and growth inhibition in TP53-mutant lines, overcoming resistance to AZD1775 plus kinase combinations.",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "NCIH2122",
+    "OVCAR3"
+   ],
+   "responder_feature": "TP53-mutant",
+   "rationale": "Restated from SHELDON hypothesis h24.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 11,
+   "score": 0.605,
+   "responder_gap": 0.436,
+   "critiqued_at": null,
+   "source_id": "h24"
+  },
+  {
+   "id": "S8",
+   "statement": "Dual EGFR and PI3K/mTOR co-blockade (BEZ-235 + ERLOTINIB) achieves partner-specific Loewe synergy in KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, and driver-WT mesothelioma lines.",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "MSTO",
+    "NCIH2122",
+    "OCUBM",
+    "SK-OV-3"
+   ],
+   "responder_feature": "KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, or driver-WT",
+   "rationale": "Restated from SHELDON hypothesis h25.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 11,
+   "score": 0.639,
+   "responder_gap": 0.353,
+   "critiqued_at": null,
+   "source_id": "h25"
+  },
+  {
+   "id": "S9",
+   "statement": "Vertical EGFR and AKT co-blockade (ERLOTINIB + MK-2206) achieves high Loewe synergy across driver-WT mesothelioma and KRAS/TP53- or ERBB2/PIK3CA-altered lines.",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "MSTO",
+    "NCIH2122",
+    "OCUBM",
+    "SK-OV-3",
+    "SW837"
+   ],
+   "responder_feature": "KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, or driver-WT",
+   "rationale": "Restated from SHELDON hypothesis h25.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 7,
+   "score": 0.561,
+   "responder_gap": 0.616,
+   "critiqued_at": null,
+   "source_id": "h25"
+  },
+  {
+   "id": "S10",
+   "statement": "Combining dual PI3K/mTOR blockade (BEZ-235) with CDK1/2/5/9 inhibition (DINACICLIB) outperforms taxane, selective AKT + CDK, and DASATINIB + DINACICLIB combinations in NCIH2122 and A375.",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "NCIH2122"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h26.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 3,
+   "score": 0.677,
+   "responder_gap": 0.386,
+   "critiqued_at": null,
+   "source_id": "h26"
+  },
+  {
+   "id": "S11",
+   "statement": "DINACICLIB combined with MITOMYCINE outperforms BEZ-235 + DINACICLIB in KRAS-mutant NCIH2122, though it lacks broad KRAS/TP53 generalization.",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "NCIH2122"
+   ],
+   "responder_feature": "KRAS-mutant",
+   "rationale": "Restated from SHELDON hypothesis h26.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 3,
+   "score": 0.619,
+   "responder_gap": 0.518,
+   "critiqued_at": null,
+   "source_id": "h26"
+  },
+  {
+   "id": "S12",
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase II poisoning (ETOPOSIDE) clears both >5 synergy and >70% growth inhibition in MSTO while showing bivariate decoupling in other lines.",
+   "drugs": [
+    "AZD1775",
+    "ETOPOSIDE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "MSTO"
+   ],
+   "responder_feature": "",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 6,
+   "score": 0.608,
+   "responder_gap": -0.077,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S13",
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase I poisoning (TOPOTECAN) shows context-dependent activity, achieving elite synergy and growth inhibition in TP53/PIK3R1-mutant OVCAR3 and positive synergy in A375, A427, MSTO, and SW837.",
+   "drugs": [
+    "AZD1775",
+    "TOPOTECAN"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "A427",
+    "MSTO",
+    "OVCAR3",
+    "SW837"
+   ],
+   "responder_feature": "TP53/PIK3R1-mutant",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 6,
+   "score": 0.592,
+   "responder_gap": 0.207,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S14",
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase I poisoning (SN-38) achieves high synergy in TP53/PIK3R1-mutant OVCAR3 and positive synergy in A375, A427, MSTO, and SW837, while collapsing in KRAS/TP53/STK11-mutant NCIH2122.",
+   "drugs": [
+    "AZD1775",
+    "SN-38"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A375",
+    "A427",
+    "MSTO",
+    "OVCAR3",
+    "SW837"
+   ],
+   "responder_feature": "TP53/PIK3R1-mutant",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 6,
+   "score": 0.354,
+   "responder_gap": 0.429,
+   "critiqued_at": null,
+   "source_id": "h27"
+  }
+ ],
+ "predictions": [
+  {
+   "hypothesis_id": "S1",
+   "source_id": "h16",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "statement": "Combining dual PI3K/mTOR inhibition (BEZ-235) with SRC/ABL/EPHA2 inhibition (DASATINIB) achieves high Loewe synergy and growth inhibition in ovarian carcinoma and BRAF V600E/ATM-WT melanoma lines.",
+   "responder_feature": "ovarian carcinoma or BRAF V600E/ATM-WT melanoma",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "RPMI7951",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are ovarian carcinoma lines, and RPMI7951 is a BRAF V600E/ATM-WT melanoma line."
+  },
+  {
+   "hypothesis_id": "S2",
+   "source_id": "h16",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "Dual PI3K/mTOR inhibition (BEZ-235) combined with MITOMYCINE provides broad multi-tissue synergy across skin, ovary, colorectal, and lung cancer lines.",
+   "responder_feature": "skin, ovary, colorectal, and lung",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "LOVO",
+    "NCIH23",
+    "RPMI7951"
+   ],
+   "reason": "These five lines represent the ovary, colorectal, lung, and skin (melanoma) tissues specified by the multi-tissue responder feature."
+  },
+  {
+   "hypothesis_id": "S3",
+   "source_id": "h23",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "statement": "Co-targeting PI3K/mTOR (BEZ-235) with farnesyltransferase/GGTase-I inhibition (L778123) achieves high Loewe synergy and growth inhibition across BRAF V600E melanoma and lung/mesothelial lines.",
+   "responder_feature": "BRAF V600E melanoma and lung/mesothelial",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951"
+   ],
+   "reason": "RPMI7951 is a BRAF V600E melanoma line, while NCIH23 and NCIH520 are lung carcinoma lines."
+  },
+  {
+   "hypothesis_id": "S4",
+   "source_id": "h23",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "Dual PI3K/mTOR inhibition (BEZ-235) with ERLOTINIB produces compound-specific sensitization in A375 and extends to NCIH2122 and MSTO.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No generalizable genetic or tissue responder feature is defined beyond the named tested lines."
+  },
+  {
+   "hypothesis_id": "S5",
+   "source_id": "h23",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "Vertical EGFR and AKT co-blockade (ERLOTINIB + MK-2206) produces strong ERLOTINIB sensitization.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No responder feature is specified to select untested cell lines."
+  },
+  {
+   "hypothesis_id": "S6",
+   "source_id": "h24",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "Combining AZD1775 with BEZ-235 maintains cross-line consistency and achieves high Loewe synergy and joint scores in BRAF/PIK3CA/MSI-high and TP53-WT solid-tumor lines.",
+   "responder_feature": "BRAF/PIK3CA/MSI-high and TP53-WT",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "LOVO"
+   ],
+   "reason": "A2780 is TP53-WT with a PIK3CA E365K mutation and LOVO is TP53-WT and MSI-high."
+  },
+  {
+   "hypothesis_id": "S7",
+   "source_id": "h24",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "Combining AZD1775 with MITOMYCINE achieves high synergy and growth inhibition in TP53-mutant lines, overcoming resistance to AZD1775 plus kinase combinations.",
+   "responder_feature": "TP53-mutant",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "All five selected lines harbor driver mutations in TP53."
+  },
+  {
+   "hypothesis_id": "S8",
+   "source_id": "h25",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "Dual EGFR and PI3K/mTOR co-blockade (BEZ-235 + ERLOTINIB) achieves partner-specific Loewe synergy in KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, and driver-WT mesothelioma lines.",
+   "responder_feature": "KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, or driver-WT",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested line with both KRAS (G12C) and TP53 (M246I) mutations, and no untested line is ERBB2-amplified/PIK3CA-mutant or driver-WT."
+  },
+  {
+   "hypothesis_id": "S9",
+   "source_id": "h25",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "Vertical EGFR and AKT co-blockade (ERLOTINIB + MK-2206) achieves high Loewe synergy across driver-WT mesothelioma and KRAS/TP53- or ERBB2/PIK3CA-altered lines.",
+   "responder_feature": "KRAS/TP53-mutant, ERBB2-amplified/PIK3CA-mutant, or driver-WT",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested line matching the KRAS/TP53-mutant feature, with no ERBB2-amplified/PIK3CA-mutant or driver-WT untested lines present."
+  },
+  {
+   "hypothesis_id": "S10",
+   "source_id": "h26",
+   "drugs": [
+    "BEZ-235",
+    "DINACICLIB"
+   ],
+   "statement": "Combining dual PI3K/mTOR blockade (BEZ-235) with CDK1/2/5/9 inhibition (DINACICLIB) outperforms taxane, selective AKT + CDK, and DASATINIB + DINACICLIB combinations in NCIH2122 and A375.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No generalizable responder feature is defined beyond the specific tested lines NCIH2122 and A375."
+  },
+  {
+   "hypothesis_id": "S11",
+   "source_id": "h26",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB combined with MITOMYCINE outperforms BEZ-235 + DINACICLIB in KRAS-mutant NCIH2122, though it lacks broad KRAS/TP53 generalization.",
+   "responder_feature": "KRAS-mutant",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the two untested KRAS-mutant lines."
+  },
+  {
+   "hypothesis_id": "S12",
+   "source_id": "h27",
+   "drugs": [
+    "AZD1775",
+    "ETOPOSIDE"
+   ],
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase II poisoning (ETOPOSIDE) clears both >5 synergy and >70% growth inhibition in MSTO while showing bivariate decoupling in other lines.",
+   "responder_feature": "",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No generalizable responder feature is defined beyond the tested line MSTO."
+  },
+  {
+   "hypothesis_id": "S13",
+   "source_id": "h27",
+   "drugs": [
+    "AZD1775",
+    "TOPOTECAN"
+   ],
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase I poisoning (TOPOTECAN) shows context-dependent activity, achieving elite synergy and growth inhibition in TP53/PIK3R1-mutant OVCAR3 and positive synergy in A375, A427, MSTO, and SW837.",
+   "responder_feature": "TP53/PIK3R1-mutant",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines carry both TP53 and PIK3R1 driver mutations."
+  },
+  {
+   "hypothesis_id": "S14",
+   "source_id": "h27",
+   "drugs": [
+    "AZD1775",
+    "SN-38"
+   ],
+   "statement": "WEE1 inhibition (AZD1775) paired with topoisomerase I poisoning (SN-38) achieves high synergy in TP53/PIK3R1-mutant OVCAR3 and positive synergy in A375, A427, MSTO, and SW837, while collapsing in KRAS/TP53/STK11-mutant NCIH2122.",
+   "responder_feature": "TP53/PIK3R1-mutant",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines carry both TP53 and PIK3R1 driver mutations."
+  }
+ ]
+}

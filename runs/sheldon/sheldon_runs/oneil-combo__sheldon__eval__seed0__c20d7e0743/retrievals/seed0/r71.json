@@ -1,0 +1,11 @@
+{
+  "id": "r71",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BORTEZOMIB",
+    "drug_b": "MK-8669"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BORTEZOMIB + MK-8669: together\n\n[PMID:30981885] (2019) Autophagy as a molecular target for cancer treatment.\n...Recent findings revealed a close relationship between autophagy and malignant transformation. However, due to the complex dual role of autophagy in tumor survival or cell death, efforts to develop efficient treatment strategies targeting the autophagy/cancer relation have largely been unsuccessful. Here we review the two-faced role of autophagy in cancer as a tumor suppressor or as a pro-oncogenic mechanism. In this sense, we also review the shared regulatory pathways that play a role in autophagy and malignant transformation. Finally, anti-cancer therapeutic agents used as either inhibitors or inducers of autophagy have been discussed.\n\n[PMID:21092307] (2010) Targeted therapy in lymphoma.\n...The ubiquitin-proteasome and the Akt/mammalian target of rapamycin (mTOR) pathways are examples of pathological mechanisms that are being targeted in drug development efforts. Bortezomib (a small molecule protease inhibitor) and the mTOR inhibitors temsirolimus, everolimus, and ridaforolimus are some of the targeted therapies currently being studied in the treatment of aggressive, relapsed/refractory lymphoma. This review will discuss the rationale for and summarize the reported findings of initial and ongoing investigations of mTOR inhibitors and other small molecule targeted therapies in the treatment of lymphoma.",
+  "ok": true,
+  "evidence": []
+}

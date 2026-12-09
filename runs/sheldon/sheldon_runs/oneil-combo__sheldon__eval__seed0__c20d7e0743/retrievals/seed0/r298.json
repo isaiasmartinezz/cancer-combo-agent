@@ -1,0 +1,11 @@
+{
+  "id": "r298",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "MK-5108"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

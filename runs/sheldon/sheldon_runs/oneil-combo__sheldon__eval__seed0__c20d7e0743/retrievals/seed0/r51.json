@@ -1,0 +1,15 @@
+{
+  "id": "r51",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "GELDANAMYCIN",
+      "MK-8669",
+      "DINACICLIB"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r118",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04647",
+      "E04345",
+      "E04359",
+      "E04363",
+      "E04337",
+      "E03877",
+      "E03863",
+      "E03941",
+      "E04267",
+      "E04150"
+    ],
+    "reason": "Test BEZ-235 with SN-38, Topo-II inhibitors, PARP, AKT, and metformin across MSTO, SKMES1, A375, UACC62, ES2, and DLD1 to establish within-line benchmarks against BORTEZOMIB pairs and update the BEZ-235-anchored shortlist."
+  },
+  "summary": "not on the latest shortlist: ['E03863', 'E03877', 'E04267', 'E04337', 'E04345']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

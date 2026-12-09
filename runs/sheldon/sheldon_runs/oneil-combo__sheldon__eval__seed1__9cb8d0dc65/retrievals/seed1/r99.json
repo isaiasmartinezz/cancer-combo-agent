@@ -1,0 +1,22 @@
+{
+  "id": "r99",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17176",
+      "E17178",
+      "E04064",
+      "E04922",
+      "E03713",
+      "E04337",
+      "E00905",
+      "E04321",
+      "E18299",
+      "E02917"
+    ],
+    "reason": "Benchmark BEZ-235 and PD325901 specificity in MAPK/PI3K-altered ES2/SW-620 vs EGFR-mutant NCIH1650 and pathway-WT MSTO, and probe whether non-MEK/non-PI3K partners match BEZ-235+PD325901."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

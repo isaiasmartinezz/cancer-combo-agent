@@ -1,0 +1,19 @@
+{
+  "id": "r130",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "ZOLINZA",
+      "BORTEZOMIB",
+      "ETOPOSIDE",
+      "METFORMIN",
+      "BEZ-235",
+      "PD325901",
+      "MK-8669",
+      "GELDANAMYCIN"
+    ]
+  },
+  "summary": "ZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r320",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03151",
+      "E03155",
+      "E03144",
+      "E03157",
+      "E03143",
+      "E03139",
+      "E03146",
+      "E03137",
+      "E03142",
+      "E03328"
+    ],
+    "reason": "Test h15 predictions for AZD1775+MK-8776 across GEMCITABINE-sensitive and -refractory TP53-mutant lines and TP53-WT MSI/MSS lines, plus AZD1775+SN-38 in LNCAP."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r222",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03768",
+      "E04235",
+      "E03767",
+      "E02420",
+      "E02771",
+      "E08075",
+      "E04058",
+      "E04682",
+      "E03754",
+      "E03870"
+    ],
+    "reason": "Test h8 specificity and ovarian/ATM-mutant contrasts: non-WEE1 BEZ-235 partners in TP53-mutant OVCAR3/OV90 (E03768, E04235, E03767), AZD1775/MITOMYCINE/BEZ-235 partner benchmarking in A375 (E02420, E02771, E08075, E04058, E04682), and ATM-mutant HT144/HCT116 (E03754, E03870)."
+  },
+  "summary": "not on the latest shortlist: ['E02771', 'E03767']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

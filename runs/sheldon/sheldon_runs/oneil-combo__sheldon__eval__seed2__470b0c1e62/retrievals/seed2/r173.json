@@ -1,0 +1,22 @@
+{
+  "id": "r173",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03651",
+      "E02286",
+      "E04238",
+      "E03887",
+      "E04175",
+      "E05501",
+      "E02303",
+      "E05150",
+      "E04370",
+      "E03746"
+    ],
+    "reason": "Test BEZ-235+BORTEZOMIB and AZD1775+BEZ-235 in TP53-mutant ovarian OVCAR3 (h4, h7), BEZ-235+MITOMYCINE/DOXORUBICIN in RKO (h4), and BORTEZOMIB vs BEZ-235 partner-specificity panels in A375 (h6, h7)."
+  },
+  "summary": "10 results (160 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,BORTEZOMIB,OVCAR3,-1.027,73.05\nAZD1775,BEZ-235,OVCAR3,5.287,86.457\nBEZ-235,MITOMYCINE,RKO,5.56,61.559\nBEZ-235,DOXORUBICIN,RKO,1.222,71.423\nBEZ-235,METHOTREXATE,A375,-5.787,64.519\nBORTEZOMIB,MITOMYCINE,A375,1.289,70.289\nAZD1775,BORTEZOMIB,A375,-1.189,70.209\nBORTEZOMIB,DOXORUBICIN,A375,-2.147,74.513\nBEZ-235,MK-5108,A375,-14.664,53.224\nBEZ-235,DASATINIB,A375,14.354,75.283\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "r313",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "ES2",
+      "MSTO",
+      "VCAP",
+      "PA1"
+    ]
+  },
+  "summary": "ES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

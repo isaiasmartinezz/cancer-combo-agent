@@ -1,0 +1,22 @@
+{
+  "id": "r262",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03601",
+      "E03620",
+      "E02489",
+      "E04517",
+      "E03612",
+      "E14259",
+      "E03603",
+      "E14250",
+      "E02472",
+      "E03913"
+    ],
+    "reason": "Test AZD1775+ZOLINZA across TP53-WT LNCAP and TP53-mutant SW837/OVCAR3/MDAMB436 against matched DEXAMETHASONE, GEMCITABINE+ZOLINZA, BEZ-235+MRK-003, and BEZ-235+ERLOTINIB comparators."
+  },
+  "summary": "not on the latest shortlist: ['E03601', 'E03603', 'E03612', 'E03620', 'E03913']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

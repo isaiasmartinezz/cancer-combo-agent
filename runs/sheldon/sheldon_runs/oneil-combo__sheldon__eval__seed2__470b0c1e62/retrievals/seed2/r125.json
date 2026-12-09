@@ -1,0 +1,22 @@
+{
+  "id": "r125",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03887",
+      "E03898",
+      "E04168",
+      "E04160",
+      "E04136",
+      "E04150",
+      "E03651",
+      "E03637",
+      "E03902",
+      "E02264"
+    ],
+    "reason": "Extend BEZ-235 genotype contrasts (DOXORUBICIN, METFORMIN, BORTEZOMIB) to RKO, VCAP, OVCAR3, HT144, UACC62, MSTO, A375 and probe BEZ-235+ERLOTINIB and AZD1775+BEZ-235 to reduce A375-BEZ-235 uncertainty and surface PD325901/MK-2206 pairs for Iteration 3."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

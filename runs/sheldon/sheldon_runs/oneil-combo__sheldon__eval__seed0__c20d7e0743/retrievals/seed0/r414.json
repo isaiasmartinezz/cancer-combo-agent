@@ -1,0 +1,20 @@
+{
+  "id": "r414",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E22633",
+      "E19747",
+      "E04048",
+      "E03892",
+      "E02598",
+      "E04849",
+      "E04888",
+      "E02626"
+    ],
+    "reason": "Test ZOLINZA with TopoI (TOPOTECAN) and Aurora-A kinase (MK-5108) in LNCAP to probe h18's kinase and Topo-class boundaries, plus top-predicted BEZ-235/AZD1775 comparators in LNCAP, SW-620, and OVCAR3."
+  },
+  "summary": "8 results (16 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nTOPOTECAN,ZOLINZA,LNCAP,-52.704,6.967\nMK-5108,ZOLINZA,LNCAP,-0.366,75.269\nBEZ-235,GEMCITABINE,SW-620,2.649,74.841\nBEZ-235,DOXORUBICIN,SW-620,1.92,71.81\nAZD1775,ERLOTINIB,OVCAR3,3.521,76.895\nBEZ-235,VINBLASTINE,LNCAP,2.805,80.982\nBEZ-235,VINORELBINE,LNCAP,4.025,80.962\nAZD1775,ETOPOSIDE,LNCAP,9.399,67.018\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "r235",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04058",
+      "E14393",
+      "E02732",
+      "E07958"
+    ],
+    "reason": "Test h11 candidate BEZ-235+L778123 (E04058) and non-PI3K RTK/RAS-pathway comparators (L778123+MITOMYCINE E14393, AZD1775+L778123 E02732, DASATINIB+LAPATINIB E07958) in BRAF V600E A375."
+  },
+  "summary": "not on the latest shortlist: ['E02732', 'E04058', 'E07958', 'E14393']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

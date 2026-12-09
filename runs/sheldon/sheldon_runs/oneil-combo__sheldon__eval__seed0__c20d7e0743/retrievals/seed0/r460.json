@@ -1,0 +1,16 @@
+{
+  "id": "r460",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "VINORELBINE",
+      "ERLOTINIB",
+      "PD325901",
+      "METHOTREXATE",
+      "MK-8776"
+    ]
+  },
+  "summary": "VINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nMETHOTREXATE: folic acid analogue; DHFR inhibitor; targets: Dihydrofolate reductase\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1",
+  "ok": true,
+  "evidence": []
+}

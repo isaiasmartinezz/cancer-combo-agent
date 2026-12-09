@@ -1,0 +1,17 @@
+{
+  "id": "r441",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E14032",
+      "E14029",
+      "E14017",
+      "E14001",
+      "E14020"
+    ],
+    "reason": "Test top-shortlisted GEMCITABINE+MK-8776 across five h22-relevant genotypes (KRAS-mutant SW-620 and NCIH2122, PIK3CA/MSI SK-OV-3, BRAF/PTEN A2058, and WT MSTO) using the final 5 slots to benchmark CHK1+gemcitabine against BEZ-235 combinations and capture strong hits."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "r431",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "ZOLINZA",
+      "AZD1775",
+      "BEZ-235",
+      "DINACICLIB",
+      "ERLOTINIB",
+      "VINORELBINE",
+      "DOXORUBICIN",
+      "BORTEZOMIB",
+      "MK-5108",
+      "MK-2206",
+      "TOPOTECAN",
+      "GEMCITABINE"
+    ]
+  },
+  "summary": "ZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)",
+  "ok": true,
+  "evidence": []
+}

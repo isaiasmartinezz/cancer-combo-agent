@@ -1,0 +1,11 @@
+{
+  "id": "r265",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "L778123",
+    "drug_b": "MITOMYCINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### L778123 + MITOMYCINE: their drug classes together (not these exact compounds)\n\n[PMID:19885006] (2009) Antitumor Effects of Camptothecin Combined with Conventional Anticancer Drugs on the Cervical and Uterine Squamous Cell Carcinoma Cell Line SiHa.\n...These results suggest that camptothecin may cause cell death in SiHa cells by inducing changes in mitochondrial membrane permeability, which leads to cytochrome c release and activation of caspase-3. This effect is also associated with increased formation of reactive oxygen species and depletion of GSH. Combination with other anticancer drugs (or signaling inhibitors) does not appear to increase the anti-tumor effect of camptothecin against SiHa cells, but rather may reduce it. Combination of camptothecin with other anticancer drugs does not seem to provide a benefit in the treatment of cervical and uterine cancer compared with camptothecin monotherapy.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "r135",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BORTEZOMIB",
+      "BEZ-235",
+      "SN-38",
+      "TOPOTECAN",
+      "DEXAMETHASONE",
+      "GELDANAMYCIN",
+      "MK-8669",
+      "MK-2206"
+    ]
+  },
+  "summary": "BORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT",
+  "ok": true,
+  "evidence": []
+}

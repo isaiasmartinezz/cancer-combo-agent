@@ -1,0 +1,8 @@
+{
+  "id": "r20",
+  "tool": "results_so_far",
+  "arguments": {},
+  "summary": "10 experiments run so far.\nHighest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nMITOMYCINE,PD325901,A427,9.057,68.706,0.663\nAZD1775,PD325901,A2058,6.387,67.377,0.594\nPACLITAXEL,ZOLINZA,VCAP,3.271,71.15,0.474\nPD325901,SN-38,UACC62,-0.681,56.5,0.03\nDOXORUBICIN,MK-2206,RKO,-2.254,73.028,-0.278\nMK-4827,MK-8669,RKO,15.918,51.436,-0.59\nBORTEZOMIB,MK-5108,HCT116,-15.698,55.453,-0.637\nERLOTINIB,MK-5108,ES2,4.57,33.818,-1.146\n\nLowest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nBORTEZOMIB,MK-5108,HCT116,-15.698,55.453,-0.637\nERLOTINIB,MK-5108,ES2,4.57,33.818,-1.146\nCYCLOPHOSPHAMIDE,GELDANAMYCIN,SW-620,-36.74,68.758,-1.869\n5-FU,TEMOZOLOMIDE,HT144,-26.503,15.957,-2.072\n\nTested pairs involving shortlisted drugs (pct_in_line: rank within the cell line, 1 = best):\ndrug_a,drug_b,lines_tested,mean_pct_in_line,best_line\n5-FU,TEMOZOLOMIDE,1,1.0,HT144\nAZD1775,PD325901,1,1.0,A2058\nMITOMYCINE,PD325901,1,1.0,A427\nPACLITAXEL,ZOLINZA,1,1.0,VCAP\nPD325901,SN-38,1,1.0,UACC62\n",
+  "ok": true,
+  "evidence": []
+}

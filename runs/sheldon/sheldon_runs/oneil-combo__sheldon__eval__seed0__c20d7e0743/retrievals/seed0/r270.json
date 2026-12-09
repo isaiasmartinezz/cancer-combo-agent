@@ -1,0 +1,22 @@
+{
+  "id": "r270",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03597",
+      "E02691",
+      "E02701",
+      "E02725",
+      "E02489",
+      "E02472",
+      "E04751",
+      "E09657",
+      "E03893",
+      "E02587"
+    ],
+    "reason": "Test top shortlisted WEE1/PI3K/CDK combinations across ATM/ARID1A/PI3K-stratified lines (HT144, UACC62, A2058, HCT116, LNCAP, MDAMB436, OVCAR3, SW837) while PARP pairs remain absent from the shortlist."
+  },
+  "summary": "10 results (126 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,ZOLINZA,HCT116,1.838,77.448\nAZD1775,GEMCITABINE,A2058,10.033,83.502\nAZD1775,GEMCITABINE,HT144,12.116,47.105\nAZD1775,GEMCITABINE,UACC62,8.444,69.736\nAZD1775,DEXAMETHASONE,SW837,-57.965,38.002\nAZD1775,DEXAMETHASONE,MDAMB436,-60.042,29.468\nBEZ-235,SUNITINIB,SW837,5.333,73.896\nDINACICLIB,GEMCITABINE,OVCAR3,-12.598,42.743\nBEZ-235,DOXORUBICIN,SW837,2.244,73.805\nAZD1775,ERLOTINIB,LNCAP,-2.537,68.83\n",
+  "ok": true,
+  "evidence": []
+}

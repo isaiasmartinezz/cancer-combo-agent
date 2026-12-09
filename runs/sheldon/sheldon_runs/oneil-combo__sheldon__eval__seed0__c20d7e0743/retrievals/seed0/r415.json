@@ -1,0 +1,22 @@
+{
+  "id": "r415",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03616",
+      "E00052",
+      "E03874",
+      "E04810",
+      "E10933",
+      "E10935",
+      "E10944",
+      "E13830",
+      "E13821",
+      "E04721"
+    ],
+    "reason": "Test AZD1775+ZOLINZA in SK-OV-3, 5-FU+AZD1775 in LNCAP, and MK-8776/GEMCITABINE/BEZ-235 combinations across LNCAP, MDAMB436, OVCAR3, and A375 to evaluate h19 specificity and find strong combinations."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

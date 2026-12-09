@@ -1,0 +1,17 @@
+{
+  "id": "r326",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04054",
+      "E04033",
+      "E04017",
+      "E04042",
+      "E02266"
+    ],
+    "reason": "Test whether BEZ-235 + GEMCITABINE (VCAP, MSTO, A2058, PA1) and AZD1775 + BEZ-235 (PIK3CA-amplified CAOV3) sustain top-quartile synergy/inhibition across altered and pathway-WT lines as alternatives to platinum partners."
+  },
+  "summary": "5 results (83 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,GEMCITABINE,VCAP,8.875,62.462\nBEZ-235,GEMCITABINE,MSTO,4.272,93.777\nBEZ-235,GEMCITABINE,A2058,9.258,82.362\nBEZ-235,GEMCITABINE,PA1,7.371,89.578\nAZD1775,BEZ-235,CAOV3,5.647,68.403\n",
+  "ok": true,
+  "evidence": []
+}

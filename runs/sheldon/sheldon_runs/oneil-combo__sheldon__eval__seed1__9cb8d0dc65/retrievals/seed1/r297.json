@@ -1,0 +1,22 @@
+{
+  "id": "r297",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04454",
+      "E04471",
+      "E04483",
+      "E03791",
+      "E03783",
+      "E03799",
+      "E04064",
+      "E03986",
+      "E09446",
+      "E17341"
+    ],
+    "reason": "Profile BEZ-235 with orthogonal shortlist partners (MK-8776, DEXAMETHASONE, L778123, GELDANAMYCIN) across MAPK/PI3K-altered (ES2, A2058) and pathway-WT (MSTO, PA1, VCAP) lines alongside ZOLINZA benchmarks."
+  },
+  "summary": "not on the latest shortlist: ['E03783', 'E03791', 'E03799', 'E04064', 'E04471']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

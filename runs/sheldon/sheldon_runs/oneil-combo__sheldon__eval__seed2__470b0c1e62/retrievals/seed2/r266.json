@@ -1,0 +1,22 @@
+{
+  "id": "r266",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02266",
+      "E02270",
+      "E02265",
+      "E04231",
+      "E04066",
+      "E04059",
+      "E07763",
+      "E14393",
+      "E04855",
+      "E04884"
+    ],
+    "reason": "Compare WEE1+BEZ-235 (h8) vs FTI/RTK+BEZ-235 and non-PI3K comparators (h11) vs tubulin+BEZ-235 (h12) and MITOMYCINE/DASATINIB controls (h13) across ovarian, lung, melanoma, and colorectal lines."
+  },
+  "summary": "10 results (119 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,CAOV3,5.647,68.403\nAZD1775,BEZ-235,ES2,4.823,67.353\nAZD1775,BEZ-235,A427,4.161,65.558\nBEZ-235,MITOMYCINE,NCIH2122,14.011,83.306\nBEZ-235,L778123,HT144,12.104,66.361\nBEZ-235,L778123,A427,-3.724,45.778\nDASATINIB,ERLOTINIB,A375,0.539,57.403\nL778123,MITOMYCINE,A375,-4.853,38.963\nBEZ-235,VINBLASTINE,NCIH2122,2.284,75.143\nBEZ-235,VINORELBINE,HCT116,1.393,62.186\n",
+  "ok": true,
+  "evidence": []
+}

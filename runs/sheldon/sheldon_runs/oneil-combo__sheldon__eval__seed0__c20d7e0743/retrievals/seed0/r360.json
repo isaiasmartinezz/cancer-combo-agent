@@ -1,0 +1,26 @@
+{
+  "id": "r360",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "OVCAR3",
+      "MDAMB436",
+      "VCAP",
+      "UWB1289",
+      "SW-620",
+      "A375",
+      "MSTO",
+      "PA1",
+      "NCIH1650",
+      "NCI-H460",
+      "OCUBM",
+      "SKMES1",
+      "A2058",
+      "T-47D",
+      "ES2"
+    ]
+  },
+  "summary": "OVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none\nNCIH1650: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: EGFR E746_A750delELREA; amplified drug targets: EGFR, SRC, TOP1\nNCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none\nOCUBM: Breast Carcinoma; MSI: MSS; driver mutations: TP53 G244S, STAT5B (protein change not given), POLQ V310G, PIK3CA H1047R, NIPBL (protein change not given), FLT4 Q423fs*4, KMT2C D1951fs*9; amplified drug targets: ERBB2\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none\nA2058: Melanoma; MSI: MSS; driver mutations: PTEN L112Q, MAP2K1 P124S, TP53 V274F, BRAF V600E, PTEN V175fs*3; amplified drug targets: none\nT-47D: Breast Carcinoma; MSI: MSS; driver mutations: ARID1A Q944*, TP53 L194F, PIK3CA H1047R; amplified drug targets: PIK3CA\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

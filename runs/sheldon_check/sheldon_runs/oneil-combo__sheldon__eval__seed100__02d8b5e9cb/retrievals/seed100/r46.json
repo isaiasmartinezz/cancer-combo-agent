@@ -1,0 +1,19 @@
+{
+  "id": "r46",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "MK-5108",
+      "ERLOTINIB",
+      "DASATINIB",
+      "DINACICLIB",
+      "PD325901",
+      "SORAFENIB",
+      "LAPATINIB"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nSORAFENIB: multi-kinase inhibitor (RAF, VEGFR, PDGFR-beta, KIT, FLT3, RET); targets: RAF proto-oncogene serine/threonine-protein kinase; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Serine/threonine-protein kinase B-raf; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor",
+  "ok": true,
+  "evidence": []
+}

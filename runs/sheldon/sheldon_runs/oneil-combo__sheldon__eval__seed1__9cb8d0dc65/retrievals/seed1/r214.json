@@ -1,0 +1,22 @@
+{
+  "id": "r214",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E10546",
+      "E14251",
+      "E20725",
+      "E08081",
+      "E08073",
+      "E17277",
+      "E17207",
+      "E17246",
+      "E16934",
+      "E16951"
+    ],
+    "reason": "Test MITOMYCINE with diverse partners in ES2/A2058/PA1 and replication-stress/CDK/CHK1 partners with ZOLINZA in TP53-WT/MAPK-WT MSTO to test h9 partner and genotype specificity and refresh the shortlist."
+  },
+  "summary": "10 results (140 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nDINACICLIB,ZOLINZA,MSTO,8.311,91.321\nGEMCITABINE,ZOLINZA,MSTO,3.398,94.081\nMK-8776,ZOLINZA,MSTO,13.351,96.029\nDASATINIB,MITOMYCINE,ES2,-7.539,56.116\nDASATINIB,MITOMYCINE,A2058,11.533,78.642\nMITOMYCINE,TEMOZOLOMIDE,A2058,4.063,74.859\nMITOMYCINE,SORAFENIB,ES2,-13.481,69.805\nMITOMYCINE,SUNITINIB,ES2,5.083,67.717\nMITOMYCINE,MK-4541,ES2,-12.771,49.258\nMITOMYCINE,MK-4541,PA1,-15.18,78.341\n",
+  "ok": true,
+  "evidence": []
+}

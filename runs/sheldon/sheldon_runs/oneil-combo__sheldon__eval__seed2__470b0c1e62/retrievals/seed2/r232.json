@@ -1,0 +1,22 @@
+{
+  "id": "r232",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02434",
+      "E02442",
+      "E02441",
+      "E02428",
+      "E02427",
+      "E02437",
+      "E08075",
+      "E04058",
+      "E02732",
+      "E08331"
+    ],
+    "reason": "Test h8 specificity and TP53/ATM independence across MSTO, OVCAR3, OV90, HT144, HCT116, NCIH2122, and A375 using AZD1775+DASATINIB/L778123, BEZ-235+L778123, MITOMYCINE+DASATINIB, and CHK1 contrast MK-8776+DASATINIB."
+  },
+  "summary": "10 results (139 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,DASATINIB,MSTO,1.232,76.667\nAZD1775,DASATINIB,OVCAR3,5.486,70.521\nAZD1775,DASATINIB,OV90,11.336,45.64\nAZD1775,DASATINIB,HT144,-11.762,15.28\nAZD1775,DASATINIB,HCT116,-23.028,39.26\nAZD1775,DASATINIB,NCIH2122,-52.897,31.293\nDASATINIB,MITOMYCINE,A375,18.98,75.997\nBEZ-235,L778123,A375,14.674,75.927\nAZD1775,L778123,A375,6.287,54.788\nDASATINIB,MK-8776,OVCAR3,14.187,64.075\n",
+  "ok": true,
+  "evidence": []
+}

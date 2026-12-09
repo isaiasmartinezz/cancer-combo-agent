@@ -1,0 +1,10 @@
+{
+  "id": "r434",
+  "tool": "drug_literature",
+  "arguments": {
+    "drug": "ERLOTINIB"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### ERLOTINIB: mechanism\n\n[PMID:30069756] (2018) Erlotinib.\n...Its tyrosine kinase activity plays a central role in mediating these processes and has been intensely studied to exploit it as a therapeutic target. Inhibitors of this pathway have been developed and assessed in trials with significant efficacy in clinical applications. The current review focuses in particular on the clinical data of EGFR tyrosine kinase inhibition in different tumour entities, preferably non-small cell lung cancer and pancreatic cancer with emphasis to the approved small molecule erlotinib. Its clinical applications, evidence-based efficacy and toxicity as well as predictive markers of response are discussed.\n\n[PMID:14682118] (2003) Erlotinib: preclinical investigations.\n...These considerations are supported by tumor models, including non-small-cell lung cancer models, showing dose-related antitumor effects up to high doses of erlotinib. Erlotinib exhibits additive antitumor effects when combined with chemotherapeutic agents (cisplatin, doxorubicin, paclitaxel, gemcitabine [Gemzar], and capecitabine [Xeloda]), radiation therapy, and other targeted agents (e.g., bevacizumab [Avastin]). Recent studies indicate that erlotinib inhibits the EGFRvIII mutant at concentrations higher than those required for inhibition of wild-type receptor. Ongoing investigation will help to determine optimal dosing and dose frequency of erlotinib in various cancers in the clinical setting.",
+  "ok": true,
+  "evidence": []
+}

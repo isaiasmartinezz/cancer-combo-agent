@@ -1,0 +1,19 @@
+{
+  "id": "r207",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MITOMYCINE",
+      "MK-4827",
+      "DINACICLIB",
+      "ZOLINZA",
+      "MK-8776",
+      "AZD1775",
+      "PD325901",
+      "ABT-888"
+    ]
+  },
+  "summary": "MITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r170",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E05930",
+      "E04292",
+      "E02888",
+      "E04448",
+      "E04643",
+      "E04253",
+      "E03668",
+      "E04526",
+      "E04221",
+      "E02271"
+    ],
+    "reason": "Test BORTEZOMIB+SN-38 (h3/h7), BEZ-235+MK-4541 (h5), AZD1775+MITOMYCINE & BEZ-235+MK-8776 & HCT116 ATM-mut AZD1775/MITOMYCINE+BEZ-235 (h4), and BEZ-235 comparators (SN-38, MK-2206, CARBOPLATIN, OXALIPLATIN) in A375 (h2/h6/h7)."
+  },
+  "summary": "10 results (170 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBORTEZOMIB,SN-38,A375,-4.193,61.111\nBEZ-235,MK-4541,A375,-30.738,48.6\nAZD1775,MITOMYCINE,A375,11.04,67.786\nBEZ-235,MK-8776,A375,5.239,67.233\nBEZ-235,SN-38,A375,8.066,67.561\nBEZ-235,MK-2206,A375,-20.423,55.873\nBEZ-235,CARBOPLATIN,A375,7.968,71.564\nBEZ-235,OXALIPLATIN,A375,1.165,59.27\nBEZ-235,MITOMYCINE,HCT116,3.028,64.236\nAZD1775,BEZ-235,HCT116,7.235,66.708\n",
+  "ok": true,
+  "evidence": []
+}

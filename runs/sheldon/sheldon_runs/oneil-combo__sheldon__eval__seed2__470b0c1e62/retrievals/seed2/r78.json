@@ -1,0 +1,22 @@
+{
+  "id": "r78",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09401",
+      "E09415",
+      "E09089",
+      "E09103",
+      "E18020",
+      "E18034",
+      "E16031",
+      "E03005",
+      "E18722",
+      "E14198"
+    ],
+    "reason": "Test all three h5 modulators (DEXAMETHASONE, MK-4541, METFORMIN) with TEMOZOLOMIDE or MK-4827 in A375 and MSTO alongside checkpoint/S-phase comparators."
+  },
+  "summary": "not on the latest shortlist: ['E03005', 'E09089', 'E09103', 'E09401', 'E09415']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

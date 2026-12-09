@@ -1,0 +1,22 @@
+{
+  "id": "r56",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04407",
+      "E04441",
+      "E04410",
+      "E04409",
+      "E04435",
+      "E04431",
+      "E04411",
+      "E04422",
+      "E03978",
+      "E03987"
+    ],
+    "reason": "Benchmark dual intra-pathway PI3K/mTOR stacking (BEZ-235 + MK-8669) across h1 co-altered KRAS/BRAF+PI3K/PTEN lines (A2058, UACC62, A427) and single-pathway controls (A375, SK-OV-3, OVCAR3, CAOV3, MDAMB436), plus BEZ-235 + GELDANAMYCIN in A2058 and HCT116."
+  },
+  "summary": "not on the latest shortlist: ['E03978', 'E03987', 'E04431']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

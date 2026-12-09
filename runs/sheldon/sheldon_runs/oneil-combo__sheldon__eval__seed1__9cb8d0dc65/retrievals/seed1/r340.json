@@ -1,0 +1,22 @@
+{
+  "id": "r340",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E20714",
+      "E20716",
+      "E03625",
+      "E03598",
+      "E22597",
+      "E14243",
+      "E22441",
+      "E08791",
+      "E16856",
+      "E10343"
+    ],
+    "reason": "Test h15 cross-lineage generalization of MK-8776+ZOLINZA (COLO320DM, EFM192B), neighbor AZD1775+ZOLINZA (VCAP, HT144), and ZOLINZA/DINACICLIB partner specificity across DNA-damage, antimetabolite, and kinase partners in ES2 and MSTO."
+  },
+  "summary": "10 results (73 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMK-8776,ZOLINZA,COLO320DM,12.38,75.72\nMK-8776,ZOLINZA,EFM192B,-9.622,62.744\nAZD1775,ZOLINZA,VCAP,2.641,64.66\nAZD1775,ZOLINZA,HT144,-0.381,55.028\nTEMOZOLOMIDE,ZOLINZA,MSTO,-1.653,86.006\nGEMCITABINE,ZOLINZA,ES2,2.715,84.83\nSUNITINIB,ZOLINZA,MSTO,-9.006,85.928\nDASATINIB,ZOLINZA,MSTO,23.598,94.588\nMETHOTREXATE,ZOLINZA,ES2,-10.017,55.172\nDINACICLIB,SUNITINIB,ES2,0.179,71.993\n",
+  "ok": true,
+  "evidence": []
+}

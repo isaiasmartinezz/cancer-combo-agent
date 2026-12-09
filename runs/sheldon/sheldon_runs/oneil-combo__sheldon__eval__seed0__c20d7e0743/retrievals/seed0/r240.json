@@ -1,0 +1,18 @@
+{
+  "id": "r240",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PACLITAXEL",
+      "VINBLASTINE",
+      "VINORELBINE",
+      "BEZ-235",
+      "AZD1775",
+      "ERLOTINIB",
+      "MK-8669"
+    ]
+  },
+  "summary": "PACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r60",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13347",
+      "E13360",
+      "E13369",
+      "E13366",
+      "E13356",
+      "E20501",
+      "E21437",
+      "E15587",
+      "E11843",
+      "E18863"
+    ],
+    "reason": "Establish GELDANAMYCIN+PACLITAXEL benchmarks in h5 target lines (OCUBM, SW-620, SK-OV-3, NCIH1650) plus HCT116, and test SORAFENIB, LAPATINIB, ERLOTINIB, and MK-4827 comparators in RTK-unamplified RKO."
+  },
+  "summary": "not on the latest shortlist: ['E13347', 'E13356', 'E13360', 'E13366', 'E13369']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

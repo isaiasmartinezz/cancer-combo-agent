@@ -1,0 +1,22 @@
+{
+  "id": "r199",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04919",
+      "E04939",
+      "E03604",
+      "E04917",
+      "E04944",
+      "E04948",
+      "E02278",
+      "E02902",
+      "E04927",
+      "E04923"
+    ],
+    "reason": "Run top-scoring shortlist combinations (BEZ-235 + ZOLINZA, AZD1775 + ZOLINZA, AZD1775 + BEZ-235, AZD1775 + MITOMYCINE) across TP53/DDR-WT (PA1, A427, MSTO) and DDR/MSI-mutant (LNCAP, HCT116) lines to test genotype selectivity of MITOMYCINE/checkpoint combinations and harvest strong hits while refreshing the shortlist."
+  },
+  "summary": "10 results (150 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ZOLINZA,COLO320DM,4.84,73.879\nBEZ-235,ZOLINZA,PA1,2.327,87.065\nAZD1775,ZOLINZA,MSTO,12.53,93.64\nBEZ-235,ZOLINZA,A427,-7.877,45.088\nBEZ-235,ZOLINZA,SKMES1,3.423,71.228\nBEZ-235,ZOLINZA,UACC62,2.219,71.376\nAZD1775,BEZ-235,MSTO,11.133,92.359\nAZD1775,MITOMYCINE,MSTO,5.257,88.065\nBEZ-235,ZOLINZA,LNCAP,7.895,80.766\nBEZ-235,ZOLINZA,HCT116,0.612,79.143\n",
+  "ok": true,
+  "evidence": []
+}

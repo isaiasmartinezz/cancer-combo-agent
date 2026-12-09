@@ -1,0 +1,22 @@
+{
+  "id": "r230",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09853",
+      "E09856",
+      "E09865",
+      "E09828",
+      "E09838",
+      "E09841",
+      "E09843",
+      "E20717",
+      "E10538",
+      "E03830"
+    ],
+    "reason": "Test DINACICLIB + MITOMYCINE across TP53/DDR-WT (PA1) and TP53/DDR/MSI-mutant lines (SK-OV-3, VCAP, A2058, HT144, LNCAP, MDAMB436) plus top ES2 CDK/CHK1 combinations to evaluate whether CDK/checkpoint inhibition outperforms MK-4827 and shows TP53/DDR selectivity."
+  },
+  "summary": "not on the latest shortlist: ['E03830', 'E09828', 'E09838', 'E09841', 'E09843']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

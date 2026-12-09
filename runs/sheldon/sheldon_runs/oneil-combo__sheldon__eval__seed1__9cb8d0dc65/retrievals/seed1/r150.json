@@ -1,0 +1,11 @@
+{
+  "id": "r150",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "CARBOPLATIN",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### CARBOPLATIN + ZOLINZA: together\n\n[PMID:23440592] (2013) Gliomas in children.\n...Approximately 80\u00a0% of childhood brainstem gliomas arise within the pons as diffuse intrinsic pontine gliomas (DIPG). When biopsied, these are usually HGGs and carry a dismal prognosis. Standard therapy is focal radiation (54-58\u00a0Gy), preferably on a clinical trial testing concurrent chemotherapy or biologic agent. No standard chemotherapy agent has impacted survival. The remaining 20\u00a0% of brainstem gliomas are low-grade, arise in the midbrain, dorsal medulla, or cervicomedullary junction, and are indolent in nature with a much better prognosis. Improvement in the outcome of all childhood gliomas will require increased knowledge of the underlying biology of these tumors, in order to treat with more biologically based and precise therapies.\n\n[PMID:40411295] (2025) Systematic profiling of cancer-fibroblast interactions reveals drug combinations in ovarian cancer.\n...Using both direct and indirect cell co-culture systems, we observed distinct changes in cancer cell proliferation, morphology, and secretome in the presence of fibroblasts. Furthermore, an imaging-based high-throughput drug screen of 528 oncology compounds revealed multiple drugs that showed altered efficacy in the co-culture conditions, demonstrating the role of fibroblasts in driving cancer cell resistance to treatment. Most importantly, our data identified the two drug combinations of Birinapant or Vorinostat with Carboplatin as promising treatments, exploiting the altered cancer cell phenotype in co-cultures. These findings were supported by the increased sensitivity of ex vivo cultures to these combinations.",
+  "ok": true,
+  "evidence": []
+}

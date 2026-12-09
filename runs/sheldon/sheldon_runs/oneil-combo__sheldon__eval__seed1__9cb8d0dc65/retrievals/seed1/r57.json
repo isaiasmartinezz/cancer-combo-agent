@@ -1,0 +1,22 @@
+{
+  "id": "r57",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03295",
+      "E03280",
+      "E02894",
+      "E17090",
+      "E17082",
+      "E02270",
+      "E17177",
+      "E17164",
+      "E17191",
+      "E04606"
+    ],
+    "reason": "Test h3 checkpoint-abrogation pairs (AZD1775+PD325901, AZD1775+MITOMYCINE, MK-8776+MITOMYCINE) in TP53-mutant lines (ES2, A2058, CAOV3, NCIH2122) alongside MITOMYCINE+PD325901 and BEZ-235+PD325901 comparators including TP53/ATM-WT NCI-H460."
+  },
+  "summary": "10 results (210 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,PD325901,NCIH2122,3.266,64.401\nAZD1775,PD325901,CAOV3,9.509,62.652\nAZD1775,MITOMYCINE,ES2,6.695,70.568\nMITOMYCINE,MK-8776,ES2,1.645,74.355\nMITOMYCINE,MK-8776,A2058,7.264,67.873\nAZD1775,BEZ-235,ES2,4.823,67.353\nMITOMYCINE,PD325901,NCI-H460,-2.242,63.858\nMITOMYCINE,PD325901,CAOV3,9.275,82.284\nMITOMYCINE,PD325901,SW-620,6.317,75.732\nBEZ-235,PD325901,CAOV3,12.963,57.566\n",
+  "ok": true,
+  "evidence": []
+}

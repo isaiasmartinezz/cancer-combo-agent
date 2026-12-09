@@ -1,0 +1,18 @@
+{
+  "id": "r319",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E06233",
+      "E06232",
+      "E11167",
+      "E21541",
+      "E03151",
+      "E03406"
+    ],
+    "reason": "Test non-kinase ZOLINZA comparators (BORTEZOMIB, DOXORUBICIN, PACLITAXEL) and AZD1775 kinase comparators in SW837, SW-620, and LNCAP to evaluate h14's partner-specificity and context claims."
+  },
+  "summary": "6 results (90 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBORTEZOMIB,ZOLINZA,SW837,3.596,72.119\nBORTEZOMIB,ZOLINZA,SW-620,0.896,87.771\nDOXORUBICIN,ZOLINZA,LNCAP,14.177,89.262\nPACLITAXEL,ZOLINZA,LNCAP,3.167,74.962\nAZD1775,MK-8776,SW-620,-32.496,56.273\nAZD1775,SUNITINIB,LNCAP,-7.167,60.21\n",
+  "ok": true,
+  "evidence": []
+}

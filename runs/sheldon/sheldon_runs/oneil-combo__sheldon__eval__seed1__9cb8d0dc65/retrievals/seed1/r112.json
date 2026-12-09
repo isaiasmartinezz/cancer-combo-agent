@@ -1,0 +1,23 @@
+{
+  "id": "r112",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PACLITAXEL",
+      "ZOLINZA",
+      "BORTEZOMIB",
+      "MK-5108",
+      "CYCLOPHOSPHAMIDE",
+      "GELDANAMYCIN",
+      "MITOMYCINE",
+      "CARBOPLATIN",
+      "OXALIPLATIN",
+      "AZD1775",
+      "BEZ-235",
+      "VINORELBINE"
+    ]
+  },
+  "summary": "PACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nCYCLOPHOSPHAMIDE: nitrogen mustard alkylating agent; acts on DNA; targets: DNA\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin",
+  "ok": true,
+  "evidence": []
+}

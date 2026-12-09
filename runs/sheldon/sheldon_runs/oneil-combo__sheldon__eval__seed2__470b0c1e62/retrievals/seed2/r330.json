@@ -1,0 +1,22 @@
+{
+  "id": "r330",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03769",
+      "E07824",
+      "E03884",
+      "E03886",
+      "E03880",
+      "E03892",
+      "E03879",
+      "E08092",
+      "E08090",
+      "E04079"
+    ],
+    "reason": "Test h16 ovarian/alteration enrichment for BEZ-235+DASATINIB in alteration-negative PA1, benchmark DASATINIB+ETOPOSIDE in OVCAR3, test cross-tissue breadth of BEZ-235+DOXORUBICIN vs BEZ-235+MITOMYCINE, and test KRAS-mutant NSCLC generalization of DASATINIB+MITOMYCINE."
+  },
+  "summary": "not on the latest shortlist: ['E03879', 'E03880', 'E03884', 'E03886', 'E03892']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

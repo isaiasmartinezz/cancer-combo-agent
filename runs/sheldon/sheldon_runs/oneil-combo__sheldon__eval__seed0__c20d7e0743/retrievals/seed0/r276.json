@@ -1,0 +1,18 @@
+{
+  "id": "r276",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02691",
+      "E02701",
+      "E02725",
+      "E02698",
+      "E02559",
+      "E03328"
+    ],
+    "reason": "Test TP53-mutant vs TP53-WT specificity of AZD1775+GEMCITABINE across melanoma (A2058 vs HT144/UACC62) and breast (EFM192B), plus partner specificity with DOXORUBICIN in OVCAR3 and SN-38 in TP53-WT LNCAP."
+  },
+  "summary": "not on the latest shortlist: ['E02691', 'E02698', 'E02701', 'E02725']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

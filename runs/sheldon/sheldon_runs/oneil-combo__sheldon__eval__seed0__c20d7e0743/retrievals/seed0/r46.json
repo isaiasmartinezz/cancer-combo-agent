@@ -1,0 +1,11 @@
+{
+  "id": "r46",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-4827",
+    "drug_b": "TEMOZOLOMIDE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MK-4827 + TEMOZOLOMIDE: together\n\n[PMID:34302977] (2021) Glioblastoma multiforme (GBM): An overview of current therapies and mechanisms of resistance.\n...Thus, durable GBM management will require the invention of innovative treatment strategies. In this review, we will describe biological and molecular targets for GBM therapy, the current status of pharmacologic therapy, prominent mechanisms of resistance, and new treatment approaches. To date, medical imaging is primarily used to determine the location, size and macroscopic morphology of GBM before, during, and after therapy. In the future, molecular and cellular imaging approaches will more dynamically monitor the expression of molecular targets and/or immune responses in the tumor, thereby enabling more immediate adaptation of tumor-tailored, targeted therapies.\n\n[PMID:35989659] (2022) Comparative Analyses of Poly(ADP-Ribose) Polymerase Inhibitors.\n...In cancer cell lines with DNA damage repair mutations, all PARPi decreased cell viability in H1048 but not TK6 cells, and only talazoparib decreased cell growth in DU145 cells at \u2264 tCavg concentrations. When combined with low dose TMZ, only talazoparib left-shifted the functional consequences of PARP trapping (S-phase arrest, apoptosis, S-phase double-stranded breaks) and reduced cell viability/growth in TK6 and DU145 cell lines at \u2264 tCavg, whereas the other inhibitors required high-dose TMZ. Our study suggests structural differences across PARPi may contribute to differences in PARP selectivity and off-target activities, which along with distinct pharmacokinetic properties, may influence inhibitor-specific toxicities in patients.",
+  "ok": true,
+  "evidence": []
+}

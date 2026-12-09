@@ -1,0 +1,22 @@
+{
+  "id": "r48",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03995",
+      "E03997",
+      "E03981",
+      "E03996",
+      "E04002",
+      "E03993",
+      "E04426",
+      "E04415",
+      "E03841",
+      "E03837"
+    ],
+    "reason": "Profile shortlisted BEZ-235 proteostasis/kinase/CDK pairs across STK11-mutant (NCI-H460, NCIH2122) vs STK11-WT NSCLC and high-uncertainty lines while updating the model shortlist for h5 pairs."
+  },
+  "summary": "10 results (230 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,GELDANAMYCIN,NCI-H460,3.554,83.868\nBEZ-235,GELDANAMYCIN,NCIH2122,2.843,86.327\nBEZ-235,GELDANAMYCIN,A427,1.649,56.78\nBEZ-235,GELDANAMYCIN,NCIH1650,3.135,67.502\nBEZ-235,GELDANAMYCIN,OVCAR3,-11.053,66.756\nBEZ-235,GELDANAMYCIN,MDAMB436,5.116,54.692\nBEZ-235,MK-8669,NCIH2122,29.087,83.5\nBEZ-235,MK-8669,ES2,19.618,67.654\nBEZ-235,DINACICLIB,NCIH2122,4.93,80.093\nBEZ-235,DINACICLIB,MDAMB436,3.025,59.548\n",
+  "ok": true,
+  "evidence": []
+}

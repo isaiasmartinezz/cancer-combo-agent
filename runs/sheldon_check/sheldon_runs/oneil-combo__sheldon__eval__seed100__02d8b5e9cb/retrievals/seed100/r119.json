@@ -1,0 +1,22 @@
+{
+  "id": "r119",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13208",
+      "E13213",
+      "E13195",
+      "E13182",
+      "E13197",
+      "E13390",
+      "E04430",
+      "E04664",
+      "E04550",
+      "E04157"
+    ],
+    "reason": "Test GELDANAMYCIN+MK-8669 and GELDANAMYCIN+PD325901 across RKO, SW-620, LNCAP, A2058, MDAMB436 alongside top BEZ-235 combinations in OV90 and RKO to compare against GELDANAMYCIN+PACLITAXEL."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

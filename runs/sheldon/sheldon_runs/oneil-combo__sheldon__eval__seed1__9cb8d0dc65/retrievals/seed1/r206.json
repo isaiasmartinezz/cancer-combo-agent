@@ -1,0 +1,28 @@
+{
+  "id": "r206",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "A427",
+      "NCI-H460",
+      "A375",
+      "RKO",
+      "NCIH1650",
+      "MSTO",
+      "MDAMB436",
+      "OVCAR3",
+      "UWB1289",
+      "A2058",
+      "SW-620",
+      "HCT116",
+      "HT144",
+      "OV90",
+      "PA1",
+      "VCAP",
+      "LNCAP"
+    ]
+  },
+  "summary": "A427: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12D; amplified drug targets: PIK3CA\nNCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nRKO: Colorectal Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, PRDM2 K1489fs*6, ARID1A P1115fs*46, ARID1A D1850fs*33, RNF6 L593fs*4, NBEA E44fs*2, NF1 Y628fs*3, NF1 N2341fs*5, KMT2B P1821fs*74, MSH6 Y1066fs*1, ACVR2A K437fs*5, BMPR2 N583fs*44, EP300 K292fs*25, EP300 M1470fs*26, NIPBL K603fs*11, KMT2C K2797fs*26, BCORL1 A74fs*20, BCORL1 P1681fs*20, AKT3 Q78K, BMPR2 E581G, KMT2D G3465*, PTPRB (protein change not given), PIK3CA H1047R, TRRAP R3063W, BRAF V600E; amplified drug targets: ABL1\nNCIH1650: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: EGFR E746_A750delELREA; amplified drug targets: EGFR, SRC, TOP1\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nOVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nA2058: Melanoma; MSI: MSS; driver mutations: PTEN L112Q, MAP2K1 P124S, TP53 V274F, BRAF V600E, PTEN V175fs*3; amplified drug targets: none\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nHCT116: Colorectal Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, PRDM2 V1490fs*74, KMT2D R2443fs*6, RNF6 N283fs*9, NBEA N1121fs*9, NF1 I679fs*21, NF1 P678fs*10, STAT5B Q368fs*2, SMARCA4 S122fs*7, KMT2B K553fs*46, KMT2B G1879fs*16, BAX E41fs*19, MSH6 F1088fs*5, ACVR2A K437fs*5, BMPR2 N583fs*44, PTPRT P1094fs*6, EP300 M1470fs*26, EP300 N1700fs*9, FLT4 Q423fs*70, KMT2C K2797fs*26, KMT2C I1344fs*1, CDKN2A E33fs*15, BCORL1 P1681fs*20, PIK3CA H1047R, FLT4 S1046L, ATM A1127V, KRAS G13D, ACVR2A K435*; amplified drug targets: none\nHT144: Melanoma; MSI: MSS; driver mutations: ATM W2845*, BRAF V600E; amplified drug targets: TOP1\nOV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nLNCAP: Prostate Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, ARID1A G285fs*78, PTEN K6fs*4, RNF6 L593fs*2, KMT2B V314fs*20, BAX E41fs*19, ACVR2A K437fs*5, PTPRT R881fs*20, KMT2C F4496fs*21, KMT2C E2798fs*11, RET R77H, ATM Q912*, PTPRB R92*, PTPRT D924G, KDR A1065T, PIK3R1 R639*, MALT1 (protein change not given), ARID1B E2204*, KMT2C (protein change not given); amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

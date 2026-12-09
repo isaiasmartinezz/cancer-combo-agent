@@ -1,0 +1,18 @@
+{
+  "id": "r341",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02288",
+      "E03893",
+      "E04582",
+      "E04572",
+      "E03997",
+      "E05518"
+    ],
+    "reason": "Benchmark BEZ-235 partners in KRAS-mutant lines (NCIH2122, HCT116, SW837) and BRAF V600E colorectal RKO to test h15 context-restriction and comparator claims."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "r163",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MITOMYCINE",
+      "ZOLINZA",
+      "GEMCITABINE",
+      "CYCLOPHOSPHAMIDE",
+      "ERLOTINIB",
+      "GELDANAMYCIN",
+      "MK-4541",
+      "L778123",
+      "METFORMIN"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nCYCLOPHOSPHAMIDE: nitrogen mustard alkylating agent; acts on DNA; targets: DNA\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial",
+  "ok": true,
+  "evidence": []
+}

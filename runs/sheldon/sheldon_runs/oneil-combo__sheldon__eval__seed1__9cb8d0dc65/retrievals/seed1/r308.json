@@ -1,0 +1,22 @@
+{
+  "id": "r308",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03691",
+      "E03682",
+      "E03703",
+      "E03672",
+      "E03676",
+      "E04462",
+      "E04471",
+      "E04454",
+      "E04532",
+      "E15109"
+    ],
+    "reason": "Test cross-lineage/WT efficacy of BEZ-235 + CARBOPLATIN and BEZ-235 + MK-8776 (including PA1, MSTO, HT144), benchmark BEZ-235 + OXALIPLATIN in ES2, and test ZOLINZA partner specificity with L778123 in MSTO."
+  },
+  "summary": "not on the latest shortlist: ['E03672', 'E03676', 'E04454', 'E04462', 'E04471']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

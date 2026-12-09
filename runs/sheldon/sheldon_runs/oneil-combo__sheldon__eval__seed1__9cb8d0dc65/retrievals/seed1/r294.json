@@ -1,0 +1,12 @@
+{
+  "id": "r294",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "MSTO"
+    ]
+  },
+  "summary": "MSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

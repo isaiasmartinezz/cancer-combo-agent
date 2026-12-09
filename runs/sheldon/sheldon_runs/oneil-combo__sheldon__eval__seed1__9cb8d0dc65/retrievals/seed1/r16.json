@@ -1,0 +1,17 @@
+{
+  "id": "r16",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PACLITAXEL",
+      "ZOLINZA",
+      "BORTEZOMIB",
+      "MK-5108",
+      "CYCLOPHOSPHAMIDE",
+      "GELDANAMYCIN"
+    ]
+  },
+  "summary": "PACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nCYCLOPHOSPHAMIDE: nitrogen mustard alkylating agent; acts on DNA; targets: DNA\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r112",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13362",
+      "E13369",
+      "E13353",
+      "E13351",
+      "E13400",
+      "E21395",
+      "E13439",
+      "E10631",
+      "E11021",
+      "E10634"
+    ],
+    "reason": "Exploit top GELDANAMYCIN+PACLITAXEL and PD325901 combinations across TP53/ATM-stratified lines (OVCAR3, SW-620, MDAMB436, LNCAP, OV90) while testing DNA-damaging topoisomerase poisons (SN-38, DOXORUBICIN) as matched comparators in TP53-mutant OV90 vs TP53-WT RKO."
+  },
+  "summary": "not on the latest shortlist: ['E10634', 'E11021', 'E13351', 'E13353', 'E13362']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

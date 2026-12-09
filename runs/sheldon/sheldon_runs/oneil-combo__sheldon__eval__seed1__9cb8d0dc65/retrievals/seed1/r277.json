@@ -1,0 +1,22 @@
+{
+  "id": "r277",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03791",
+      "E09446",
+      "E09454",
+      "E03820",
+      "E09475",
+      "E09445",
+      "E03783",
+      "E09438",
+      "E09443",
+      "E03815"
+    ],
+    "reason": "Test h16 across both drug pairs (BEZ-235+DEXAMETHASONE and DEXAMETHASONE+ZOLINZA) in predicted sensitive steroid/gynecologic/mesothelioma lines (ES2, MSTO, VCAP, EFM192B) and predicted resistant melanoma/colorectal lines (A2058, COLO320DM, SW837)."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

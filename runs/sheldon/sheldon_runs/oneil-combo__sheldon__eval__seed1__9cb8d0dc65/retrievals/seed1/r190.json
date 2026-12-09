@@ -1,0 +1,22 @@
+{
+  "id": "r190",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E11466",
+      "E11474",
+      "E04938",
+      "E04235",
+      "E04237",
+      "E04228",
+      "E04212",
+      "E04243",
+      "E04242",
+      "E04236"
+    ],
+    "reason": "Test h8 explicit pairs (ERLOTINIB+MITOMYCINE in A2058/ES2, BEZ-235+ZOLINZA in OVCAR3) alongside h2+h6 combination BEZ-235+MITOMYCINE across diverse tissues and genotypes on the shortlist."
+  },
+  "summary": "10 results (160 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nERLOTINIB,MITOMYCINE,A2058,-13.637,30.619\nERLOTINIB,MITOMYCINE,ES2,-8.436,38.575\nBEZ-235,ZOLINZA,OVCAR3,0.397,85.571\nBEZ-235,MITOMYCINE,OV90,3.492,61.081\nBEZ-235,MITOMYCINE,PA1,10.59,89.199\nBEZ-235,MITOMYCINE,MSTO,3.989,88.355\nBEZ-235,MITOMYCINE,A2058,10.436,76.898\nBEZ-235,MITOMYCINE,SW-620,7.122,73.367\nBEZ-235,MITOMYCINE,SKMES1,4.175,81.45\nBEZ-235,MITOMYCINE,OVCAR3,-1.596,63.939\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "r24",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BORTEZOMIB",
+      "SN-38",
+      "TOPOTECAN",
+      "GELDANAMYCIN"
+    ]
+  },
+  "summary": "BORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90",
+  "ok": true,
+  "evidence": []
+}

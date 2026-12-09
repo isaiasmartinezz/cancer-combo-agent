@@ -1,0 +1,19 @@
+method,seed,strong,picks_screened_twice,strong_without_them
+SHELDON,0,74,15,67
+SHELDON,1,54,24,47
+SHELDON,2,52,18,46
+Agent + literature,0,70,6,70
+Agent + literature,1,46,3,49
+Agent + literature,2,50,10,46
+"Agent, no literature",0,74,7,72
+"Agent, no literature",1,56,5,57
+"Agent, no literature",2,28,7,27
+Bayesian optimization,0,40,0,41
+Bayesian optimization,1,41,0,41
+Bayesian optimization,2,43,14,39
+Random from shortlist,0,62,6,62
+Random from shortlist,1,25,1,26
+Random from shortlist,2,58,14,56
+Random,0,11,1,11
+Random,1,8,9,10
+Random,2,8,6,6

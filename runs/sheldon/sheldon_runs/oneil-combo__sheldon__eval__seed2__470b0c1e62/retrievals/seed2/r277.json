@@ -1,0 +1,11 @@
+{
+  "id": "r277",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DASATINIB",
+    "drug_b": "DINACICLIB"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DASATINIB + DINACICLIB: together\n\n[PMID:40187494] (2025) A Probe-Based Target Engagement Assay for Kinases in Live Cells.\n...Comparing intracellular kinase profiles of the marketed drug dasatinib and the tool compound dinaciclib with the lysate-based kinobeads assay revealed excellent agreement in rank-order of binding. Dinaciclib showed a systematic shift to higher IC50s, suggesting that intracellular cosubstrate concentrations, cell penetration of the compound, as well as kinase localization and complexes in live cells influence target profiles. Further, we show that sepiapterin reductase SPR and multidrug resistance protein 1 ABCC1 are off-targets of kinase inhibitor scaffolds with potential implications on efficacy and safety.\n\n[PMID:30346968] (2018) Computationally-guided drug repurposing enables the discovery of kinase targets and inhibitors as new schistosomicidal agents.\n...mansoni and S. haematobium. In comparison with the human kinome, we explored these kinomes to identify potential targets of existing inhibitors which are unique to Schistosoma species, allowing us to identify novel targets and suggest approved drugs that might inhibit them. These include previously suggested schistosomicidal agents such as bosutinib, dasatinib, and imatinib as well as new inhibitors such as vandetanib, saracatinib, tideglusib, alvocidib, dinaciclib, and 22 newly identified targets such as CHK1, CDC2, WEE, PAKA, MEK1. Additionally, the primary and secondary targets in Schistosoma of those approved drugs are also suggested, allowing for the development of novel therapeutics against this important yet neglected disease.",
+  "ok": true,
+  "evidence": []
+}

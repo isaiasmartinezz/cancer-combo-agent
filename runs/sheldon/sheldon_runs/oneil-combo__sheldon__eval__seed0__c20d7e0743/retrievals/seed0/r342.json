@@ -1,0 +1,22 @@
+{
+  "id": "r342",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03138",
+      "E03122",
+      "E03137",
+      "E03328",
+      "E02450",
+      "E02442",
+      "E02433",
+      "E03369",
+      "E03564",
+      "E02860"
+    ],
+    "reason": "Test AZD1775+MK-8776 in remaining TP53-WT MSS lines (NCIH1650, A375, NCI-H460), AZD1775+SN-38 and +METHOTREXATE in excluded TP53-WT MSI LNCAP, and AZD1775 partner specificity (+DASATINIB, +SORAFENIB, +VINORELBINE) in TP53-mutant OVCAR3/MDAMB436/SW837."
+  },
+  "summary": "10 results (60 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,NCIH1650,11.84,66.758\nAZD1775,MK-8776,A375,25.113,76.436\nAZD1775,MK-8776,NCI-H460,17.811,56.067\nAZD1775,SN-38,LNCAP,-1.278,61.94\nAZD1775,DASATINIB,SW837,15.805,65.421\nAZD1775,DASATINIB,OVCAR3,5.486,70.521\nAZD1775,DASATINIB,MDAMB436,2.859,48.982\nAZD1775,SORAFENIB,MDAMB436,-10.188,53.43\nAZD1775,VINORELBINE,MDAMB436,-3.15,54.084\nAZD1775,METHOTREXATE,LNCAP,-20.11,50.081\n",
+  "ok": true,
+  "evidence": []
+}

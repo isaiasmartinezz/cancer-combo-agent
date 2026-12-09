@@ -1,0 +1,14 @@
+{
+  "id": "r303",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04454",
+      "E04462"
+    ],
+    "reason": "Test BEZ-235 + MK-8776 in ES2 (E04454, directly specified by h17) and MSTO (E04462, cross-lineage mesothelioma line matching PMID:36878102; VCAP E04483 and PA1 E04471 are not on the current top-50 shortlist)."
+  },
+  "summary": "2 results (98 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,MK-8776,ES2,7.297,83.204\nBEZ-235,MK-8776,MSTO,5.806,89.912\n",
+  "ok": true,
+  "evidence": []
+}

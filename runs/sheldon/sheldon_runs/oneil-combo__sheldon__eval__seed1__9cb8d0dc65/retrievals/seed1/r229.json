@@ -1,0 +1,22 @@
+{
+  "id": "r229",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17326",
+      "E17257",
+      "E20728",
+      "E21547",
+      "E21528",
+      "E21544",
+      "E10070",
+      "E10087",
+      "E06677",
+      "E03245"
+    ],
+    "reason": "Extend MITOMYCINE+ZOLINZA/SUNITINIB and replication-stress/cell-cycle combinations (MK-8776+ZOLINZA, DINACICLIB+MK-8776, CARBOPLATIN+MK-8776, PACLITAXEL+ZOLINZA/AZD1775) across lung, skin, and TP53-WT/mut ovarian lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

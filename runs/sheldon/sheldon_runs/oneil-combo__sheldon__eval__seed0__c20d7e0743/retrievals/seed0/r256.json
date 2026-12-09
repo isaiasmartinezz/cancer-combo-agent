@@ -1,0 +1,23 @@
+{
+  "id": "r256",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "ABT-888",
+      "BEZ-235",
+      "AZD1775",
+      "GEMCITABINE",
+      "DOXORUBICIN",
+      "DINACICLIB",
+      "ZOLINZA",
+      "TEMOZOLOMIDE",
+      "SN-38",
+      "TOPOTECAN",
+      "ETOPOSIDE"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II",
+  "ok": true,
+  "evidence": []
+}

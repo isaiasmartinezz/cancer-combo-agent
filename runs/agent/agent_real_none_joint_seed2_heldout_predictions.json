@@ -1,0 +1,520 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H6",
+   "drugs": [
+    "MK-4827",
+    "SORAFENIB"
+   ],
+   "statement": "MK-4827 plus SORAFENIB will achieve high joint scores across shortlist cell lines regardless of BRAF V600E status, extending the strong responses observed in both A375 and MSTO.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines with a BRAF V600E mutation."
+  },
+  {
+   "hypothesis_id": "H10",
+   "drugs": [
+    "SORAFENIB",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "Sorafenib plus temozolomide will achieve a high joint score in BRAF V600E-mutant cell lines such as A375.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry the BRAF V600E responder feature."
+  },
+  {
+   "hypothesis_id": "H20",
+   "drugs": [
+    "MK-4827",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "MK-4827 plus TEMOZOLOMIDE achieves high joint scores across both BRAF V600E-mutant lines (such as A375 at 0.903 joint) and BRAF-wild-type lines (such as MSTO at 1.391 joint), warranting testing in additional lines like UACC62 without restricting to BRAF V600E.",
+   "responder_feature": "BRAF V600E",
+   "status": "refuted",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines harboring BRAF V600E."
+  },
+  {
+   "hypothesis_id": "H24",
+   "drugs": [
+    "MK-4827",
+    "ZOLINZA"
+   ],
+   "statement": "MK-4827 plus ZOLINZA may achieve high joint scores in untested KRAS-mutant carcinoma lines (A427, HCT116, NCI-H460, NCIH2122, SW-620, SW837), though the best responder among nine lines tested so far (MSTO, 1.31 joint) lacks a KRAS mutation.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the only untested lines with KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H25",
+   "drugs": [
+    "MK-4827",
+    "ZOLINZA"
+   ],
+   "statement": "MK-4827 plus ZOLINZA will score high in ovarian carcinoma cell lines by combining clinical PARP1/2 sensitivity in ovarian cancer with HDAC-mediated impairment of DNA repair.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the only untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H26",
+   "drugs": [
+    "MK-4827",
+    "ZOLINZA"
+   ],
+   "statement": "MK-4827 plus ZOLINZA warrants testing in BRAF V600E melanoma lines A375 and A2058 based on A375's sensitivity to MK-4827 plus SORAFENIB, though BRAF V600E is not required given the strong response in BRAF-wild-type MSTO (1.123 joint).",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines with a BRAF V600E mutation."
+  },
+  {
+   "hypothesis_id": "H40",
+   "drugs": [
+    "ETOPOSIDE",
+    "ZOLINZA"
+   ],
+   "statement": "ETOPOSIDE plus ZOLINZA may score highly in TP53-mutant cell lines via combined topoisomerase II DNA damage and HDAC inhibition, though TP53 loss-of-function is not required given the 0.996 joint score in TP53-wild-type MSTO.",
+   "responder_feature": "TP53 loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "These five lines carry TP53 loss-of-function mutations, including truncating variants in NCIH520, RPMI7951, SKMEL30, and UWB1289+BRCA1 plus TP53 R273H in HT29."
+  },
+  {
+   "hypothesis_id": "H48",
+   "drugs": [
+    "MK-2206",
+    "ZOLINZA"
+   ],
+   "statement": "MK-2206 plus ZOLINZA may score highly in cell lines with PIK3CA mutation or amplification due to heightened dependence on PI3K-AKT survival signaling alongside HDAC inhibition, though PIK3CA alteration is not required given the 1.152 joint score in PIK3CA-wild-type MSTO.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 have PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H54",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 plus ZOLINZA will achieve high joint scores broadly across cell lines regardless of BRAF V600E status by blocking PI3K/mTOR survival signaling alongside HDAC-mediated pro-apoptotic gene expression.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines with BRAF V600E."
+  },
+  {
+   "hypothesis_id": "H69",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "AZD1775 plus MK-8776 will achieve high joint scores across both KRAS-mutant and KRAS-wild-type cell lines by simultaneously inhibiting WEE1 and CHK1 to exploit replication stress.",
+   "responder_feature": "KRAS mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the only untested lines with KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H70",
+   "drugs": [
+    "SORAFENIB",
+    "ZOLINZA"
+   ],
+   "statement": "SORAFENIB plus ZOLINZA will achieve high joint scores in BRAF V600E-mutant cell lines by concurrently blocking RAF-driven MAPK signaling and inhibiting HDACs.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines carrying BRAF V600E."
+  },
+  {
+   "hypothesis_id": "H72",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "AZD1775 plus MK-8776 will achieve high joint scores across cell lines with elevated replication stress\u2014including both ATM-mutant lines and ATM-wild-type lines such as MSTO and A427\u2014by simultaneously inhibiting WEE1 and CHK1.",
+   "responder_feature": "ATM mutation",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H77",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 plus ZOLINZA will achieve high joint scores broadly across cell lines, including both PTEN-mutant lines such as A2058 and UACC62 and PTEN-wild-type lines, by blocking PI3K/mTOR survival signaling alongside HDAC-mediated pro-apoptotic chromatin remodeling.",
+   "responder_feature": "PTEN mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H80",
+   "drugs": [
+    "BEZ-235",
+    "LAPATINIB"
+   ],
+   "statement": "BEZ-235 plus LAPATINIB will achieve high joint scores in ERBB2-amplified cell lines by concurrently blocking HER2/EGFR receptor signaling and downstream PI3K/mTOR survival signaling.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H81",
+   "drugs": [
+    "MK-5108",
+    "SN-38"
+   ],
+   "statement": "MK-5108 plus SN-38 will achieve high joint scores in TOP1-amplified cell lines by combining topoisomerase I-mediated DNA damage with Aurora A kinase inhibition to disrupt mitotic checkpoint recovery.",
+   "responder_feature": "TOP1 amplification",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with TOP1 amplification."
+  },
+  {
+   "hypothesis_id": "H85",
+   "drugs": [
+    "LAPATINIB",
+    "MK-2206"
+   ],
+   "statement": "LAPATINIB plus MK-2206 will achieve a high joint score in ERBB2-amplified cell lines by concurrently blocking HER2/EGFR receptor signaling and downstream AKT survival signaling.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H86",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 plus ERLOTINIB will achieve high joint scores in PIK3CA-altered cell lines by simultaneously inhibiting PI3K/mTOR signaling and upstream EGFR-mediated feedback.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations and NCIH520 and UWB1289+BRCA1 carry PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H92",
+   "drugs": [
+    "ETOPOSIDE",
+    "MK-2206"
+   ],
+   "statement": "ETOPOSIDE plus MK-2206 achieves high joint scores across tested lines (0.82 mean line percentile across 5 lines, best in PIK3CA-wild-type MSTO), and may also show strong activity in PIK3CA-mutant lines by blocking AKT-mediated survival signaling during topoisomerase II-induced DNA damage.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the only untested lines with PIK3CA mutations."
+  },
+  {
+   "hypothesis_id": "H93",
+   "drugs": [
+    "AZD1775",
+    "DOXORUBICIN"
+   ],
+   "statement": "AZD1775 plus DOXORUBICIN will achieve high joint scores in ovarian cell lines with TP53 mutations by abrogating the G2/M checkpoint during topoisomerase II-induced DNA damage.",
+   "responder_feature": "ovarian TP53 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is the only untested ovarian carcinoma line with a TP53 mutation (TP53 R209fs*6)."
+  },
+  {
+   "hypothesis_id": "H104",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "MITOMYCINE plus ZOLINZA will achieve high joint scores in additional cell lines by pairing DNA crosslinking with HDAC inhibition, without restricting the prediction to KRAS-mutant lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the only untested lines with KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H105",
+   "drugs": [
+    "MK-2206",
+    "ZOLINZA"
+   ],
+   "statement": "MK-2206 plus ZOLINZA will achieve high joint scores in PTEN-mutant lines such as A2058, LNCAP, and UACC62, though across six tested lines its overall score is moderate (0.578) despite a 1.058 joint score in PTEN-wild-type MSTO.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H110",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB plus MK-2206 will achieve a high joint score in EGFR-mutant NCIH1650, although EGFR mutation is not required for response given that EGFR-wild-type MSTO already scored 1.058 joint.",
+   "responder_feature": "EGFR mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an EGFR mutation."
+  },
+  {
+   "hypothesis_id": "H111",
+   "drugs": [
+    "AZD1775",
+    "MK-2206"
+   ],
+   "statement": "AZD1775 plus MK-2206 will achieve a high joint score in PIK3CA-altered cell lines such as shortlisted A427 by combining AKT inhibition with WEE1 G2/M checkpoint abrogation.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 have PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H112",
+   "drugs": [
+    "BEZ-235",
+    "PACLITAXEL"
+   ],
+   "statement": "BEZ-235 plus PACLITAXEL will achieve a high joint score in PTEN-mutant cell lines such as shortlisted LNCAP by suppressing PI3K/mTOR survival signaling during taxane-induced mitotic arrest.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H116",
+   "drugs": [
+    "CARBOPLATIN",
+    "MK-2206"
+   ],
+   "statement": "CARBOPLATIN plus MK-2206 will achieve high joint scores in PTEN-mutant cell lines because AKT inhibition can block PI3K/AKT-driven survival signaling and sensitize cells to platinum-induced DNA damage.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H118",
+   "drugs": [
+    "AZD1775",
+    "SORAFENIB"
+   ],
+   "statement": "AZD1775 plus SORAFENIB will achieve high joint scores in BRAF V600E-mutant cell lines by concurrently inhibiting RAF signaling and the WEE1 G2/M DNA-damage checkpoint.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines with BRAF V600E."
+  },
+  {
+   "hypothesis_id": "H120",
+   "drugs": [
+    "BEZ-235",
+    "SN-38"
+   ],
+   "statement": "BEZ-235 plus SN-38 will achieve high joint scores in cell lines with PIK3CA, PIK3R1, or PTEN alterations by suppressing constitutive PI3K/AKT survival signaling during topoisomerase I-induced DNA damage.",
+   "responder_feature": "PIK3CA, PIK3R1, or PTEN alteration",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1",
+    "ZR751"
+   ],
+   "reason": "These five lines harbor PIK3CA mutations (A2780, HT29), PIK3CA amplification (NCIH520, UWB1289+BRCA1), or a PTEN mutation (ZR751)."
+  },
+  {
+   "hypothesis_id": "H125",
+   "drugs": [
+    "ERLOTINIB",
+    "ETOPOSIDE"
+   ],
+   "statement": "ERLOTINIB plus ETOPOSIDE can achieve high joint scores independently of EGFR mutation or amplification, as seen in EGFR-wild-type MSTO, potentially via EGFR-independent mechanisms such as ABC transporter inhibition.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H126",
+   "drugs": [
+    "AZD1775",
+    "TOPOTECAN"
+   ],
+   "statement": "AZD1775 plus TOPOTECAN will achieve high joint scores in ATM-mutant cell lines such as LNCAP because WEE1 inhibition abrogates the G2/M checkpoint in cells with impaired ATM-mediated DNA damage signaling.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H127",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN will achieve high joint scores in PTEN-mutant cell lines such as LNCAP by blocking constitutive PI3K/mTOR survival signaling during topoisomerase II-induced DNA damage.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H128",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN will achieve high joint scores in untested PIK3CA-mutant cell lines (HCT116, NCI-H460, OCUBM, RKO, SK-OV-3, and T-47D) by suppressing PI3K/mTOR-driven survival during topoisomerase I inhibition, building on its 1.156 joint score in PTEN/PIK3R1-mutant LNCAP.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the only untested lines with PIK3CA mutations."
+  },
+  {
+   "hypothesis_id": "H130",
+   "drugs": [
+    "SORAFENIB",
+    "TOPOTECAN"
+   ],
+   "statement": "SORAFENIB plus TOPOTECAN may achieve a high joint score in LNCAP if LNCAP's unverified RET R77H and KDR A1065T variants confer sensitivity to SORAFENIB that pairs favorably with TOPOTECAN.",
+   "responder_feature": "RET and KDR mutations",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line carries both RET and KDR mutations."
+  },
+  {
+   "hypothesis_id": "H132",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 plus GEMCITABINE will achieve a high joint score in PTEN-mutant cell lines such as LNCAP by blocking PI3K/mTOR survival signaling during gemcitabine-induced replication stress.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H135",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "statement": "BEZ-235 plus MK-8776 will achieve a high joint score in ATM-mutant cell lines such as LNCAP by combining PI3K/mTOR survival blockade with CHK1 checkpoint abrogation.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H140",
+   "drugs": [
+    "BEZ-235",
+    "CARBOPLATIN"
+   ],
+   "statement": "BEZ-235 plus CARBOPLATIN will achieve high joint scores in ATM-mutant cell lines such as LNCAP by combining platinum-induced DNA damage with PI3K/mTOR survival blockade.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line has an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H141",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 plus BEZ-235 will achieve high joint scores in PTEN-mutant cell lines such as LNCAP by pairing PI3K/mTOR pathway suppression with PARP inhibition.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  }
+ ]
+}

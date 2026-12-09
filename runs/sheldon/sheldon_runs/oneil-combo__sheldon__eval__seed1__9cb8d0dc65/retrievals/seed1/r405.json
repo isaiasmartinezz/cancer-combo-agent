@@ -1,0 +1,22 @@
+{
+  "id": "r405",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03143",
+      "E03124",
+      "E03153",
+      "E03150",
+      "E03133",
+      "E03152",
+      "E02728",
+      "E02699",
+      "E02923",
+      "E02707"
+    ],
+    "reason": "Test top-shortlisted AZD1775+MK-8776 across diverse genotypes/tissues and benchmark AZD1775+GEMCITABINE/MITOMYCINE in h22 comparator lines VCAP, ES2, and MSTO."
+  },
+  "summary": "10 results (23 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,OV90,14.891,62.882\nAZD1775,MK-8776,CAOV3,-6.59,63.342\nAZD1775,MK-8776,T-47D,4.902,16.003\nAZD1775,MK-8776,SKMES1,6.795,89.172\nAZD1775,MK-8776,LNCAP,-2.793,66.226\nAZD1775,MK-8776,SW837,16.081,70.742\nAZD1775,GEMCITABINE,VCAP,18.168,76.623\nAZD1775,GEMCITABINE,ES2,0.425,78.405\nAZD1775,MITOMYCINE,VCAP,3.152,61.338\nAZD1775,GEMCITABINE,MSTO,6.048,96.036\n",
+  "ok": true,
+  "evidence": []
+}

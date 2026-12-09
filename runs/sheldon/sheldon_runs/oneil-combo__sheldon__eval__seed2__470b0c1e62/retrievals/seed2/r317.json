@@ -1,0 +1,17 @@
+{
+  "id": "r317",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "NCIH2122",
+      "EFM192B",
+      "COLO320DM",
+      "DLD1",
+      "SW837",
+      "VCAP"
+    ]
+  },
+  "summary": "NCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nCOLO320DM: genetics unknown (no confident Cell Model Passports match)\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4",
+  "ok": true,
+  "evidence": []
+}

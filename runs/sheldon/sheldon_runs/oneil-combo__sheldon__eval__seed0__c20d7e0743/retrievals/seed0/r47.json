@@ -1,0 +1,11 @@
+{
+  "id": "r47",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-4827",
+    "drug_b": "BEZ-235"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "r367",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "ES2",
+      "A2058",
+      "CAOV3",
+      "COLO320DM",
+      "DLD1",
+      "UACC62",
+      "UWB1289",
+      "A375",
+      "OV90",
+      "SKMES1",
+      "SW837",
+      "T-47D",
+      "OCUBM"
+    ]
+  },
+  "summary": "ES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nA2058: Melanoma; MSI: MSS; driver mutations: PTEN L112Q, MAP2K1 P124S, TP53 V274F, BRAF V600E, PTEN V175fs*3; amplified drug targets: none\nCAOV3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 Q136*, BCORL1 W1557*; amplified drug targets: BCR, PIK3CA, PIK3CB\nCOLO320DM: genetics unknown (no confident Cell Model Passports match)\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nUACC62: Melanoma; MSI: MSS; driver mutations: TRRAP S722F, BRAF V600E, PTEN P248fs*5; amplified drug targets: none\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nOV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nT-47D: Breast Carcinoma; MSI: MSS; driver mutations: ARID1A Q944*, TP53 L194F, PIK3CA H1047R; amplified drug targets: PIK3CA\nOCUBM: Breast Carcinoma; MSI: MSS; driver mutations: TP53 G244S, STAT5B (protein change not given), POLQ V310G, PIK3CA H1047R, NIPBL (protein change not given), FLT4 Q423fs*4, KMT2C D1951fs*9; amplified drug targets: ERBB2",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r407",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "GEMCITABINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + GEMCITABINE: together\n\n[PMID:32180106] (2020) Targeting MYC-driven replication stress in medulloblastoma with AZD1775 and gemcitabine.\n...Synergy was confirmed by in vitro live cell imaging, ex vivo slice culture models, and in vivo studies using orthotopic and flank xenograft models. WEE1 expression was significantly higher in Group 3 and 4 medulloblastoma patients. The WEE1 inhibitor AZD1775 synergized with inhibitors of nucleotide synthesis, including gemcitabine. AZD1775 with gemcitabine suppressed proliferation and induced apoptosis. Ex vivo modeling demonstrated efficacy in Group 3 medulloblastoma patients, and in vivo modeling confirmed that combining AZD1775 and gemcitabine effectively suppressed tumor growth. Our results identified a potent new synergistic treatment combination for MYC-driven medulloblastoma that warrants exploration in early phase clinical trials.\n\n[PMID:31471286] (2019) Targeting WEE1 in Pancreatic Cancer.\nAccording to results from a phase I/II trial, the investigational WEE1 inhibitor adavosertib combined with gemcitabine and radiation is well tolerated and may benefit patients with locally advanced pancreatic adenocarcinoma by increasing both systemic and local disease control.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "r246",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04075",
+      "E04065",
+      "E04073",
+      "E07763",
+      "E08543"
+    ],
+    "reason": "Test BEZ-235+L778123 across KRAS-mutant lung/CRC lines (NCIH2122, HCT116, NCI-H460) and non-PI3K ERLOTINIB/SORAFENIB comparators (DASATINIB+ERLOTINIB, DASATINIB+SORAFENIB) in BRAF V600E A375 for h11."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r378",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "SUNITINIB",
+      "DOXORUBICIN",
+      "TOPOTECAN",
+      "MK-4827",
+      "MK-8776",
+      "PACLITAXEL",
+      "VINORELBINE",
+      "VINBLASTINE",
+      "BEZ-235",
+      "MK-2206",
+      "MK-8669"
+    ]
+  },
+  "summary": "SUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR",
+  "ok": true,
+  "evidence": []
+}

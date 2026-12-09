@@ -1,0 +1,22 @@
+{
+  "id": "r273",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02489",
+      "E02472",
+      "E02470",
+      "E04517",
+      "E14267",
+      "E14259",
+      "E03597",
+      "E02314",
+      "E17992",
+      "E02605"
+    ],
+    "reason": "Run direct h11 comparators (DEXAMETHASONE, MRK-003, GEMCITABINE+ZOLINZA, BORTEZOMIB, ERLOTINIB) in LNCAP, SW837, SW-620, OVCAR3, MDAMB436 plus AZD1775+ZOLINZA in HCT116 and MK-2206+ZOLINZA in LNCAP."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

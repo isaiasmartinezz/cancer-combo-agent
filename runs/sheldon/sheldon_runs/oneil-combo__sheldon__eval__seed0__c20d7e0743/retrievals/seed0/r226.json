@@ -1,0 +1,22 @@
+{
+  "id": "r226",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02697",
+      "E02726",
+      "E02716",
+      "E02715",
+      "E02706",
+      "E02719",
+      "E02700",
+      "E02717",
+      "E02728",
+      "E03464"
+    ],
+    "reason": "Test AZD1775+GEMCITABINE across TP53-WT MSI/DDR lines (HCT116, RKO), TP53-mut lines (OVCAR3, SK-OV-3, UWB1289, MDAMB436, VCAP, DLD1), and TP53-WT MSS control (PA1), plus AZD1775+TEMOZOLOMIDE in TP53-mut SW837."
+  },
+  "summary": "10 results (144 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,GEMCITABINE,DLD1,12.929,70.108\nAZD1775,GEMCITABINE,UWB1289,10.913,84.809\nAZD1775,GEMCITABINE,PA1,-3.406,71.178\nAZD1775,GEMCITABINE,OVCAR3,21.69,91.456\nAZD1775,GEMCITABINE,MDAMB436,17.639,72.598\nAZD1775,GEMCITABINE,SK-OV-3,1.539,73.51\nAZD1775,GEMCITABINE,HCT116,1.418,78.446\nAZD1775,GEMCITABINE,RKO,-5.379,79.378\nAZD1775,GEMCITABINE,VCAP,18.168,76.623\nAZD1775,TEMOZOLOMIDE,SW837,-68.497,45.553\n",
+  "ok": true,
+  "evidence": []
+}

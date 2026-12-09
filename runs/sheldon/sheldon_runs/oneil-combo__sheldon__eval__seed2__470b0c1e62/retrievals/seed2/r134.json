@@ -1,0 +1,11 @@
+{
+  "id": "r134",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BORTEZOMIB",
+    "drug_b": "BEZ-235"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

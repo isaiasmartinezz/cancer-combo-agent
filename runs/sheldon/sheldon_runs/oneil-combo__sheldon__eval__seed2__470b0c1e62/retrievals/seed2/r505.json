@@ -1,0 +1,22 @@
+{
+  "id": "r505",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03490",
+      "E03495",
+      "E03339",
+      "E03347",
+      "E02944",
+      "E02593",
+      "E11521",
+      "E11522",
+      "E09852",
+      "E09859"
+    ],
+    "reason": "Weigh h18-h22 across TOP1 vs MITOMYCINE with AZD1775 (NCIH2122, OVCAR3, SW837), AZD1775+kinase (MK-2206/ERLOTINIB in NCIH2122), ERLOTINIB+MK-2206 (MSTO, NCI-H460), and DINACICLIB+MITOMYCINE (OVCAR3, SW-620)."
+  },
+  "summary": "10 results (10 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,TOPOTECAN,NCIH2122,-0.784,72.846\nAZD1775,TOPOTECAN,OVCAR3,17.574,95.574\nAZD1775,SN-38,OVCAR3,26.381,72.442\nAZD1775,SN-38,SW837,12.869,54.996\nAZD1775,MK-2206,NCIH2122,1.322,73.322\nAZD1775,ERLOTINIB,NCIH2122,1.945,76.794\nERLOTINIB,MK-2206,MSTO,32.819,97.158\nERLOTINIB,MK-2206,NCI-H460,8.923,49.352\nDINACICLIB,MITOMYCINE,OVCAR3,-13.024,44.021\nDINACICLIB,MITOMYCINE,SW-620,4.283,84.19\n",
+  "ok": true,
+  "evidence": []
+}

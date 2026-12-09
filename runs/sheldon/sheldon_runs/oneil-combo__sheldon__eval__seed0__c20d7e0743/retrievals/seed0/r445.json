@@ -1,0 +1,20 @@
+{
+  "id": "r445",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02721",
+      "E02589",
+      "E02784",
+      "E13821",
+      "E13830",
+      "E10935",
+      "E10944",
+      "E17524"
+    ],
+    "reason": "Test AZD1775+GEMCITABINE in untested TP53-mutant MSS SKMES1 (E02721) and compare AZD1775, GEMCITABINE, and MK-8776 specificity across MDAMB436, OVCAR3, and LNCAP."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

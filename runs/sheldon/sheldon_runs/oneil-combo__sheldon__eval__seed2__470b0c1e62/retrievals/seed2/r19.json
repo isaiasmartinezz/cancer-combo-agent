@@ -1,0 +1,15 @@
+{
+  "id": "r19",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "A375",
+      "OCUBM",
+      "MDAMB436",
+      "UWB1289"
+    ]
+  },
+  "summary": "A375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nOCUBM: Breast Carcinoma; MSI: MSS; driver mutations: TP53 G244S, STAT5B (protein change not given), POLQ V310G, PIK3CA H1047R, NIPBL (protein change not given), FLT4 Q423fs*4, KMT2C D1951fs*9; amplified drug targets: ERBB2\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "r200",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "VINBLASTINE",
+      "VINORELBINE",
+      "PACLITAXEL",
+      "MK-5108",
+      "MITOMYCINE",
+      "AZD1775"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase",
+  "ok": true,
+  "evidence": []
+}

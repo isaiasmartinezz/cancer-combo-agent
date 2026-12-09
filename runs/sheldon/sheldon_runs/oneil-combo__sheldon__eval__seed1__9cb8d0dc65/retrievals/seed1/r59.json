@@ -1,0 +1,19 @@
+{
+  "id": "r59",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E01930",
+      "E16973",
+      "E01529",
+      "E04606",
+      "E04625",
+      "E04639",
+      "E17164"
+    ],
+    "reason": "Test second-line ABT-888+PD325901 (NCIH2122) for h5, compare PARP+MITOMYCINE (MK-4827 vs ABT-888) in ES2, and test high-predicted PI3K/mTOR+MEK (BEZ-235+PD325901) and MITOMYCINE+PD325901 across CAOV3, OV90, VCAP."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

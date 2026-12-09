@@ -1,0 +1,22 @@
+{
+  "id": "r110",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04433",
+      "E04413",
+      "E04416",
+      "E04431",
+      "E04435",
+      "E04425",
+      "E04424",
+      "E04441",
+      "E04108",
+      "E04615"
+    ],
+    "reason": "Benchmark BEZ-235+MK-8669 across DLD1 (vs BEZ-235+GELDANAMYCIN), h2-highlighted RTK/AKT2/MTOR-amplified lines (OVCAR3, SK-OV-3, NCIH1650), and top-predicted CRC/NSCLC/melanoma lines, alongside BEZ-235+LAPATINIB and BEZ-235+PD325901 in LNCAP."
+  },
+  "summary": "not on the latest shortlist: ['E04413', 'E04416', 'E04424', 'E04425', 'E04433']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

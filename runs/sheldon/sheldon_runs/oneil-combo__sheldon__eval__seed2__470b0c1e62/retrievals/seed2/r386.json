@@ -1,0 +1,17 @@
+{
+  "id": "r386",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "DLD1",
+      "VCAP",
+      "EFM192B",
+      "COLO320DM",
+      "MDAMB436",
+      "T-47D"
+    ]
+  },
+  "summary": "DLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nCOLO320DM: genetics unknown (no confident Cell Model Passports match)\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nT-47D: Breast Carcinoma; MSI: MSS; driver mutations: ARID1A Q944*, TP53 L194F, PIK3CA H1047R; amplified drug targets: PIK3CA",
+  "ok": true,
+  "evidence": []
+}

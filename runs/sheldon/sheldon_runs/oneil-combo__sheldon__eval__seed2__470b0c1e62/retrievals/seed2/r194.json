@@ -1,0 +1,13 @@
+{
+  "id": "r194",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "DASATINIB"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein",
+  "ok": true,
+  "evidence": []
+}

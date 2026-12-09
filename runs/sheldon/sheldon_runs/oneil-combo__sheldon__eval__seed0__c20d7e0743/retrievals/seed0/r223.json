@@ -1,0 +1,22 @@
+{
+  "id": "r223",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04927",
+      "E03619",
+      "E14266",
+      "E03640",
+      "E04576",
+      "E04030",
+      "E04147",
+      "E05335",
+      "E02333",
+      "E02489"
+    ],
+    "reason": "Test both h11 primary pairs (E04927 BEZ-235+ZOLINZA in LNCAP, E03619 AZD1775+ZOLINZA in SW-620) alongside GEMCITABINE+ZOLINZA in SW-620 (E14266) and key LNCAP/SW-620/SW837 comparators from the active shortlist."
+  },
+  "summary": "not on the latest shortlist: ['E02333', 'E03619', 'E03640', 'E04030', 'E04576']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

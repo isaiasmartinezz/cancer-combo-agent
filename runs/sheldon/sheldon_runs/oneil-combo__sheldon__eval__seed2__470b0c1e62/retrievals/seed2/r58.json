@@ -1,0 +1,22 @@
+{
+  "id": "r58",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E19048",
+      "E19049",
+      "E19045",
+      "E19047",
+      "E19041",
+      "E05632",
+      "E05618",
+      "E05633",
+      "E13120",
+      "E13121"
+    ],
+    "reason": "Resolve MK-4827 shortlist anchoring across diverse tissues/genotypes while profiling BORTEZOMIB and GELDANAMYCIN against MK-4827 in MSTO, A375, and NCI-H460 so BORTEZOMIB + SN-38/TOPOTECAN/GELDANAMYCIN can enter the shortlist."
+  },
+  "summary": "not on the latest shortlist: ['E05632', 'E05633', 'E13121', 'E19041', 'E19045']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

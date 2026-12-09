@@ -1,0 +1,20 @@
+{
+  "id": "r462",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03838",
+      "E09847",
+      "E09886",
+      "E09574",
+      "E09535",
+      "E04816",
+      "E04036",
+      "E04409"
+    ],
+    "reason": "Test BEZ-235+DINACICLIB in non-KRAS MSTO and benchmark DINACICLIB and BEZ-235 partners in NCIH2122 and A375 to evaluate h21 specificity and performance."
+  },
+  "summary": "not on the latest shortlist: ['E03838', 'E04036', 'E04409', 'E04816', 'E09535']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

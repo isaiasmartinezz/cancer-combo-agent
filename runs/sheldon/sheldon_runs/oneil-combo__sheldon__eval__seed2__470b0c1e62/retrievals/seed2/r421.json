@@ -1,0 +1,16 @@
+{
+  "id": "r421",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MITOMYCINE",
+      "VINORELBINE",
+      "MK-8669",
+      "MRK-003",
+      "L778123"
+    ]
+  },
+  "summary": "MITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nMRK-003: gamma-secretase inhibitor (blocks Notch signaling); targets: Gamma-secretase\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I",
+  "ok": true,
+  "evidence": []
+}

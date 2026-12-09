@@ -1,0 +1,21 @@
+{
+  "id": "r90",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "GELDANAMYCIN",
+      "PACLITAXEL",
+      "PD325901",
+      "AZD1775",
+      "ERLOTINIB",
+      "VINBLASTINE",
+      "VINORELBINE",
+      "MK-4541",
+      "DEXAMETHASONE",
+      "BORTEZOMIB"
+    ]
+  },
+  "summary": "GELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome",
+  "ok": true,
+  "evidence": []
+}

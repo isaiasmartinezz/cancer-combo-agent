@@ -1,0 +1,15 @@
+{
+  "id": "r49",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "NCI-H460",
+      "T-47D",
+      "A375",
+      "PA1"
+    ]
+  },
+  "summary": "NCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none\nT-47D: Breast Carcinoma; MSI: MSS; driver mutations: ARID1A Q944*, TP53 L194F, PIK3CA H1047R; amplified drug targets: PIK3CA\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

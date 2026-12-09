@@ -1,0 +1,18 @@
+{
+  "id": "r211",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03835",
+      "E02527",
+      "E02528",
+      "E02502",
+      "E02524",
+      "E09664"
+    ],
+    "reason": "Directly test hypothesis h12 comparing BEZ-235+DINACICLIB in LNCAP (E03835) against AZD1775+DINACICLIB across SW-620, SW837, DLD1, SK-OV-3 (E02527, E02528, E02502, E02524) and DINACICLIB+GEMCITABINE in SW-620 (E09664)."
+  },
+  "summary": "6 results (164 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DINACICLIB,LNCAP,6.717,81.676\nAZD1775,DINACICLIB,SW-620,-4.683,72.094\nAZD1775,DINACICLIB,SW837,0.312,71.592\nAZD1775,DINACICLIB,DLD1,4.106,64.99\nAZD1775,DINACICLIB,SK-OV-3,-16.158,45.878\nDINACICLIB,GEMCITABINE,SW-620,-3.414,76.406\n",
+  "ok": true,
+  "evidence": []
+}

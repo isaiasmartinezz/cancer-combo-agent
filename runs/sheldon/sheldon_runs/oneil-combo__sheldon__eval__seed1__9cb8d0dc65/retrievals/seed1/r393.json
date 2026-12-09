@@ -1,0 +1,22 @@
+{
+  "id": "r393",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03120",
+      "E03136",
+      "E03157",
+      "E03139",
+      "E03144",
+      "E03151",
+      "E03135",
+      "E03130",
+      "E03145",
+      "E03137"
+    ],
+    "reason": "Test AZD1775 + MK-8776 head-to-head in BEZ-235+MK-8776 benchmark lines (A2058, MSTO, VCAP, NCIH2122) and across replication-stressed vs TP53-WT backgrounds (OVCAR3, SW-620, MDAMB436, HT144, PA1, NCI-H460)."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "r191",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "BEZ-235",
+      "MITOMYCINE",
+      "MK-4827",
+      "MK-8776"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1",
+  "ok": true,
+  "evidence": []
+}

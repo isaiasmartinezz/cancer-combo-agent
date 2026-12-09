@@ -1,0 +1,22 @@
+{
+  "id": "r63",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E19048",
+      "E19045",
+      "E19042",
+      "E19056",
+      "E19057",
+      "E19047",
+      "E05618",
+      "E17396",
+      "E13106",
+      "E18956"
+    ],
+    "reason": "De-anchor the MK-4827-dominated shortlist by testing MK-4827 across four distinct partner classes in A375 and MK-4827+TEMOZOLOMIDE across TP53/ATM-deficient vs intact lines so h4 pairs can enter future shortlists."
+  },
+  "summary": "not on the latest shortlist: ['E19042', 'E19045', 'E19047', 'E19048', 'E19056']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

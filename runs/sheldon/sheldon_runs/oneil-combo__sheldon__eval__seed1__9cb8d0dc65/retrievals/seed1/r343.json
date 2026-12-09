@@ -1,0 +1,22 @@
+{
+  "id": "r343",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E08783",
+      "E08800",
+      "E08794",
+      "E08805",
+      "E08812",
+      "E08781",
+      "E08809",
+      "E08785",
+      "E04727",
+      "E11162"
+    ],
+    "reason": "Test whether DASATINIB+ZOLINZA generalizes across ovary (ES2, PA1), lung (NCIH2122, SKMES1), prostate (VCAP), colon (DLD1), and skin (UACC62, HT144), plus ES2 controls BEZ-235+SUNITINIB and DOXORUBICIN+ZOLINZA."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

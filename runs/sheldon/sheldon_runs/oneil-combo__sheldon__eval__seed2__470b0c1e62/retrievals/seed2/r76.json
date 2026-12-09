@@ -1,0 +1,22 @@
+{
+  "id": "r76",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E05618",
+      "E13120",
+      "E13106",
+      "E18722",
+      "E18736",
+      "E13886",
+      "E09947",
+      "E03005",
+      "E18800",
+      "E18814"
+    ],
+    "reason": "Test shortlisted BORTEZOMIB and GELDANAMYCIN pairs with MK-4827 plus high-ranked A375/MSTO comparators to benchmark MSTO/A375 line-adjusted joint scores and reduce MK-4827 shortlist anchoring."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

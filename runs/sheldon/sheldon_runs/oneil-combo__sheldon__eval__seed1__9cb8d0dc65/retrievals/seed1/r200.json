@@ -1,0 +1,22 @@
+{
+  "id": "r200",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09828",
+      "E02902",
+      "E03604",
+      "E10546",
+      "E03838",
+      "E02278",
+      "E04917",
+      "E04919",
+      "E04939",
+      "E04921"
+    ],
+    "reason": "Test DINACICLIB + MITOMYCINE (A2058), AZD1775 + MITOMYCINE (MSTO), and top replication-stress/PI3K/HDAC/CDK combinations across MSTO, A427, COLO320DM, PA1, and EFM192B."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

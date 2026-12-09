@@ -1,0 +1,11 @@
+{
+  "id": "r89",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MITOMYCINE",
+    "drug_b": "MK-8776"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MITOMYCINE + MK-8776: their drug classes together (not these exact compounds)\n\n[PMID:38396735] (2024) In-Silico Identification of Novel Pharmacological Synergisms: The Trabectedin Case.\n...To show its effectiveness, we selected trabectedin as a case-study drug. We retrieved eight transcriptional cancer datasets including controls and samples treated with trabectedin or its analog lurbinectedin. We compared gene signature associated with each dataset to the 476,251 signatures from the Connectivity Map database. The most significant connections referred to mitomycin-c, topoisomerase II inhibitors, a PKC inhibitor, a Chk1 inhibitor, an antifungal agent, and an antagonist of the glutamate receptor. Genes coherently modulated by the drugs were involved in cell cycle, PPARalpha, and Rho GTPases pathways. Our in-silico approach for drug synergism identification showed that trabectedin modulates specific pathways that are shared with other drugs, suggesting possible synergisms.",
+  "ok": true,
+  "evidence": []
+}

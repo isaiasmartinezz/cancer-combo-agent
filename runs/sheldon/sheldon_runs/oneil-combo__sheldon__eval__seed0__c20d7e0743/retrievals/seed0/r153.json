@@ -1,0 +1,22 @@
+{
+  "id": "r153",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04158",
+      "E04166",
+      "E04938",
+      "E03651",
+      "E03963",
+      "E03971",
+      "E04626",
+      "E04634",
+      "E02286",
+      "E02294"
+    ],
+    "reason": "Test shortlisted literal h5 pair METFORMIN+BEZ-235 and h5 component drugs (ZOLINZA, BORTEZOMIB, ETOPOSIDE, PD325901) plus AZD1775+BEZ-235 comparators in OVCAR3 and SW837 where BEZ-235+MK-8669 achieved top joint scores."
+  },
+  "summary": "not on the latest shortlist: ['E02286', 'E02294', 'E03651', 'E03963', 'E04158']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

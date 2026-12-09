@@ -1,0 +1,22 @@
+{
+  "id": "r213",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04927",
+      "E03619",
+      "E03796",
+      "E02488",
+      "E03190",
+      "E02839",
+      "E06232",
+      "E14266",
+      "E03835",
+      "E02527"
+    ],
+    "reason": "Directly test h11 primary pairs (BEZ-235+ZOLINZA in LNCAP, AZD1775+ZOLINZA in SW-620) against all six explicitly named hormone, Notch, metabolic, and non-kinase ZOLINZA comparators plus top-predicted DINACICLIB kinase-anchor benchmarks in both lines."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

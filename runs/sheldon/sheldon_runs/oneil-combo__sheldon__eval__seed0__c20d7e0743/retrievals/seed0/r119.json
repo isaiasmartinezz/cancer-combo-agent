@@ -1,0 +1,22 @@
+{
+  "id": "r119",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04431",
+      "E04444",
+      "E04439",
+      "E04407",
+      "E04441",
+      "E04108",
+      "E02286",
+      "E02284",
+      "E03835",
+      "E03640"
+    ],
+    "reason": "Test BEZ-235+MK-8669 across OVCAR3 (AKT2/MTOR-amp), VCAP, SW837, A2058, UACC62; AZD1775+BEZ-235 in h2-highlighted OCUBM (ERBB2-amp) and OVCAR3; and BEZ-235 with LAPATINIB, DINACICLIB, and BORTEZOMIB in LNCAP."
+  },
+  "summary": "not on the latest shortlist: ['E02284', 'E03640', 'E03835', 'E04108', 'E04407']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

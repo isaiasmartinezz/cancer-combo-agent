@@ -1,0 +1,22 @@
+{
+  "id": "r98",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13369",
+      "E11255",
+      "E12893",
+      "E07862",
+      "E11840",
+      "E11879",
+      "E11258",
+      "E05917",
+      "E08923",
+      "E13353"
+    ],
+    "reason": "Test h5 RTK inhibitors (erlotinib, lapatinib, dasatinib) in RTK-unamplified comparators (OV90, RKO) and shortlist candidates in h5 lines (SW-620, SK-OV-3) plus breast comparator MDAMB436 to probe h5 specificity and update the shortlist."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

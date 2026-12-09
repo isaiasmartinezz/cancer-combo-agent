@@ -1,0 +1,16 @@
+{
+  "id": "r152",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "COLO320DM",
+      "EFM192B",
+      "NCIH1650",
+      "VCAP",
+      "A427"
+    ]
+  },
+  "summary": "COLO320DM: genetics unknown (no confident Cell Model Passports match)\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nNCIH1650: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: EGFR E746_A750delELREA; amplified drug targets: EGFR, SRC, TOP1\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nA427: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12D; amplified drug targets: PIK3CA",
+  "ok": true,
+  "evidence": []
+}

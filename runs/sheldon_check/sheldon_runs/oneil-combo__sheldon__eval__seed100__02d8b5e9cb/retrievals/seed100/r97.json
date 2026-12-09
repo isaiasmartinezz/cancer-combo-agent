@@ -1,0 +1,11 @@
+{
+  "id": "r97",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MRK-003",
+    "drug_b": "PACLITAXEL"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MRK-003 + PACLITAXEL: together\n\n[PMID:25072022] (2014) Inhibition of notch signaling in combination with Paclitaxel reduces platinum-resistant ovarian tumor growth.\n...The addition of GSI did not alter the effect of P/C in platinum-sensitive tumors. Interestingly, although the response of each tumor to chronic GSI exposure did not correlate with its endogenous level of Notch expression, GSI did negatively affect Notch signaling in an acute setting. Inhibiting the Notch signaling cascade with a GSI reduces primary human xenograft growth in vivo. GSI synergized with conventional cytotoxic chemotherapy only in the platinum-resistant OvCa models with single agent paclitaxel. These findings suggest inhibition of the Notch pathway in concert with taxane therapy may hold promise for treatment of platinum-resistant OvCa.\n\n[PMID:25104330] (2014) Discovery of biomarkers predictive of GSI response in triple-negative breast cancer and adenoid cystic carcinoma.\n...Immunohistochemical staining of N1-ICD in TNBC xenografts correlated with responsiveness, and expression levels of the direct Notch target gene HES4 correlated with outcome in patients with TNBC. Activating NOTCH1 point mutations were also identified in other solid tumors, including adenoid cystic carcinoma (ACC). Notably, ACC primary tumor xenografts with activating NOTCH1 mutations and high N1-ICD levels were sensitive to GSI, whereas N1-ICD-low tumors without NOTCH1 mutations were resistant. NOTCH1 mutations, immunohistochemical staining for activated NOTCH1, and HES4 expression are biomarkers that can be used to identify solid tumors that are likely to respond to GSI-based therapies.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r41",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "DEXAMETHASONE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + DEXAMETHASONE: their drug classes together (not these exact compounds)\n\n[PMID:42682823] (2026) Antibody-drug conjugates and beyond in platinum-resistant ovarian cancer: A comprehensive review of emergent strategies.\n...systemic approaches have demonstrated survival improvements in PROC even in biomarker-unselected populations, including the addition of the glucocorticoid receptor antagonist relacorilant to nab-paclitaxel and immune-chemotherapy combinations such as pembrolizumab plus paclitaxel with or without bevacizumab. Future directions aim to prioritize synergistic combinations to overcome resistance. This includes pairing ADCs with replication stress inhibitors like ATR inhibitors and WEE1 inhibitors or integrating them with next-generation immuno-oncology platforms such as bispecifics, T-cell engagers, and cancer vaccines, as well as the integration of dynamic biomarkers and quantitative tools to define optimal treatment sequencing and improve patient outcomes in this challenging disease setting.",
+  "ok": true,
+  "evidence": []
+}

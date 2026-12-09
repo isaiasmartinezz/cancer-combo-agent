@@ -1,0 +1,665 @@
+{
+ "standing": [
+  "h27",
+  "h28",
+  "h29"
+ ],
+ "shelved": [
+  {
+   "id": "h1",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h6"
+  },
+  {
+   "id": "h2",
+   "status": "shelved",
+   "reason": "refined into h10"
+  },
+  {
+   "id": "h3",
+   "status": "shelved",
+   "reason": "refined into h11"
+  },
+  {
+   "id": "h4",
+   "status": "shelved",
+   "reason": "refined into h12"
+  },
+  {
+   "id": "h5",
+   "status": "shelved",
+   "reason": "Although ABT-888 + PD325901 failed in MSS DDR-intact ES2 (-34.957 synergy) while MK-4827 + MK-8669 showed 15.918 synergy in MSI/MSH6/ARID1A-mutant RKO (o16, o25, o49), h5 fails across every test of task performance and generalizability: MK-4827 + MK-8669 remained capped at 51.436% inhibition (joint -0.59, 0.50 line percentile) with no PARP + mTOR/MEK pair reaching >55% inhibition or top joint scores across 60-140 experiments (o50, o51, o104), ABT-888 proved severely antagonistic with both PD325901 and MITOMYCINE in ES2 and VCAP (o48, o91), and all PARP + mTOR/MEK pairs in MSI/DDR lines remain absent from the shortlist with the hypothesis budget exhausted (o51, o104). Shelve h5 because no part of the PARP + mTOR/MEK claim wins on joint score."
+  },
+  {
+   "id": "h6",
+   "status": "shelved",
+   "reason": "refined into h13"
+  },
+  {
+   "id": "h7",
+   "status": "shelved",
+   "reason": "All six observations refute h7 with zero supporting evidence: MITOMYCINE + MK-4827 averaged only 0.64 mean_pct_in_line across 6 tested lines (below the 0.70 threshold) and dropped completely off the top-50 shortlist alongside BEZ-235 + MK-4827 across 80-140 experiments (o79, o95, o104); MITOMYCINE and checkpoint/HDAC combinations achieved top joint scores and >94% inhibition in TP53/ATM/MMR-WT MSTO and PA1 (o80, o96, o100), refuting TP53/DDR/MSI-mutant selectivity; and HDAC (ZOLINZA) and CDK (DINACICLIB) partners substantially outperformed MK-4827 with MITOMYCINE across genotypes (o97). Shelve h7."
+  },
+  {
+   "id": "h8",
+   "status": "shelved",
+   "reason": "refined into h14"
+  },
+  {
+   "id": "h9",
+   "status": "shelved",
+   "reason": "refined into h15"
+  },
+  {
+   "id": "h10",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h19"
+  },
+  {
+   "id": "h11",
+   "status": "shelved",
+   "reason": "not selected in round 3"
+  },
+  {
+   "id": "h12",
+   "status": "shelved",
+   "reason": "not selected in round 3"
+  },
+  {
+   "id": "h13",
+   "status": "shelved",
+   "reason": "not selected in round 3"
+  },
+  {
+   "id": "h14",
+   "status": "shelved",
+   "reason": "not selected in round 3"
+  },
+  {
+   "id": "h15",
+   "status": "shelved",
+   "reason": "refined into h20"
+  },
+  {
+   "id": "h16",
+   "status": "shelved",
+   "reason": "Directly and completely refuted with 0 supporting and 3 refuting observations (o110, o111, o112, plus o107). In the exact lineages h16 predicted to be sensitive (ovarian ES2 and mesothelioma MSTO), all four remaining shortlist experiments produced negative Loewe synergy: BEZ-235 + DEXAMETHASONE in ES2 (E03791: -47.753 synergy, 45.151% inhibition, joint -3.354) and MSTO (E03799: -2.129 synergy, 60.333% inhibition), and DEXAMETHASONE + ZOLINZA in ES2 (E09446: -42.578 synergy, 42.15% inhibition) and MSTO (E09454: -28.217 synergy despite 74.601% inhibition) (o110, o111). DEXAMETHASONE + L778123 also failed catastrophically in ES2 (-28.893 synergy, 7.07% inhibition; o107, o112), and the shortlist model downgraded remaining DEXAMETHASONE pairs across all lineages (pred_mean -1.12 to -1.52; o112)."
+  },
+  {
+   "id": "h17",
+   "status": "shelved",
+   "reason": "refined into h21"
+  },
+  {
+   "id": "h18",
+   "status": "shelved",
+   "reason": "Refuted on both test arms in the target line ES2 (o106, o108): neither L778123 + MITOMYCINE (E14399: -7.818 synergy, 39.03% inhibition) nor BEZ-235 + L778123 (E04064: +0.455 synergy, 64.038% inhibition) reached h18's >=3.0 Loewe synergy, >=65% growth inhibition, or >=0.70 pct_in_line thresholds. While the comparative clause held because BEZ-235 + METFORMIN (-28.91 to -43.38 synergy across ES2, VCAP, and MSTO) and DEXAMETHASONE + L778123 (-28.893 synergy, 7.07% inhibition in ES2) were severely antagonistic (o107), no positive prenylation or complex-I efficacy remains to pursue."
+  },
+  {
+   "id": "h19",
+   "status": "shelved",
+   "reason": "refined into h22"
+  },
+  {
+   "id": "h20",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h24"
+  },
+  {
+   "id": "h21",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h25"
+  },
+  {
+   "id": "h22",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h26"
+  },
+  {
+   "id": "h23",
+   "status": "shelved",
+   "reason": "superseded in its local loop by h24"
+  },
+  {
+   "id": "h24",
+   "status": "shelved",
+   "reason": "refined into h27"
+  },
+  {
+   "id": "h25",
+   "status": "shelved",
+   "reason": "refined into h28"
+  },
+  {
+   "id": "h26",
+   "status": "shelved",
+   "reason": "refined into h29"
+  }
+ ],
+ "restated": [
+  {
+   "id": "S1",
+   "statement": "Dual replication-stress and checkpoint targeting with MITOMYCINE and ZOLINZA sustains at least 0.75 mean_pct_in_line across multiple lineages.",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "multi-lineage",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 13,
+   "score": 0.67,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S2",
+   "statement": "Dual replication-stress and checkpoint targeting with GEMCITABINE and MK-8776 sustains at least 0.75 mean_pct_in_line across multiple tissues and outperforms AZD1775 plus MK-8776 in several lines.",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "MSTO",
+    "NCIH2122",
+    "OVCAR3",
+    "UACC62",
+    "VCAP"
+   ],
+   "responder_feature": "BRAF/PTEN melanoma",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 9,
+   "score": 0.787,
+   "responder_gap": 0.151,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S3",
+   "statement": "Dual replication-stress and checkpoint targeting with AZD1775 and MK-8776 sustains at least 0.75 mean_pct_in_line across 26 lines and achieves high Loewe synergy in MSTO.",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "MSTO",
+    "NCIH2122"
+   ],
+   "responder_feature": "multi-lineage",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 26,
+   "score": 0.607,
+   "responder_gap": 0.181,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S4",
+   "statement": "Dual replication-stress and checkpoint targeting with AZD1775 and MITOMYCINE sustains at least 0.75 mean_pct_in_line across 6 lines.",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [],
+   "responder_feature": "multi-lineage",
+   "rationale": "Restated from SHELDON hypothesis h27.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 6,
+   "score": 0.74,
+   "responder_gap": null,
+   "critiqued_at": null,
+   "source_id": "h27"
+  },
+  {
+   "id": "S5",
+   "statement": "Crosslinker-free RNR and CHK1 co-blockade with GEMCITABINE and MK-8776 achieves super-additive Loewe synergy and greater than 73% growth inhibition.",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "ES2",
+    "MSTO",
+    "OVCAR3",
+    "SK-OV-3",
+    "UACC62",
+    "VCAP"
+   ],
+   "responder_feature": "TP53/DDR-altered, BRAF+PTEN melanoma, or pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h28.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 9,
+   "score": 0.787,
+   "responder_gap": 0.277,
+   "critiqued_at": null,
+   "source_id": "h28"
+  },
+  {
+   "id": "S6",
+   "statement": "Crosslinker-free WEE1 and CHK1 co-blockade with AZD1775 and MK-8776 achieves super-additive Loewe synergy and greater than 73% growth inhibition.",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "ES2",
+    "MSTO",
+    "OVCAR3",
+    "SK-OV-3",
+    "VCAP"
+   ],
+   "responder_feature": "TP53/DDR-altered or pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h28.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 26,
+   "score": 0.607,
+   "responder_gap": 0.472,
+   "critiqued_at": null,
+   "source_id": "h28"
+  },
+  {
+   "id": "S7",
+   "statement": "BEZ-235 plus MK-8776 achieves activity restricted to BRAF/MAP2K1-altered and pathway-WT mesothelioma lines.",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "ES2",
+    "MSTO"
+   ],
+   "responder_feature": "BRAF/MAP2K1-altered or pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h28.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 5,
+   "score": 0.558,
+   "responder_gap": 0.367,
+   "critiqued_at": null,
+   "source_id": "h28"
+  },
+  {
+   "id": "S8",
+   "statement": "Replication-stress and S/G2 checkpoint co-blockade via RNR inhibition with GEMCITABINE and CHK1 inhibition with MK-8776 sustains at least 0.75 mean_pct_in_line and achieves top joint scores.",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "MSTO"
+   ],
+   "responder_feature": "pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 9,
+   "score": 0.787,
+   "responder_gap": -0.027,
+   "critiqued_at": null,
+   "source_id": "h29"
+  },
+  {
+   "id": "S9",
+   "statement": "Replication-stress and S/G2 checkpoint co-blockade via WEE1 inhibition with AZD1775 and CHK1 inhibition with MK-8776 sustains at least 0.75 mean_pct_in_line and achieves top joint scores.",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "MSTO",
+    "SK-OV-3"
+   ],
+   "responder_feature": "pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "open",
+   "n_tests": 26,
+   "score": 0.607,
+   "responder_gap": 0.402,
+   "critiqued_at": null,
+   "source_id": "h29"
+  },
+  {
+   "id": "S10",
+   "statement": "Replication-stress and S/G2 checkpoint targeting with MITOMYCINE and ZOLINZA sustains at least 0.75 mean_pct_in_line and achieves higher synergy than MK-8776 pairs in KRAS G12C NCIH2122.",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "MSTO",
+    "NCIH2122"
+   ],
+   "responder_feature": "KRAS G12C or pathway-WT mesothelioma",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 13,
+   "score": 0.67,
+   "responder_gap": 0.318,
+   "critiqued_at": null,
+   "source_id": "h29"
+  },
+  {
+   "id": "S11",
+   "statement": "Replication-stress and S/G2 checkpoint targeting with AZD1775 and MITOMYCINE sustains at least 0.75 mean_pct_in_line and preserves positive synergy and greater than 73% inhibition in KRAS-mutant lines.",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "A2058",
+    "MSTO",
+    "NCIH2122",
+    "SW-620"
+   ],
+   "responder_feature": "KRAS G12V or KRAS G12C",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 6,
+   "score": 0.74,
+   "responder_gap": 0.067,
+   "critiqued_at": null,
+   "source_id": "h29"
+  },
+  {
+   "id": "S12",
+   "statement": "Dual PI3K/mTOR inhibition with BEZ-235 paired with GEMCITABINE preserves positive synergy and greater than 73% inhibition in KRAS G12V SW-620 and achieves higher synergy than MK-8776 pairs in KRAS G12C NCIH2122.",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "NCIH2122",
+    "SW-620"
+   ],
+   "responder_feature": "KRAS G12V or KRAS G12C",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 7,
+   "score": 0.695,
+   "responder_gap": 0.03,
+   "critiqued_at": null,
+   "source_id": "h29"
+  },
+  {
+   "id": "S13",
+   "statement": "Dual PI3K/mTOR inhibition with BEZ-235 paired with AZD1775 preserves positive synergy and greater than 73% inhibition in KRAS G12V SW-620.",
+   "drugs": [
+    "BEZ-235",
+    "AZD1775"
+   ],
+   "level": "mechanistic",
+   "predicted_responders": [
+    "SW-620"
+   ],
+   "responder_feature": "KRAS G12V",
+   "rationale": "Restated from SHELDON hypothesis h29.",
+   "evidence_ids": [],
+   "round_added": 0,
+   "status": "supported",
+   "n_tests": 6,
+   "score": 0.685,
+   "responder_gap": -0.011,
+   "critiqued_at": null,
+   "source_id": "h29"
+  }
+ ],
+ "predictions": [
+  {
+   "hypothesis_id": "S1",
+   "source_id": "h27",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "Dual replication-stress and checkpoint targeting with MITOMYCINE and ZOLINZA sustains at least 0.75 mean_pct_in_line across multiple lineages.",
+   "responder_feature": "multi-lineage",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH23",
+    "RPMI7951",
+    "ZR751"
+   ],
+   "reason": "The multi-lineage responder feature of MITOMYCINE plus ZOLINZA applies across diverse tissues represented by these five untested lines."
+  },
+  {
+   "hypothesis_id": "S2",
+   "source_id": "h27",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "statement": "Dual replication-stress and checkpoint targeting with GEMCITABINE and MK-8776 sustains at least 0.75 mean_pct_in_line across multiple tissues and outperforms AZD1775 plus MK-8776 in several lines.",
+   "responder_feature": "BRAF/PTEN melanoma",
+   "status": "supported",
+   "predicted_responders": [
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "RPMI7951 (BRAF V600E) and SKMEL30 (BRAF D287H, BRAF E275K) are the only untested melanoma lines with BRAF alterations matching the BRAF/PTEN melanoma feature."
+  },
+  {
+   "hypothesis_id": "S3",
+   "source_id": "h27",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "Dual replication-stress and checkpoint targeting with AZD1775 and MK-8776 sustains at least 0.75 mean_pct_in_line across 26 lines and achieves high Loewe synergy in MSTO.",
+   "responder_feature": "multi-lineage",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951"
+   ],
+   "reason": "The multi-lineage responder feature of AZD1775 plus MK-8776 spans diverse cancer lineages including ovarian, colorectal, lung, and melanoma."
+  },
+  {
+   "hypothesis_id": "S4",
+   "source_id": "h27",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "Dual replication-stress and checkpoint targeting with AZD1775 and MITOMYCINE sustains at least 0.75 mean_pct_in_line across 6 lines.",
+   "responder_feature": "multi-lineage",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951"
+   ],
+   "reason": "The multi-lineage responder feature of AZD1775 plus MITOMYCINE applies broadly across these five distinct tissue lineages."
+  },
+  {
+   "hypothesis_id": "S5",
+   "source_id": "h28",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "statement": "Crosslinker-free RNR and CHK1 co-blockade with GEMCITABINE and MK-8776 achieves super-additive Loewe synergy and greater than 73% growth inhibition.",
+   "responder_feature": "TP53/DDR-altered, BRAF+PTEN melanoma, or pathway-WT mesothelioma",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "Each of these five untested lines harbors a TP53 loss-of-function or missense driver mutation (and POLQ S1819* in HT29) matching the TP53/DDR-altered responder feature."
+  },
+  {
+   "hypothesis_id": "S6",
+   "source_id": "h28",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "Crosslinker-free WEE1 and CHK1 co-blockade with AZD1775 and MK-8776 achieves super-additive Loewe synergy and greater than 73% growth inhibition.",
+   "responder_feature": "TP53/DDR-altered or pathway-WT mesothelioma",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "NCIH520",
+    "RPMI7951",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "All five selected lines carry TP53 driver mutations (plus POLQ S1819* in HT29) that satisfy the TP53/DDR-altered responder criterion."
+  },
+  {
+   "hypothesis_id": "S7",
+   "source_id": "h28",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "statement": "BEZ-235 plus MK-8776 achieves activity restricted to BRAF/MAP2K1-altered and pathway-WT mesothelioma lines.",
+   "responder_feature": "BRAF/MAP2K1-altered or pathway-WT mesothelioma",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (BRAF V600E), RPMI7951 (BRAF V600E), and SKMEL30 (BRAF D287H, BRAF E275K) are the only untested lines with BRAF or MAP2K1 alterations, and no untested line is mesothelioma."
+  },
+  {
+   "hypothesis_id": "S8",
+   "source_id": "h29",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-8776"
+   ],
+   "statement": "Replication-stress and S/G2 checkpoint co-blockade via RNR inhibition with GEMCITABINE and CHK1 inhibition with MK-8776 sustains at least 0.75 mean_pct_in_line and achieves top joint scores.",
+   "responder_feature": "pathway-WT mesothelioma",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "No untested cell line is mesothelioma, so none matches the pathway-WT mesothelioma responder feature."
+  },
+  {
+   "hypothesis_id": "S9",
+   "source_id": "h29",
+   "drugs": [
+    "AZD1775",
+    "MK-8776"
+   ],
+   "statement": "Replication-stress and S/G2 checkpoint co-blockade via WEE1 inhibition with AZD1775 and CHK1 inhibition with MK-8776 sustains at least 0.75 mean_pct_in_line and achieves top joint scores.",
+   "responder_feature": "pathway-WT mesothelioma",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "No untested cell line is mesothelioma, so none matches the pathway-WT mesothelioma responder feature."
+  },
+  {
+   "hypothesis_id": "S10",
+   "source_id": "h29",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "Replication-stress and S/G2 checkpoint targeting with MITOMYCINE and ZOLINZA sustains at least 0.75 mean_pct_in_line and achieves higher synergy than MK-8776 pairs in KRAS G12C NCIH2122.",
+   "responder_feature": "KRAS G12C or pathway-WT mesothelioma",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line carrying a KRAS G12C mutation, and no untested line is mesothelioma."
+  },
+  {
+   "hypothesis_id": "S11",
+   "source_id": "h29",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "Replication-stress and S/G2 checkpoint targeting with AZD1775 and MITOMYCINE sustains at least 0.75 mean_pct_in_line and preserves positive synergy and greater than 73% inhibition in KRAS-mutant lines.",
+   "responder_feature": "KRAS G12V or KRAS G12C",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 harbors KRAS G12C, whereas no untested line carries KRAS G12V."
+  },
+  {
+   "hypothesis_id": "S12",
+   "source_id": "h29",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "Dual PI3K/mTOR inhibition with BEZ-235 paired with GEMCITABINE preserves positive synergy and greater than 73% inhibition in KRAS G12V SW-620 and achieves higher synergy than MK-8776 pairs in KRAS G12C NCIH2122.",
+   "responder_feature": "KRAS G12V or KRAS G12C",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the sole untested line with KRAS G12C, and no untested line has KRAS G12V."
+  },
+  {
+   "hypothesis_id": "S13",
+   "source_id": "h29",
+   "drugs": [
+    "BEZ-235",
+    "AZD1775"
+   ],
+   "statement": "Dual PI3K/mTOR inhibition with BEZ-235 paired with AZD1775 preserves positive synergy and greater than 73% inhibition in KRAS G12V SW-620.",
+   "responder_feature": "KRAS G12V",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor a KRAS G12V mutation."
+  }
+ ]
+}

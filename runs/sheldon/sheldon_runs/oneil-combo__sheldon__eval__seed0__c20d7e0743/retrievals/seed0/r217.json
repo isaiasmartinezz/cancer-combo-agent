@@ -1,0 +1,22 @@
+{
+  "id": "r217",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03835",
+      "E04810",
+      "E02527",
+      "E02528",
+      "E02524",
+      "E04030",
+      "E02719",
+      "E02715",
+      "E02726",
+      "E02706"
+    ],
+    "reason": "Test high-ranked BEZ-235 and AZD1775 checkpoint/genotoxic combinations across ATM/ARID1A/BRCA-defective (SK-OV-3, LNCAP, UWB1289, MDAMB436) vs intact (SW-620, SW837, OVCAR3) lines while updating the shortlist to see if PARP+BEZ-235 pairs re-enter."
+  },
+  "summary": "not on the latest shortlist: ['E02524', 'E02527', 'E02528', 'E03835', 'E04810']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

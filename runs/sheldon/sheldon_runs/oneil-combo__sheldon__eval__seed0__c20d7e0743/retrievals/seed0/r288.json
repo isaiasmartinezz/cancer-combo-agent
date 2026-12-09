@@ -1,0 +1,22 @@
+{
+  "id": "r288",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02509",
+      "E06214",
+      "E03016",
+      "E03035",
+      "E03133",
+      "E03135",
+      "E03148",
+      "E03129",
+      "E03252",
+      "E02714"
+    ],
+    "reason": "Test AZD1775+DINACICLIB (h12) and BORTEZOMIB+ZOLINZA (h11) in LNCAP, AZD1775+MK-4827 (h9) in LNCAP vs SW837, AZD1775+MK-8776 (h13) across TP53-WT vs TP53-mut lines, AZD1775+PACLITAXEL (h10) in MDAMB436, and AZD1775+GEMCITABINE (h13/h6) in OV90."
+  },
+  "summary": "10 results (96 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,DINACICLIB,LNCAP,1.324,84.36\nBORTEZOMIB,ZOLINZA,LNCAP,3.453,73.659\nAZD1775,MK-4827,LNCAP,6.357,65.838\nAZD1775,MK-4827,SW837,2.598,53.388\nAZD1775,MK-8776,LNCAP,-2.793,66.226\nAZD1775,MK-8776,MDAMB436,21.13,73.557\nAZD1775,MK-8776,SK-OV-3,25.818,85.433\nAZD1775,MK-8776,HCT116,20.888,62.492\nAZD1775,PACLITAXEL,MDAMB436,1.685,57.175\nAZD1775,GEMCITABINE,OV90,-2.895,59.998\n",
+  "ok": true,
+  "evidence": []
+}

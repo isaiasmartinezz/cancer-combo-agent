@@ -1,0 +1,18 @@
+{
+  "id": "r412",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "5-FU",
+      "MK-8669",
+      "MK-2206",
+      "SUNITINIB",
+      "BORTEZOMIB",
+      "DOXORUBICIN",
+      "PACLITAXEL"
+    ]
+  },
+  "summary": "5-FU: pyrimidine analogue; thymidylate synthase inhibitor; targets: Thymidylate synthase; DNA; RNA\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin",
+  "ok": true,
+  "evidence": []
+}

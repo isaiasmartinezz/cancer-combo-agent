@@ -1,0 +1,16 @@
+{
+  "id": "r444",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "NCIH2122",
+      "NCI-H460",
+      "SW837",
+      "MSTO",
+      "A375"
+    ]
+  },
+  "summary": "NCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nNCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

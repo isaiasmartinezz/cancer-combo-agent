@@ -1,0 +1,22 @@
+{
+  "id": "r373",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E20254",
+      "E18010",
+      "E18003",
+      "E20733",
+      "E22438",
+      "E20451",
+      "E02557",
+      "E02572",
+      "E03915",
+      "E03643"
+    ],
+    "reason": "Test ZOLINZA kinase-partner specificity across LNCAP/SW-620/OVCAR3 (h14), WEE1/CHK1 replication-stress partner specificity in OCUBM/VCAP/MDAMB436 (h16), and BEZ-235 comparator activity in MDAMB436/MSTO (h6)."
+  },
+  "summary": "10 results (30 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMK-8669,ZOLINZA,LNCAP,4.628,64.358\nMK-2206,ZOLINZA,SW-620,-4.169,51.75\nMK-2206,ZOLINZA,OVCAR3,3.205,78.134\nMK-8776,ZOLINZA,OVCAR3,-0.66,68.889\nSUNITINIB,ZOLINZA,LNCAP,-10.86,58.449\nMK-8776,SN-38,MDAMB436,3.313,50.232\nAZD1775,DOXORUBICIN,OCUBM,6.538,84.849\nAZD1775,DOXORUBICIN,VCAP,-1.16,82.804\nBEZ-235,ERLOTINIB,MDAMB436,9.031,57.782\nBEZ-235,BORTEZOMIB,MSTO,10.51,92.307\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "r451",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "ZOLINZA",
+      "AZD1775",
+      "BEZ-235",
+      "MK-2206",
+      "MK-8669",
+      "GEMCITABINE",
+      "SUNITINIB",
+      "DINACICLIB",
+      "MRK-003",
+      "DEXAMETHASONE",
+      "METFORMIN",
+      "DOXORUBICIN",
+      "ETOPOSIDE",
+      "BORTEZOMIB",
+      "PACLITAXEL"
+    ]
+  },
+  "summary": "ZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nMRK-003: gamma-secretase inhibitor (blocks Notch signaling); targets: Gamma-secretase\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin",
+  "ok": true,
+  "evidence": []
+}

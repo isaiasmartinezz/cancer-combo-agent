@@ -1,0 +1,22 @@
+{
+  "id": "r167",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PACLITAXEL",
+      "DINACICLIB",
+      "ZOLINZA",
+      "BORTEZOMIB",
+      "TEMOZOLOMIDE",
+      "METHOTREXATE",
+      "TOPOTECAN",
+      "DOXORUBICIN",
+      "ERLOTINIB",
+      "SUNITINIB",
+      "DEXAMETHASONE"
+    ]
+  },
+  "summary": "PACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nMETHOTREXATE: folic acid analogue; DHFR inhibitor; targets: Dihydrofolate reductase\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor",
+  "ok": true,
+  "evidence": []
+}

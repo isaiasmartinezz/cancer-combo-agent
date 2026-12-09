@@ -1,0 +1,11 @@
+{
+  "id": "r13",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "PD325901",
+    "drug_b": "SN-38"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### PD325901 + SN-38: together\n\n[PMID:40017628] (2025) Calcium-dependent adhesion protein CDH18, a potential biomarker for prognosis in uterine corpus endometrial carcinoma.\n...Additionally, a predictive nomogram model was developed to accurately forecast outcomes for individuals with UCEC. Correlation analysis revealed that CDH18 expression exhibited a negative correlation with CD8 T cell levels and a positive correlation with resting NK cell and macrophage M2 levels. In the group with high CDH18 expression, the IC50 values for (5Z)-7-Oxozeaenol, AG-014699, CEP-701, Mitomycin C, PD-0325901, PD-0332991, PHA-665752, SL 0101-1, and SN-38 were notably elevated. CDH18 is a novel promising biomarker in UCEC, uniquely associating tumor progression, immune modulation, and chemotherapy resistance, offering enhanced prognostic accuracy and guiding individualized therapeutic strategies for improved patient outcomes.",
+  "ok": true,
+  "evidence": []
+}

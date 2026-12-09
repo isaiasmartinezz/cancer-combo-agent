@@ -1,0 +1,22 @@
+{
+  "id": "r508",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E07685",
+      "E03474",
+      "E03487",
+      "E03501",
+      "E03332",
+      "E11537",
+      "E11523",
+      "E11533",
+      "E11514",
+      "E16903"
+    ],
+    "reason": "Run final 10 experiments: E07685 (h21 A375 DASATINIB+DINACICLIB), E03474/E03487/E03501/E03332 (h22/h19 AZD1775+TOP1 across A427, MSTO, SKMES1, NCI-H460), E11537/E11523/E11533/E11514 (h20/h16/h18 ERLOTINIB+MK-2206 across KRAS/EGFR/ERBB2/MSI lines), and E16903 (MITOMYCINE+MK-2206 in MSTO)."
+  },
+  "summary": "10 results (0 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nDASATINIB,DINACICLIB,A375,-0.38,65.961\nAZD1775,TOPOTECAN,A427,4.592,80.659\nAZD1775,TOPOTECAN,MSTO,3.416,86.72\nAZD1775,TOPOTECAN,SKMES1,-5.789,66.977\nAZD1775,SN-38,NCI-H460,2.5,40.679\nERLOTINIB,MK-2206,SW837,19.899,63.132\nERLOTINIB,MK-2206,NCIH1650,9.114,55.658\nERLOTINIB,MK-2206,SK-OV-3,14.696,76.769\nERLOTINIB,MK-2206,HCT116,5.561,34.583\nMITOMYCINE,MK-2206,MSTO,14.739,90.259\n",
+  "ok": true,
+  "evidence": []
+}

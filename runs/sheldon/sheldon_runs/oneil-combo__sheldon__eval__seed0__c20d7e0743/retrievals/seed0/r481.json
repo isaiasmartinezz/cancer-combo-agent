@@ -1,0 +1,11 @@
+{
+  "id": "r481",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "VINORELBINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + VINORELBINE: their drug classes together (not these exact compounds)\n\n[PMID:41585496] (2026) Preclinical drug screen identifies WEE1 inhibitor and vinca alkaloid as a combination treatment concept for Li-Fraumeni syndrome medulloblastoma.\n...To identify efficacious, safe chemotherapeutic approaches for LFS-associated SHH-MB, 333 compounds were screened in in vitro TP53mut brain tumor cell lines. The combination of WEE1 inhibitor adavosertib and vinca alkaloid vincristine demonstrated the highest activity, which was validated in TP53mut SHH-MB patient-derived organoids. Low genotoxicity of these compounds was determined in vitro in LFS fibroblasts, and in vivo in the LFS mouse model. Despite the drugs' limited efficacy in the in vivo PDX model, WEE1 knockdown led to significant growth reduction in in vitro and in vivo TP53mut SHH-MB models. Our findings identify WEE1 as a promising target in LFS SHH-MB, suggesting its inhibition combined with vincristine treatment as a potential chemotherapeutic strategy.",
+  "ok": true,
+  "evidence": []
+}

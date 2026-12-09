@@ -1,0 +1,15 @@
+{
+  "id": "r18",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "GELDANAMYCIN",
+      "BEZ-235",
+      "LAPATINIB",
+      "ERLOTINIB"
+    ]
+  },
+  "summary": "GELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor",
+  "ok": true,
+  "evidence": []
+}

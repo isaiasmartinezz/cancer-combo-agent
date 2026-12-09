@@ -1,0 +1,18 @@
+{
+  "id": "r453",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E11524",
+      "E03838",
+      "E04657",
+      "E04504",
+      "E09535",
+      "E04409"
+    ],
+    "reason": "Test h20's ERLOTINIB+MK-2206 claim in NCIH2122 (E11524), partner specificity of BEZ-235 and ERLOTINIB in NCIH2122 (E04504, E09535), BEZ-235 responsiveness in driver-WT MSTO (E03838, E04657), and BEZ-235+MK-8669 in A375 (E04409)."
+  },
+  "summary": "6 results (25 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nERLOTINIB,MK-2206,NCIH2122,13.652,81.201\nBEZ-235,DINACICLIB,MSTO,2.618,86.005\nBEZ-235,SN-38,MSTO,7.272,85.488\nBEZ-235,MRK-003,NCIH2122,1.18,68.812\nDINACICLIB,ERLOTINIB,NCIH2122,2.877,82.672\nBEZ-235,MK-8669,A375,16.544,67.056\n",
+  "ok": true,
+  "evidence": []
+}

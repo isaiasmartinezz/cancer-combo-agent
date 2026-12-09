@@ -1,0 +1,17 @@
+{
+  "id": "r11",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "DEXAMETHASONE",
+      "MK-4541",
+      "METFORMIN",
+      "TEMOZOLOMIDE",
+      "AZD1775",
+      "TOPOTECAN"
+    ]
+  },
+  "summary": "DEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1",
+  "ok": true,
+  "evidence": []
+}

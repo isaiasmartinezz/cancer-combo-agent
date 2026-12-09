@@ -1,0 +1,22 @@
+{
+  "id": "r56",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21554",
+      "E01898",
+      "E18863",
+      "E10205",
+      "E20384",
+      "E18278",
+      "E13347",
+      "E13366",
+      "E13371",
+      "E13360"
+    ],
+    "reason": "Test ZOLINZA + PACLITAXEL in chromatin-modifier-mutant RKO (h4), matched PACLITAXEL comparators in RKO, and top shortlist GELDANAMYCIN + PACLITAXEL in chromatin-modifier-mutant lines."
+  },
+  "summary": "not on the latest shortlist: ['E01898', 'E10205', 'E13347', 'E13360', 'E13366']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

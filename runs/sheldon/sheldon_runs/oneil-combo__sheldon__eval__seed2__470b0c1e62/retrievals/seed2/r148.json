@@ -1,0 +1,22 @@
+{
+  "id": "r148",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03651",
+      "E03633",
+      "E03637",
+      "E05150",
+      "E05182",
+      "E05852",
+      "E03785",
+      "E04799",
+      "E04370",
+      "E04136"
+    ],
+    "reason": "Test BEZ-235 + BORTEZOMIB across three untested epithelial/melanoma lines (OVCAR3, DLD1, HT144) alongside BORTEZOMIB and BEZ-235 comparator partners in melanoma lines (A375, UACC62) to evaluate h7 generalizability and partner specificity."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

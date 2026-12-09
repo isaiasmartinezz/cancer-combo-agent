@@ -1,0 +1,24 @@
+{
+  "id": "r329",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "L778123",
+      "ERLOTINIB",
+      "LAPATINIB",
+      "SORAFENIB",
+      "DASATINIB",
+      "DOXORUBICIN",
+      "CARBOPLATIN",
+      "ETOPOSIDE",
+      "MITOMYCINE",
+      "AZD1775",
+      "MK-2206",
+      "ZOLINZA"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor\nSORAFENIB: multi-kinase inhibitor (RAF, VEGFR, PDGFR-beta, KIT, FLT3, RET); targets: RAF proto-oncogene serine/threonine-protein kinase; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Serine/threonine-protein kinase B-raf; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2",
+  "ok": true,
+  "evidence": []
+}

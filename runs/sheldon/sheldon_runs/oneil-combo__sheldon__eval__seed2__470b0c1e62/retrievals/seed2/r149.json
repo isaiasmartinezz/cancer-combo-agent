@@ -1,0 +1,22 @@
+{
+  "id": "r149",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02264",
+      "E00080",
+      "E00101",
+      "E00094",
+      "E00081",
+      "E00112",
+      "E03941",
+      "E04214",
+      "E07802",
+      "E03637"
+    ],
+    "reason": "Test the sole shortlisted AZD1775 pair (E02264) and a TP53-stratified 5-FU/DNA-damage panel plus non-BEZ-235 high-uncertainty pair to evaluate checkpoint/replication-stress responses and shift model uncertainty."
+  },
+  "summary": "10 results (190 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,A375,16.453,82.829\n5-FU,BEZ-235,A375,0.373,62.351\n5-FU,BEZ-235,OV90,-10.697,53.956\n5-FU,BEZ-235,MSTO,-1.633,69.487\n5-FU,BEZ-235,A427,6.318,60.213\n5-FU,BEZ-235,UACC62,-8.258,52.819\nBEZ-235,ETOPOSIDE,A375,8.306,70.846\nBEZ-235,MITOMYCINE,A375,18.122,84.847\nDASATINIB,ETOPOSIDE,A375,7.383,70.85\nBEZ-235,BORTEZOMIB,HT144,-1.211,70.502\n",
+  "ok": true,
+  "evidence": []
+}

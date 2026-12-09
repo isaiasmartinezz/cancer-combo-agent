@@ -1,0 +1,22 @@
+{
+  "id": "r442",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E00052",
+      "E03250",
+      "E03495",
+      "E10933",
+      "E10935",
+      "E10944",
+      "E04459",
+      "E04461",
+      "E20646",
+      "E20655"
+    ],
+    "reason": "Test AZD1775 and MK-8776 specificity across LNCAP (TP53-WT MSI) vs OVCAR3 and MDAMB436 (TP53-mutant MSS) using alternative genotoxic/spindle/PI3K partners (5-FU, PACLITAXEL, TOPOTECAN, DOXORUBICIN, VINBLASTINE, BEZ-235)."
+  },
+  "summary": "not on the latest shortlist: ['E00052', 'E03250', 'E03495', 'E04459', 'E04461']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

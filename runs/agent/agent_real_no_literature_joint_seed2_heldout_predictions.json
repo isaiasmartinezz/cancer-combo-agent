@@ -1,0 +1,866 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H5",
+   "drugs": [
+    "MK-4827",
+    "SORAFENIB"
+   ],
+   "statement": "MK-4827 plus sorafenib showed strong activity in BRAF V600E-mutant A375 (0.742 joint) but only a 0.56 mean percentile across three tested lines, so testing additional BRAF V600E-mutant lines is needed to determine whether BRAF V600E predicts response.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H8",
+   "drugs": [
+    "SN-38",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "SN-38 plus TEMOZOLOMIDE will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H9",
+   "drugs": [
+    "MK-4827",
+    "MK-8776"
+   ],
+   "statement": "MK-4827 plus MK-8776 will achieve high joint synergy and growth inhibition in CDKN2A-mutant cell lines.",
+   "responder_feature": "CDKN2A mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "NCIH520 (CDKN2A G45fs*8), RPMI7951 (CDKN2A L16R), and SKMEL30 (CDKN2A P114L) carry CDKN2A driver mutations."
+  },
+  {
+   "hypothesis_id": "H10",
+   "drugs": [
+    "GELDANAMYCIN",
+    "MK-4827"
+   ],
+   "statement": "GELDANAMYCIN plus MK-4827 will score high on the joint metric in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H11",
+   "drugs": [
+    "SORAFENIB",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "SORAFENIB plus TEMOZOLOMIDE will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H15",
+   "drugs": [
+    "BORTEZOMIB",
+    "SN-38"
+   ],
+   "statement": "BORTEZOMIB plus SN-38 achieves broad high joint activity across cancer cell lines regardless of TOP1 amplification status.",
+   "responder_feature": "TOP1 amplification",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with TOP1 amplification."
+  },
+  {
+   "hypothesis_id": "H16",
+   "drugs": [
+    "BORTEZOMIB",
+    "SORAFENIB"
+   ],
+   "statement": "BORTEZOMIB plus SORAFENIB achieves high joint activity across multiple cell lines including KRAS-mutant SW-620 rather than being restricted to BRAF V600E-mutant lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H17",
+   "drugs": [
+    "SN-38",
+    "SORAFENIB"
+   ],
+   "statement": "SN-38 plus SORAFENIB will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H18",
+   "drugs": [
+    "DASATINIB",
+    "SN-38"
+   ],
+   "statement": "DASATINIB plus SN-38 will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "refuted",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H20",
+   "drugs": [
+    "BEZ-235",
+    "SN-38"
+   ],
+   "statement": "BEZ-235 plus SN-38 will achieve high joint synergy and growth inhibition in PTEN-mutant cell lines.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN driver mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H21",
+   "drugs": [
+    "PD325901",
+    "SN-38"
+   ],
+   "statement": "PD325901 plus SN-38 will achieve high joint synergy and growth inhibition in MAP2K1-mutant cell lines.",
+   "responder_feature": "MAP2K1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a MAP2K1 driver mutation."
+  },
+  {
+   "hypothesis_id": "H22",
+   "drugs": [
+    "LAPATINIB",
+    "SN-38"
+   ],
+   "statement": "LAPATINIB plus SN-38 will achieve high joint synergy and growth inhibition in cell lines with EGFR or ERBB2 amplification or activating mutation.",
+   "responder_feature": "EGFR or ERBB2 alteration",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an EGFR or ERBB2 mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H29",
+   "drugs": [
+    "MK-2206",
+    "SN-38"
+   ],
+   "statement": "MK-2206 plus SN-38 will achieve high joint synergy and growth inhibition in EGFR-amplified cell lines.",
+   "responder_feature": "EGFR amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR amplification."
+  },
+  {
+   "hypothesis_id": "H31",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 plus BORTEZOMIB will achieve high joint synergy and growth inhibition in PTEN-mutant cell lines.",
+   "responder_feature": "PTEN mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN driver mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H35",
+   "drugs": [
+    "SORAFENIB",
+    "ZOLINZA"
+   ],
+   "statement": "SORAFENIB plus ZOLINZA will achieve high joint synergy and growth inhibition in BRAF- or KRAS-mutant cell lines.",
+   "responder_feature": "BRAF or KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "LOVO",
+    "NCIH23",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "HT29, RPMI7951, and SKMEL30 carry BRAF mutations while LOVO and NCIH23 carry KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H41",
+   "drugs": [
+    "ERLOTINIB",
+    "SORAFENIB"
+   ],
+   "statement": "ERLOTINIB plus SORAFENIB will achieve high joint synergy and growth inhibition in EGFR-amplified cell lines.",
+   "responder_feature": "EGFR amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR amplification."
+  },
+  {
+   "hypothesis_id": "H43",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 plus BORTEZOMIB will achieve high joint synergy and growth inhibition in PIK3CA-mutant cell lines.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the untested cell lines with PIK3CA driver mutations."
+  },
+  {
+   "hypothesis_id": "H44",
+   "drugs": [
+    "BORTEZOMIB",
+    "ERLOTINIB"
+   ],
+   "statement": "BORTEZOMIB plus ERLOTINIB will achieve high joint synergy and growth inhibition in EGFR-amplified cell lines.",
+   "responder_feature": "EGFR amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have EGFR amplification."
+  },
+  {
+   "hypothesis_id": "H47",
+   "drugs": [
+    "PACLITAXEL",
+    "SORAFENIB"
+   ],
+   "statement": "PACLITAXEL plus SORAFENIB will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H53",
+   "drugs": [
+    "PACLITAXEL",
+    "SORAFENIB"
+   ],
+   "statement": "PACLITAXEL plus SORAFENIB will achieve high joint synergy and growth inhibition in MAPK-pathway-mutant cell lines, including BRAF V600E-mutant and KRAS-mutant lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H55",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "statement": "ERLOTINIB plus ZOLINZA, which already achieved a 0.856 joint score in EGFR-wild-type NCIH2122 and averaged the 80th percentile across five tested lines, will also achieve high joint synergy and growth inhibition in EGFR-altered cell lines NCIH1650 and SW-620.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H56",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 plus ZOLINZA will achieve high joint synergy and growth inhibition in cell lines with PIK3CA mutation or amplification, while also retaining activity in PIK3CA-unaltered lines such as MSTO.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA driver mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H59",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 plus SORAFENIB will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H60",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 plus SORAFENIB will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H66",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 plus BORTEZOMIB will achieve high joint synergy and growth inhibition in STK11-mutant cell lines.",
+   "responder_feature": "STK11 mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with an STK11 driver mutation (STK11 W332*)."
+  },
+  {
+   "hypothesis_id": "H67",
+   "drugs": [
+    "MK-5108",
+    "SN-38"
+   ],
+   "statement": "MK-5108 plus SN-38 will achieve high joint synergy and growth inhibition in KRAS and TP53 co-mutant cell lines.",
+   "responder_feature": "KRAS and TP53 co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with both KRAS (G12C) and TP53 (M246I) driver mutations."
+  },
+  {
+   "hypothesis_id": "H76",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 plus ERLOTINIB may achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines, though its strong screen performance so far (5 lines, mean 81st percentile) comes from non-BRAF V600E contexts such as KRAS-mutant NCIH2122.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H77",
+   "drugs": [
+    "ERLOTINIB",
+    "PACLITAXEL"
+   ],
+   "statement": "ERLOTINIB plus PACLITAXEL will achieve high joint synergy and growth inhibition in ovarian carcinoma cell lines.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the two untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H78",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 plus ERLOTINIB will achieve high joint synergy and growth inhibition in KRAS-mutant cancer cell lines, supported by a 1.109 joint score in KRAS G12C-mutant NCIH2122 and an 81st-percentile mean across five tested lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H82",
+   "drugs": [
+    "BEZ-235",
+    "MK-4827"
+   ],
+   "statement": "BEZ-235 plus MK-4827 will achieve high joint synergy and growth inhibition in ATM-mutant cell lines.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an ATM driver mutation."
+  },
+  {
+   "hypothesis_id": "H83",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "AZD1775 plus BEZ-235 will achieve high joint synergy and growth inhibition in cell lines with KRAS and TP53 co-mutation.",
+   "responder_feature": "KRAS and TP53 co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with both KRAS (G12C) and TP53 (M246I) driver mutations."
+  },
+  {
+   "hypothesis_id": "H84",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H85",
+   "drugs": [
+    "BEZ-235",
+    "METFORMIN"
+   ],
+   "statement": "BEZ-235 plus METFORMIN will achieve high joint synergy and growth inhibition in STK11-mutant cell lines.",
+   "responder_feature": "STK11 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with an STK11 driver mutation (STK11 W332*)."
+  },
+  {
+   "hypothesis_id": "H87",
+   "drugs": [
+    "AZD1775",
+    "PACLITAXEL"
+   ],
+   "statement": "AZD1775 plus PACLITAXEL will achieve high joint synergy and growth inhibition in cell lines with TP53 and KRAS co-mutation.",
+   "responder_feature": "TP53 and KRAS co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with both TP53 (M246I) and KRAS (G12C) driver mutations."
+  },
+  {
+   "hypothesis_id": "H90",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H91",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN will achieve high joint synergy and growth inhibition in ovarian carcinoma cell lines.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the two untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H93",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 plus ERLOTINIB will achieve high joint synergy and growth inhibition in NSCLC and MAPK-activated cell lines, including NF1-mutant lines, without restriction to NF1 mutation status.",
+   "responder_feature": "NF1 mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is the only untested cell line with an NF1 driver mutation."
+  },
+  {
+   "hypothesis_id": "H95",
+   "drugs": [
+    "BORTEZOMIB",
+    "PD325901"
+   ],
+   "statement": "BORTEZOMIB plus PD325901 will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H96",
+   "drugs": [
+    "BEZ-235",
+    "DASATINIB"
+   ],
+   "statement": "BEZ-235 plus DASATINIB achieves high joint synergy and growth inhibition in BRAF V600E-mutant A375 melanoma cells (0.889), though activity does not generalize broadly across all tested lines (mean score 0.409 over 6 tests).",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H102",
+   "drugs": [
+    "ERLOTINIB",
+    "PD325901"
+   ],
+   "statement": "ERLOTINIB plus PD325901 will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H103",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will achieve high joint synergy and growth inhibition in cell lines with PI3K or MAPK pathway activation, including PIK3CA- or KRAS-mutant lines.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the untested cell lines with PIK3CA driver mutations."
+  },
+  {
+   "hypothesis_id": "H104",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 plus BORTEZOMIB will achieve high joint synergy and growth inhibition in RAS/MAPK-activated cell lines, including KRAS- or NF1-mutant lines.",
+   "responder_feature": "NF1 mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is the only untested cell line with an NF1 driver mutation."
+  },
+  {
+   "hypothesis_id": "H108",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "statement": "BEZ-235 plus L778123 will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H111",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 plus GEMCITABINE will achieve high joint synergy and growth inhibition in KRAS and STK11 co-mutant cell lines.",
+   "responder_feature": "KRAS and STK11 co-mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with both KRAS (G12C) and STK11 (W332*) driver mutations."
+  },
+  {
+   "hypothesis_id": "H115",
+   "drugs": [
+    "ERLOTINIB",
+    "GEMCITABINE"
+   ],
+   "statement": "ERLOTINIB plus GEMCITABINE achieves top joint synergy and growth inhibition in KRAS G12C-mutant NCIH2122 cells, but shows only moderate overall activity across tested KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H116",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 plus GEMCITABINE will achieve high joint synergy and growth inhibition in cell lines with PIK3CA mutation or amplification.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA driver mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H121",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB plus MK-2206 will achieve high joint synergy and growth inhibition in non-small cell lung carcinoma cell lines.",
+   "responder_feature": "non-small cell lung carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line classified as Non-Small Cell Lung Carcinoma."
+  },
+  {
+   "hypothesis_id": "H122",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 plus MK-2206 will achieve high joint synergy and growth inhibition in cell lines with PIK3CA mutation or amplification.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA driver mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplification."
+  },
+  {
+   "hypothesis_id": "H124",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 plus GELDANAMYCIN will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H125",
+   "drugs": [
+    "BORTEZOMIB",
+    "GEMCITABINE"
+   ],
+   "statement": "BORTEZOMIB plus GEMCITABINE will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H129",
+   "drugs": [
+    "L778123",
+    "VINBLASTINE"
+   ],
+   "statement": "L778123 plus VINBLASTINE will achieve high joint synergy and growth inhibition in cell lines with KRAS mutations.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H130",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "statement": "BEZ-235 plus MK-8776 will achieve high joint synergy and growth inhibition in cell lines with CDKN2A mutations.",
+   "responder_feature": "CDKN2A mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "NCIH520 (CDKN2A G45fs*8), RPMI7951 (CDKN2A L16R), and SKMEL30 (CDKN2A P114L) carry CDKN2A driver mutations."
+  },
+  {
+   "hypothesis_id": "H132",
+   "drugs": [
+    "ERLOTINIB",
+    "GELDANAMYCIN"
+   ],
+   "statement": "ERLOTINIB plus GELDANAMYCIN will achieve high joint synergy and growth inhibition in non-small cell lung carcinoma cell lines.",
+   "responder_feature": "Non-Small Cell Lung Carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line classified as Non-Small Cell Lung Carcinoma."
+  },
+  {
+   "hypothesis_id": "H134",
+   "drugs": [
+    "PD325901",
+    "VINBLASTINE"
+   ],
+   "statement": "PD325901 plus VINBLASTINE will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H135",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 plus BEZ-235 will achieve high joint synergy and growth inhibition in STK11-mutant cell lines.",
+   "responder_feature": "STK11 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with an STK11 driver mutation (STK11 W332*)."
+  },
+  {
+   "hypothesis_id": "H136",
+   "drugs": [
+    "L778123",
+    "SN-38"
+   ],
+   "statement": "L778123 plus SN-38 will achieve high joint synergy and growth inhibition in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H139",
+   "drugs": [
+    "L778123",
+    "PACLITAXEL"
+   ],
+   "statement": "L778123 plus PACLITAXEL may achieve joint synergy in KRAS-mutant cell lines other than NCIH2122, where PACLITAXEL has shown severe antagonism.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines with KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H140",
+   "drugs": [
+    "PACLITAXEL",
+    "PD325901"
+   ],
+   "statement": "PACLITAXEL plus PD325901 will achieve high joint synergy and growth inhibition in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring the BRAF V600E driver mutation."
+  },
+  {
+   "hypothesis_id": "H141",
+   "drugs": [
+    "DINACICLIB",
+    "PACLITAXEL"
+   ],
+   "statement": "DINACICLIB plus PACLITAXEL will achieve high joint synergy and growth inhibition in CDKN2A-mutant cell lines.",
+   "responder_feature": "CDKN2A mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "NCIH520 (CDKN2A G45fs*8), RPMI7951 (CDKN2A L16R), and SKMEL30 (CDKN2A P114L) carry CDKN2A driver mutations."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r220",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03902",
+      "E03926",
+      "E03931",
+      "E04097",
+      "E04058",
+      "E04682",
+      "E11468",
+      "E15212",
+      "E17201",
+      "E14393"
+    ],
+    "reason": "Test h11 parallel PI3K/mTOR + RTK/RAS/RAF co-blockade across A375, RKO, and SW-620 alongside matched non-PI3K MITOMYCINE comparators in A375."
+  },
+  "summary": "not on the latest shortlist: ['E03931', 'E11468', 'E15212', 'E17201']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

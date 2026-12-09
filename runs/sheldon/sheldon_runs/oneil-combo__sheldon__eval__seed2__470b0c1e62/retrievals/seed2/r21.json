@@ -1,0 +1,11 @@
+{
+  "id": "r21",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "ABT-888",
+    "drug_b": "TEMOZOLOMIDE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### ABT-888 + TEMOZOLOMIDE: together\n\n[PMID:34302977] (2021) Glioblastoma multiforme (GBM): An overview of current therapies and mechanisms of resistance.\n...Thus, durable GBM management will require the invention of innovative treatment strategies. In this review, we will describe biological and molecular targets for GBM therapy, the current status of pharmacologic therapy, prominent mechanisms of resistance, and new treatment approaches. To date, medical imaging is primarily used to determine the location, size and macroscopic morphology of GBM before, during, and after therapy. In the future, molecular and cellular imaging approaches will more dynamically monitor the expression of molecular targets and/or immune responses in the tumor, thereby enabling more immediate adaptation of tumor-tailored, targeted therapies.\n\n[PMID:39480453] (2024) Efficacy of Adding Veliparib to Temozolomide for Patients With MGMT-Methylated Glioblastoma: A Randomized Clinical Trial.\n...The median (range) age for patients was 60 (20-85) years and 190 patients (42.5%) were female. The median OS was 24.8 months (90% CI, 22.6-27.7) for the placebo arm and 28.1 months (90% CI, 24.3-33.3) for the veliparib arm (P\u2009=\u2009.17). The difference in survival did not meet the prespecified efficacy end point. However, there was a separation of the survival curves that favored the veliparib arm over 24 to 48 months of follow-up. The experimental combination was well tolerated with an acceptable elevation in grade 3 or 4 hematologic toxic effects. This trial found that adding veliparib to adjuvant temozolomide did not significantly extend OS in patients with newly diagnosed, MGMT-hypermethylated glioblastoma. ClinicalTrials.gov Identifier: NCT02152982.",
+  "ok": true,
+  "evidence": []
+}

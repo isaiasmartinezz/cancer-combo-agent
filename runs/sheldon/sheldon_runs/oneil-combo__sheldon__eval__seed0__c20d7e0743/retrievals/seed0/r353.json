@@ -1,0 +1,11 @@
+{
+  "id": "r353",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + ZOLINZA: together\n\n[PMID:25283841] (2015) A regimen combining the Wee1 inhibitor AZD1775 with HDAC inhibitors targets human acute myeloid leukemia cells harboring various genetic mutations.\n...The regimen was active against patient-derived acute myelogenous leukemia (AML) cells harboring either wt or mutant p53 and various next-generation sequencing-defined mutations. Primitive CD34(+)/CD123(+)/CD38(-) populations enriched for leukemia-initiating progenitors, but not normal CD34(+) hematopoietic cells, were highly susceptible to this regimen. Finally, combining AZD1775 with Vorinostat in AML murine xenografts significantly reduced tumor burden and prolonged animal survival. A strategy combining Wee1 with HDACI inhibition warrants further investigation in AML with poor prognostic genetic aberrations.\n\n[PMID:28790110] (2017) Replication Stress Leading to Apoptosis within the S-phase Contributes to Synergism between Vorinostat and AZD1775 in HNSCC Harboring High-Risk TP53 Mutation.\n...These drugs interact synergistically to induce DNA damage, replication stress associated with impaired Rad51-mediated HR through activation of CDK1, and inhibition of Chk1 phosphorylation, culminating in an early apoptotic cell death during the S-phase of the cell cycle. The combination of vorinostat and AZD1775 inhibits tumor growth and angiogenesis in vivo in an orthotopic mouse model of oral cancer and prolongs animal survival.Conclusions: Vorinostat synergizes with AZD1775 in HNSCC cells with mutant p53 in vitro and in vivo A strategy combining HDAC and WEE1 inhibition deserves further clinical investigation in patients with advanced HNSCC. Clin Cancer Res; 23(21); 6541-54. \u00a92017 AACR.",
+  "ok": true,
+  "evidence": []
+}

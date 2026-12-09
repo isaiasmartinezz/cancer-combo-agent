@@ -1,0 +1,22 @@
+{
+  "id": "r113",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04617",
+      "E04407",
+      "E04441",
+      "E04431",
+      "E04439",
+      "E04444",
+      "E04251",
+      "E04285",
+      "E04266",
+      "E04264"
+    ],
+    "reason": "Test BEZ-235+PD325901 in MDAMB436 and benchmark intra-pathway BEZ-235+MK-8669 and BEZ-235+MK-2206 across co-altered (A2058, UACC62), RAS-only (SW837), PI3K-only (OVCAR3, MDAMB436, LNCAP), and pathway-WT (VCAP) lines."
+  },
+  "summary": "10 results (200 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,PD325901,MDAMB436,5.057,48.005\nBEZ-235,MK-8669,A2058,20.646,76.937\nBEZ-235,MK-8669,UACC62,23.397,73.232\nBEZ-235,MK-8669,OVCAR3,18.511,73.664\nBEZ-235,MK-8669,SW837,21.156,67.796\nBEZ-235,MK-8669,VCAP,17.98,51.792\nBEZ-235,MK-2206,A2058,10.89,71.158\nBEZ-235,MK-2206,UACC62,-0.994,58.394\nBEZ-235,MK-2206,MDAMB436,9.011,57.652\nBEZ-235,MK-2206,LNCAP,9.497,82.516\n",
+  "ok": true,
+  "evidence": []
+}

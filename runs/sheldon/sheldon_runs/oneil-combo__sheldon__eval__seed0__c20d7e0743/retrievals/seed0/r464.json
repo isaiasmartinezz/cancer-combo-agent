@@ -1,0 +1,25 @@
+{
+  "id": "r464",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MK-8669",
+      "AZD1775",
+      "GELDANAMYCIN",
+      "SUNITINIB",
+      "MK-4827",
+      "LAPATINIB",
+      "MK-2206",
+      "ZOLINZA",
+      "ERLOTINIB",
+      "VINORELBINE",
+      "OXALIPLATIN",
+      "CARBOPLATIN",
+      "TEMOZOLOMIDE"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA",
+  "ok": true,
+  "evidence": []
+}

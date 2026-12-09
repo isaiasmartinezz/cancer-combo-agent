@@ -1,0 +1,22 @@
+{
+  "id": "r50",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17160",
+      "E17168",
+      "E17170",
+      "E17179",
+      "E17162",
+      "E17177",
+      "E17176",
+      "E17185",
+      "E01911",
+      "E04621"
+    ],
+    "reason": "Test MITOMYCINE+PD325901 across balanced TP53/ATM-mutant vs wild-type lines (including A2058 where AZD1775+PD325901 scored high) plus class-neighbor PD325901 pairs to calibrate the shortlist model and surface checkpoint-abrogation pairs."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

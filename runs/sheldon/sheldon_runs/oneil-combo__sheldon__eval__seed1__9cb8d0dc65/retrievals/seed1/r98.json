@@ -1,0 +1,22 @@
+{
+  "id": "r98",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17178",
+      "E17176",
+      "E02917",
+      "E17324",
+      "E17347",
+      "E17316",
+      "E17335",
+      "E17129",
+      "E16973",
+      "E09836"
+    ],
+    "reason": "Test h1 (MITOMYCINE+PD325901) in EGFR-mutant (NCIH1650) and MAPK-WT (MSTO) lines, cross-lineage WEE1+MITOMYCINE in SW-620, and high-ranking/high-uncertainty MITOMYCINE partners (ZOLINZA across 4 tissues, MRK-003, MK-4827, DINACICLIB in ES2)."
+  },
+  "summary": "10 results (200 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMITOMYCINE,PD325901,NCIH1650,7.925,50.076\nMITOMYCINE,PD325901,MSTO,-5.131,58.417\nAZD1775,MITOMYCINE,SW-620,7.341,77.412\nMITOMYCINE,ZOLINZA,ES2,11.061,80.562\nMITOMYCINE,ZOLINZA,SW-620,5.11,77.414\nMITOMYCINE,ZOLINZA,A2058,14.002,85.274\nMITOMYCINE,ZOLINZA,NCIH2122,15.488,85.252\nMITOMYCINE,MRK-003,ES2,-9.112,48.424\nMITOMYCINE,MK-4827,ES2,4.447,66.875\nDINACICLIB,MITOMYCINE,ES2,4.863,78.93\n",
+  "ok": true,
+  "evidence": []
+}

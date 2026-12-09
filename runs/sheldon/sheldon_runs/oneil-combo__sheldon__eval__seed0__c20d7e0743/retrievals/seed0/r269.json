@@ -1,0 +1,17 @@
+{
+  "id": "r269",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04595",
+      "E04868",
+      "E04907",
+      "E03913",
+      "E03620"
+    ],
+    "reason": "Test BEZ-235 paired with stabilizing (PACLITAXEL, E04595) and destabilizing (VINBLASTINE E04868, VINORELBINE E04907) spindle poisons vs non-spindle comparators in SW837 (E03620) and LNCAP (E03913: BEZ-235+ERLOTINIB head-to-head against E04576 BEZ-235+PACLITAXEL)."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

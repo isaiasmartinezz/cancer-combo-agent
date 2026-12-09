@@ -1,0 +1,15 @@
+{
+  "id": "r284",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "L778123",
+      "ERLOTINIB",
+      "AZD1775"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase",
+  "ok": true,
+  "evidence": []
+}

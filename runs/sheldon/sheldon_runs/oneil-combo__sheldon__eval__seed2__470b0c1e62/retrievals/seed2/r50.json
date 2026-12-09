@@ -1,0 +1,22 @@
+{
+  "id": "r50",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E19054",
+      "E19048",
+      "E19045",
+      "E19049",
+      "E19032",
+      "E19047",
+      "E19067",
+      "E19056",
+      "E19042",
+      "E19041"
+    ],
+    "reason": "Test MK-4827 + TEMOZOLOMIDE in OCUBM (matched to ABT-888 + TEMOZOLOMIDE) and across 9 diverse solid-tumor lines spanning 6 tissues and DDR/MSI backgrounds to evaluate h1."
+  },
+  "summary": "10 results (230 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMK-4827,TEMOZOLOMIDE,OCUBM,-4.009,55.746\nMK-4827,TEMOZOLOMIDE,MSTO,21.588,94.264\nMK-4827,TEMOZOLOMIDE,LNCAP,-27.326,52.349\nMK-4827,TEMOZOLOMIDE,NCI-H460,24.426,46.353\nMK-4827,TEMOZOLOMIDE,A2058,6.2,70.786\nMK-4827,TEMOZOLOMIDE,MDAMB436,-0.139,52.09\nMK-4827,TEMOZOLOMIDE,UWB1289,3.497,44.75\nMK-4827,TEMOZOLOMIDE,OVCAR3,2.635,11.971\nMK-4827,TEMOZOLOMIDE,HT144,-4.584,25.344\nMK-4827,TEMOZOLOMIDE,HCT116,-19.484,51.391\n",
+  "ok": true,
+  "evidence": []
+}

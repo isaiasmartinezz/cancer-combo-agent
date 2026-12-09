@@ -1,0 +1,22 @@
+{
+  "id": "r259",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02606",
+      "E04595",
+      "E04868",
+      "E04907",
+      "E03913",
+      "E03252",
+      "E02589",
+      "E03620",
+      "E03603",
+      "E02714"
+    ],
+    "reason": "Test h10's named SW837 AZD1775+ERLOTINIB comparator (E02606) and spindle-poison vs RTK/HDAC comparators across SW837 (E04595, E04868, E04907, E03620), LNCAP (E03913), and TP53/PIK3R1-mutant MDAMB436 (E03252, E02589, E03603), plus top-ranked AZD1775+GEMCITABINE in OV90 (E02714)."
+  },
+  "summary": "not on the latest shortlist: ['E02589', 'E02606', 'E02714', 'E03252', 'E03603']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

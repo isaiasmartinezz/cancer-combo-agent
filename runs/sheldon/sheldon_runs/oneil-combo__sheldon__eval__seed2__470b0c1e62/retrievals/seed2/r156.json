@@ -1,0 +1,22 @@
+{
+  "id": "r156",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02272",
+      "E02281",
+      "E02285",
+      "E02266",
+      "E02296",
+      "E02278",
+      "E02265",
+      "E02279",
+      "E04222",
+      "E04236"
+    ],
+    "reason": "Run a TP53/ATM-stratified panel of AZD1775+BEZ-235 across matched skin, lung, and ovarian lines (4 deficient vs 4 intact) plus BEZ-235+MITOMYCINE in ATM/TP53-deficient lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

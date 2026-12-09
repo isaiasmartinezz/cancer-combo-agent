@@ -1,0 +1,22 @@
+{
+  "id": "r52",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21398",
+      "E21437",
+      "E19916",
+      "E20501",
+      "E13347",
+      "E13355",
+      "E13361",
+      "E13338",
+      "E13340",
+      "E13366"
+    ],
+    "reason": "Profile h3 drugs (PD325901, SORAFENIB, MK-8669) in dual-mutant RKO and calibrate baseline responses across target dual-mutant (HCT116, NCI-H460, OV90, A2058) and single-mutant (A375, SK-OV-3) lines to clear top shortlist slots."
+  },
+  "summary": "10 results (230 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nPACLITAXEL,PD325901,RKO,6.529,58.446\nPACLITAXEL,SORAFENIB,RKO,-1.068,64.757\nMK-8669,PACLITAXEL,RKO,7.488,50.296\nMK-8776,SORAFENIB,RKO,-7.913,52.438\nGELDANAMYCIN,PACLITAXEL,HCT116,-2.333,65.051\nGELDANAMYCIN,PACLITAXEL,NCI-H460,-2.699,74.863\nGELDANAMYCIN,PACLITAXEL,OV90,4.219,70.09\nGELDANAMYCIN,PACLITAXEL,A2058,-1.631,83.585\nGELDANAMYCIN,PACLITAXEL,A375,-1.321,57.452\nGELDANAMYCIN,PACLITAXEL,SK-OV-3,2.317,59.114\n",
+  "ok": true,
+  "evidence": []
+}

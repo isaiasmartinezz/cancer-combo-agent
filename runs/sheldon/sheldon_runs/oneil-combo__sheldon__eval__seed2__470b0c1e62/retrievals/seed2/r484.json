@@ -1,0 +1,22 @@
+{
+  "id": "r484",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02944",
+      "E02593",
+      "E09852",
+      "E05523",
+      "E09858",
+      "E09844",
+      "E17257",
+      "E03495",
+      "E11521",
+      "E11514"
+    ],
+    "reason": "Test AZD1775+kinase resistance in NCIH2122, non-WEE1 MITOMYCINE partners in OVCAR3/NCIH2122/SKMES1/MSTO, AZD1775+TOPOTECAN specificity in OVCAR3, and non-WEE1 kinase benchmarks in MSTO/HCT116."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

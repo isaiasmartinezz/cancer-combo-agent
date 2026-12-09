@@ -1,0 +1,15 @@
+{
+  "id": "r32",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "PD325901",
+      "BEZ-235",
+      "MK-2206",
+      "MK-8669"
+    ]
+  },
+  "summary": "PD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR",
+  "ok": true,
+  "evidence": []
+}

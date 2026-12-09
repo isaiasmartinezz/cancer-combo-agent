@@ -1,0 +1,22 @@
+{
+  "id": "r370",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03127",
+      "E03125",
+      "E03143",
+      "E03126",
+      "E02713",
+      "E03854",
+      "E10543",
+      "E04756",
+      "E03289",
+      "E18011"
+    ],
+    "reason": "Weigh h6, h12, h14, and h16 directly on untested shortlist lines and head-to-head mechanistic comparators (AZD1775+MK-8776 in EFM192B/COLO320DM/OV90/DLD1, AZD1775+GEMCITABINE in OCUBM, BEZ-235+DINACICLIB in SW837, DINACICLIB+ZOLINZA and AZD1775+PD325901 in LNCAP, BEZ-235+SUNITINIB in VCAP, and MK-2206+ZOLINZA in SW837)."
+  },
+  "summary": "10 results (40 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,EFM192B,5.468,71.91\nAZD1775,MK-8776,COLO320DM,13.536,70.373\nAZD1775,MK-8776,OV90,14.891,62.882\nAZD1775,MK-8776,DLD1,11.417,47.347\nAZD1775,GEMCITABINE,OCUBM,18.236,95.045\nBEZ-235,DINACICLIB,SW837,2.007,81.687\nDINACICLIB,ZOLINZA,LNCAP,-2.171,67.572\nBEZ-235,SUNITINIB,VCAP,12.883,59.666\nAZD1775,PD325901,LNCAP,-12.131,35.301\nMK-2206,ZOLINZA,SW837,4.177,62.426\n",
+  "ok": true,
+  "evidence": []
+}

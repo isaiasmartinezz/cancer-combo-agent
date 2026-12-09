@@ -1,0 +1,23 @@
+{
+  "id": "r145",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MK-4827",
+      "TEMOZOLOMIDE",
+      "BORTEZOMIB",
+      "AZD1775",
+      "DOXORUBICIN",
+      "ETOPOSIDE",
+      "TOPOTECAN",
+      "MK-5108",
+      "METFORMIN",
+      "5-FU",
+      "ZOLINZA"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nMK-5108: Aurora A kinase inhibitor; targets: Aurora kinase A\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\n5-FU: pyrimidine analogue; thymidylate synthase inhibitor; targets: Thymidylate synthase; DNA; RNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2",
+  "ok": true,
+  "evidence": []
+}

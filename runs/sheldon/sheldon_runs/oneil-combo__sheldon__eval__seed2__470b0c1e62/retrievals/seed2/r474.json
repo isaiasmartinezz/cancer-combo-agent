@@ -1,0 +1,19 @@
+{
+  "id": "r474",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03490",
+      "E03501",
+      "E03475",
+      "E03495",
+      "E03332",
+      "E03488",
+      "E03347"
+    ],
+    "reason": "Test AZD1775 + TOP1 poisons (TOPOTECAN and SN-38) in NCIH2122, matched ETOPOSIDE/MITOMYCINE lines (SKMES1, CAOV3, OVCAR3), and KRAS-mutant lines (NCI-H460, SW837) to evaluate whether TOP1 collapse vs decoupling in h22 generalizes or is line-specific."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r140",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09859",
+      "E16984",
+      "E16996",
+      "E16965",
+      "E16975",
+      "E16968",
+      "E16990",
+      "E16967",
+      "E04337",
+      "E17308"
+    ],
+    "reason": "Test top-predicted CDK/PARP+MITOMYCINE combinations across TP53-mutant, ATM-mutant, and TP53/ATM-WT lines and refresh the shortlist to check for AZD1775/MK-8776 pairs."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

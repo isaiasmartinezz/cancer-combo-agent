@@ -1,0 +1,19 @@
+{
+  "id": "r80",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MITOMYCINE",
+      "ZOLINZA",
+      "MRK-003",
+      "MK-4541",
+      "MK-4827",
+      "L778123",
+      "AZD1775",
+      "ABT-888"
+    ]
+  },
+  "summary": "MITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nMRK-003: gamma-secretase inhibitor (blocks Notch signaling); targets: Gamma-secretase\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3",
+  "ok": true,
+  "evidence": []
+}

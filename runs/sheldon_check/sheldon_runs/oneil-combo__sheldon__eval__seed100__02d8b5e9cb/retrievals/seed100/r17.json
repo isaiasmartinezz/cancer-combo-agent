@@ -1,0 +1,15 @@
+{
+  "id": "r17",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "GELDANAMYCIN",
+      "PACLITAXEL",
+      "MK-4541",
+      "MK-8776"
+    ]
+  },
+  "summary": "GELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "r154",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04166",
+      "E04938",
+      "E03971",
+      "E04626",
+      "E04634"
+    ],
+    "reason": "Run the 5 still-shortlisted h5-relevant experiments (METFORMIN+BEZ-235, ZOLINZA+BEZ-235, ETOPOSIDE+BEZ-235, PD325901+BEZ-235) in OVCAR3 and SW837."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

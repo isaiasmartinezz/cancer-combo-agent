@@ -1,0 +1,20 @@
+{
+  "id": "r121",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "ABT-888",
+      "MK-8669",
+      "PD325901",
+      "BEZ-235",
+      "MITOMYCINE",
+      "ZOLINZA",
+      "AZD1775",
+      "CARBOPLATIN"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA",
+  "ok": true,
+  "evidence": []
+}

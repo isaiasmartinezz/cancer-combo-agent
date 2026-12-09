@@ -1,0 +1,11 @@
+{
+  "id": "r406",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "ERLOTINIB"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + ERLOTINIB: together\n\n[PMID:25824484] (2015) Rapid optimization of drug combinations for the optimal angiostatic treatment of cancer.\n...Final drug combinations showed enhanced endothelial cell specificity and synergistically inhibited proliferation (p < 0.001), but not migration of endothelial cells, and forced enhanced numbers of endothelial cells to undergo apoptosis (p < 0.01). Successful translation of this drug combination was achieved in two preclinical in vivo tumor models. Tumor growth was inhibited synergistically and significantly (p < 0.05 and p < 0.01, respectively) using reduced drug doses as compared to optimal single-drug concentrations. At the applied conditions, single-drug monotherapies had no or negligible activity in these models. We suggest that FSC can be used for rapid identification of effective, reduced dose, multi-drug combinations for the treatment of cancer and other diseases.\n\n[PMID:21412767] (2012) Potential mechanism of interleukin-8 production from lung cancer cells: an involvement of EGF-EGFR-PI3K-Akt-Erk pathway.\n...EGF-stimulated IL-8 production, phosphorylation of Akt and Erk, and cell proliferation and movement could be inhibited by EGFR inhibitor (Erlotinib), PI3K inhibitor (GDC-0941 BEZ-235 and SHBM1009), and ERK1/2 inhibitor (PD98059). Our data indicate that IL-8 production from lung cancer cells could be initiated by their own produced factors, leading to the recruitment of inflammatory cells in the cancer tissue, and the formation of inflammatory microenvironment. Thus, it seems that the signal pathway of EGFR-PI3K-Akt-Erk can be the potential target of therapies for inflammatory microenvironment in lung cancer.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "r331",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "COLO320DM",
+      "EFM192B",
+      "HT144",
+      "VCAP",
+      "ES2",
+      "MSTO",
+      "SKMES1"
+    ]
+  },
+  "summary": "COLO320DM: genetics unknown (no confident Cell Model Passports match)\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nHT144: Melanoma; MSI: MSS; driver mutations: ATM W2845*, BRAF V600E; amplified drug targets: TOP1\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

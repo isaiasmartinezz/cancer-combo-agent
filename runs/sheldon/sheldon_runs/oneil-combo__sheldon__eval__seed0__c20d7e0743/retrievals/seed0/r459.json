@@ -1,0 +1,15 @@
+{
+  "id": "r459",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21872",
+      "E16880",
+      "E03562"
+    ],
+    "reason": "Test remaining ZOLINZA kinase/antimetabolite boundaries in SW837 (PD325901+ZOLINZA, METHOTREXATE+ZOLINZA) and compare AZD1775+VINORELBINE against AZD1775+ZOLINZA and VINORELBINE+ZOLINZA in LNCAP."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

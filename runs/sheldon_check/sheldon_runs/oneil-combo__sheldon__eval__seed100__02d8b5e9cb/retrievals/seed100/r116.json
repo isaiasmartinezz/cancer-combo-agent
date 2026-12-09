@@ -1,0 +1,22 @@
+{
+  "id": "r116",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04628",
+      "E04004",
+      "E04611",
+      "E03987",
+      "E04633",
+      "E04009",
+      "E04630",
+      "E04624",
+      "E04615",
+      "E04602"
+    ],
+    "reason": "Run matched BEZ-235+PD325901 and BEZ-235+GELDANAMYCIN comparators across the exact lines in h1 (RKO, HCT116, SW-620, SK-OV-3, OCUBM, LNCAP, A2058) to test whether dual PI3K/mTOR+MEK or PI3K/mTOR+HSP90 outperforms GELDANAMYCIN+PACLITAXEL across lineages."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

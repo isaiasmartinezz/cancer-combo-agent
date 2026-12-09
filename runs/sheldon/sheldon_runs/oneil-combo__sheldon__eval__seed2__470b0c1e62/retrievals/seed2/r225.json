@@ -1,0 +1,20 @@
+{
+  "id": "r225",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03770",
+      "E03753",
+      "E03772",
+      "E03768",
+      "E03754",
+      "E04901",
+      "E03902",
+      "E02420"
+    ],
+    "reason": "Run all 5 currently shortlisted BEZ-235 + DASATINIB experiments across colorectal (RKO, HCT116), ovarian (SK-OV-3, OVCAR3), and skin (HT144) lines, plus 3 intra-line partner benchmarks in A375 and RKO."
+  },
+  "summary": "8 results (149 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DASATINIB,RKO,8.626,58.249\nBEZ-235,DASATINIB,HCT116,-32.061,47.536\nBEZ-235,DASATINIB,SK-OV-3,11.116,78.255\nBEZ-235,DASATINIB,OVCAR3,8.396,77.084\nBEZ-235,DASATINIB,HT144,-22.483,49.836\nBEZ-235,VINORELBINE,RKO,0.311,65.94\nBEZ-235,ERLOTINIB,A375,7.332,68.388\nAZD1775,DASATINIB,A375,19.815,82.106\n",
+  "ok": true,
+  "evidence": []
+}

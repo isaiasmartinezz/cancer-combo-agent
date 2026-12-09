@@ -1,0 +1,11 @@
+{
+  "id": "r242",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "AZD1775",
+    "drug_b": "PACLITAXEL"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### AZD1775 + PACLITAXEL: together\n\n[PMID:41748546] (2026) ROR1-PI3K/AKT signaling drives adaptive resistance to cell cycle blockade in TP53 mutated ovarian cancer.\n...This node modulates the activity of DNA-damage responses and genotoxic stress to toggle between two adaptive states: activated PI3K/AKT driving a proliferative \"fast-bypass\" program with sustained cell cycle progression and mitotic evasion, or reduced PI3K/AKT signaling initiating a \"slow-repair\" state characterized by DNA damage checkpoint engagement, replication slowdown, and increased drug efflux. Notably, upregulation of receptor tyrosine kinases, such as ROR1, was observed in both ADA and PTX lt-res models with activated PI3K/AKT signaling. Targeting ROR1 with zilovertamab-vedotin, a monoclonal antibody-drug conjugate, resulted in enhanced cytotoxicity, demonstrating a new approach against recurrent drug-resistant ovarian cancer.\n\n[PMID:34371383] (2021) Clinical benefit of systemic therapies for recurrent ovarian cancer-ESMO-MCBS scores.\n...Only three treatments showed substantial benefit (score of 4 on a scale of 1-5) according to the ESMO-MCBS: platinum-based chemotherapy with paclitaxel in the platinum-sensitive setting and the addition of bevacizumab to chemotherapy in the platinum-resistant setting. The WEE1 inhibitor adavosertib (not licensed) also scores a 4, based on a recent small phase II study. Assessment of quality-of-life data and toxicity using the ESMO-MCBS showed to be complex, which should be taken into account in using this score for clinical decision making. Only a few licensed systemic therapies for recurrent ovarian cancer show substantial clinical benefit based on ESMO-MCBS scores. Trials demonstrating overall survival benefit are sparse.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r128",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04136",
+      "E04168",
+      "E04164",
+      "E04150",
+      "E04160",
+      "E04152",
+      "E04141",
+      "E04140",
+      "E03785",
+      "E15134"
+    ],
+    "reason": "Test h5 across METFORMIN and DEXAMETHASONE paired with targeted kinase inhibitors (BEZ-235 across 8 lines including breast EFM192B and matched A375/UACC62/SKMES1/MSTO/RKO/DLD1, plus LAPATINIB+METFORMIN and BEZ-235+DEXAMETHASONE in A375) to evaluate both supporting and falsifying evidence."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

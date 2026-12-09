@@ -1,0 +1,19 @@
+{
+  "id": "r266",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "GEMCITABINE",
+      "SN-38",
+      "TOPOTECAN",
+      "DOXORUBICIN",
+      "TEMOZOLOMIDE",
+      "ZOLINZA",
+      "DINACICLIB"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9",
+  "ok": true,
+  "evidence": []
+}

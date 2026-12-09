@@ -1,0 +1,22 @@
+{
+  "id": "r321",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E22597",
+      "E03625",
+      "E22441",
+      "E16864",
+      "E10343",
+      "E03691",
+      "E03682",
+      "E03703",
+      "E04483",
+      "E04446"
+    ],
+    "reason": "Test ZOLINZA partner specificity across DNA-damage/WEE1/RTK/antimetabolite partners in MSTO and VCAP, test DINACICLIB + SUNITINIB in ES2, and test cross-lineage/WT generalization of BEZ-235 + CARBOPLATIN and BEZ-235 + MK-8776."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

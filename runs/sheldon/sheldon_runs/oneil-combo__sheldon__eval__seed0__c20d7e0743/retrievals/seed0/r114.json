@@ -1,0 +1,22 @@
+{
+  "id": "r114",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04433",
+      "E04416",
+      "E04435",
+      "E04440",
+      "E04417",
+      "E04424",
+      "E04439",
+      "E04431",
+      "E20098",
+      "E03731"
+    ],
+    "reason": "Test DDR-defective vs DDR-intact stratification for PI3K/mTOR blockade (BEZ-235+MK-8669) across 8 lines and probe alkylator+PI3K/mTOR synergy (TEMOZOLOMIDE+MK-8669 in LNCAP, CYCLOPHOSPHAMIDE+BEZ-235 in RKO) while advancing the shortlist."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

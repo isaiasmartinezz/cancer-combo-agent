@@ -1,0 +1,22 @@
+{
+  "id": "r340",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02288",
+      "E03356",
+      "E02498",
+      "E03434",
+      "E02905",
+      "E08092",
+      "E03760",
+      "E04852",
+      "E04572",
+      "E08097"
+    ],
+    "reason": "Test h14 generalization of AZD1775+BEZ-235 to BRAF/PIK3CA/MSI RKO, AZD1775 partner specificity in A375 and NCIH2122, and non-WEE1 BEZ-235/DASATINIB partners in MSTO, HCT116, NCIH2122, and OVCAR3."
+  },
+  "summary": "10 results (69 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,RKO,11.158,68.335\nAZD1775,SORAFENIB,A375,3.38,85.878\nAZD1775,DINACICLIB,A375,1.768,75.42\nAZD1775,TEMOZOLOMIDE,A375,-9.447,54.242\nAZD1775,MITOMYCINE,NCIH2122,12.652,82.748\nDASATINIB,MITOMYCINE,NCIH2122,-8.424,64.96\nBEZ-235,DASATINIB,MSTO,3.307,78.493\nBEZ-235,VINBLASTINE,MSTO,-9.572,61.29\nBEZ-235,PACLITAXEL,HCT116,-2.702,57.484\nDASATINIB,MITOMYCINE,OVCAR3,9.132,51.632\n",
+  "ok": true,
+  "evidence": []
+}

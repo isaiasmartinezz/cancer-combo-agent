@@ -1,0 +1,47 @@
+{
+  "run_id": "oneil-combo__sheldon__eval__seed100__02d8b5e9cb",
+  "benchmark": "oneil-combo",
+  "method": "sheldon",
+  "split": "eval",
+  "model": "gemini-4-hydrogen",
+  "tag": "seed100",
+  "n": 1,
+  "score": 9.0,
+  "stderr": 0.0,
+  "metrics": {
+    "budget_used": 0.24,
+    "experiments_run": 60.0,
+    "refused_calls": 10.0,
+    "strong_inhibition": 2.0,
+    "strong_joint": 2.0,
+    "strong_joint_within_line": 9.0,
+    "strong_synergy": 0.0
+  },
+  "errors": 0,
+  "mean_rounds": 1.0,
+  "usage": {
+    "calls": 72,
+    "input_tokens": 292674,
+    "output_tokens": 169548,
+    "cache_read_tokens": 515815,
+    "cache_write_tokens": 0,
+    "cost_usd": 1.787993
+  },
+  "cost_per_task": 1.78799,
+  "cost_usd": 1.788,
+  "billed_usd": 1.788,
+  "calls_per_task": 72.0,
+  "wall_s": 359.2,
+  "concurrency": 1,
+  "latency_mean_s": 359.2,
+  "latency_p50_s": 359.2,
+  "latency_p90_s": 359.2,
+  "started_at": "2026-11-29T07:41:27+00:00",
+  "finished_at": "2026-11-29T07:47:26+00:00",
+  "cache": {
+    "hits": 0,
+    "misses": 72
+  },
+  "git_sha": "7fbf027",
+  "config_hash": "02d8b5e9cb"
+}

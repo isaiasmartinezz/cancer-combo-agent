@@ -1,0 +1,22 @@
+{
+  "id": "r193",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04212",
+      "E04243",
+      "E04231",
+      "E04240",
+      "E04247",
+      "E04238",
+      "E04215",
+      "E04228",
+      "E04214",
+      "E04237"
+    ],
+    "reason": "Test top-shortlisted BEZ-235 + MITOMYCINE across 6 TP53/DDR/MSI-mutant lines and 4 TP53/ATM/MMR-wild-type lines to compare MITOMYCINE-partner genotype selectivity and clear shortlist slots to see if MK-4827 pairs re-enter the top 50."
+  },
+  "summary": "not on the latest shortlist: ['E04212', 'E04214', 'E04215', 'E04228', 'E04231']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

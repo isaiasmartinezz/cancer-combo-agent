@@ -1,0 +1,19 @@
+{
+  "id": "r10",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "A427",
+      "A2058",
+      "ES2",
+      "NCIH2122",
+      "UWB1289",
+      "MDAMB436",
+      "OVCAR3",
+      "UACC62"
+    ]
+  },
+  "summary": "A427: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12D; amplified drug targets: PIK3CA\nA2058: Melanoma; MSI: MSS; driver mutations: PTEN L112Q, MAP2K1 P124S, TP53 V274F, BRAF V600E, PTEN V175fs*3; amplified drug targets: none\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nNCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nOVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nUACC62: Melanoma; MSI: MSS; driver mutations: TRRAP S722F, BRAF V600E, PTEN P248fs*5; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "r182",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MITOMYCINE",
+      "MK-4827",
+      "BEZ-235",
+      "ABT-888"
+    ]
+  },
+  "summary": "MITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3",
+  "ok": true,
+  "evidence": []
+}

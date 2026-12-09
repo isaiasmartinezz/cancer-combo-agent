@@ -1,0 +1,22 @@
+{
+  "id": "r141",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E16984",
+      "E16987",
+      "E16998",
+      "E16993",
+      "E16990",
+      "E17002",
+      "E09859",
+      "E11474",
+      "E17296",
+      "E04337"
+    ],
+    "reason": "Run top-ranked shortlisted DNA-damage/repair and targeted combinations (MITOMYCINE+MK-4827 across NSCLC, breast, ovarian, and VCAP prostate lines; DINACICLIB+MITOMYCINE; ERLOTINIB+MITOMYCINE; MITOMYCINE+TEMOZOLOMIDE; BEZ-235+MK-4827) to advance the screen and benchmark against ZOLINZA+MITOMYCINE and PACLITAXEL+ZOLINZA."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

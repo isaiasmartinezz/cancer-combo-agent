@@ -1,0 +1,22 @@
+{
+  "id": "r51",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09089",
+      "E09096",
+      "E09104",
+      "E09097",
+      "E09121",
+      "E19048",
+      "E19045",
+      "E19069",
+      "E19047",
+      "E19065"
+    ],
+    "reason": "Test DEXAMETHASONE + MK-4827 across 5 cell lines to evaluate h5 antagonism/decoupling with a PARP inhibitor, alongside top-ranked MK-4827 + TEMOZOLOMIDE in lung, prostate, and breast lines."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

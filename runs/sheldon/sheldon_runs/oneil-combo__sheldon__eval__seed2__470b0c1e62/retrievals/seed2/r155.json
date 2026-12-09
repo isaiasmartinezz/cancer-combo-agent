@@ -1,0 +1,22 @@
+{
+  "id": "r155",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03651",
+      "E03637",
+      "E03633",
+      "E03884",
+      "E03868",
+      "E02264",
+      "E03941",
+      "E04799",
+      "E04370",
+      "E04136"
+    ],
+    "reason": "Test BEZ-235 + BORTEZOMIB/DOXORUBICIN across OVCAR3/OV90/HT144/DLD1/EFM192B and compare BEZ-235 + WEE1/TOP1/TOP2/AuroraA/Metformin against BEZ-235 + MK-4827 in A375."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

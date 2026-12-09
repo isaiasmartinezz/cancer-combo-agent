@@ -1,0 +1,22 @@
+{
+  "id": "r322",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03144",
+      "E03155",
+      "E03157",
+      "E03142",
+      "E03150",
+      "E03120",
+      "E03153",
+      "E03128",
+      "E03145",
+      "E03136"
+    ],
+    "reason": "Test AZD1775+MK-8776 breadth across 8 TP53-mutant MSS lines (3 GEMCITABINE-sensitive + 5 diverse tissues/drivers including BRAF-mut ES2) and 2 TP53-WT MSS lines (PA1, MSTO)."
+  },
+  "summary": "10 results (80 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,OVCAR3,17.652,90.958\nAZD1775,MK-8776,UWB1289,3.895,91.886\nAZD1775,MK-8776,VCAP,30.042,75.647\nAZD1775,MK-8776,OCUBM,23.405,70.886\nAZD1775,MK-8776,SKMES1,6.795,89.172\nAZD1775,MK-8776,A2058,19.379,81.205\nAZD1775,MK-8776,T-47D,4.902,16.003\nAZD1775,MK-8776,ES2,15.07,87.786\nAZD1775,MK-8776,PA1,17.379,80.28\nAZD1775,MK-8776,MSTO,19.825,96.879\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r310",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02452",
+      "E02418",
+      "E03356",
+      "E02615",
+      "E04065",
+      "E04916",
+      "E08107",
+      "E08092",
+      "E07685",
+      "E04079"
+    ],
+    "reason": "Test AZD1775+DASATINIB across BRAF-mutant melanomas (UACC62, A2058), alternative AZD1775/BEZ-235 partners in A375 and HCT116, and DASATINIB+MITOMYCINE in UACC62 and NCIH2122 to rigorously evaluate h14 specificity and discover high-joint hits."
+  },
+  "summary": "not on the latest shortlist: ['E02418', 'E02452', 'E02615', 'E03356', 'E04065']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

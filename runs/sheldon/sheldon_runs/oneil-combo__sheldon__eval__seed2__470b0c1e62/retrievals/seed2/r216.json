@@ -1,0 +1,22 @@
+{
+  "id": "r216",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03774",
+      "E03775",
+      "E03770",
+      "E03753",
+      "E03767",
+      "E03769",
+      "E03772",
+      "E03759",
+      "E03754",
+      "E03768"
+    ],
+    "reason": "Test BEZ-235 + DASATINIB across the 8 non-skin cell lines named in h13 (SKMES1, SW-620, RKO, HCT116, OV90, PA1, SK-OV-3, MDAMB436) plus HT144 and OVCAR3 where BEZ-235 + BORTEZOMIB previously failed."
+  },
+  "summary": "not on the latest shortlist: ['E03759', 'E03767', 'E03769', 'E03774', 'E03775']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

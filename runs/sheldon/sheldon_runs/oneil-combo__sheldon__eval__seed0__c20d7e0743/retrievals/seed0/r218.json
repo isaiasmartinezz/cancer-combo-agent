@@ -1,0 +1,22 @@
+{
+  "id": "r218",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02527",
+      "E02528",
+      "E02524",
+      "E02719",
+      "E02715",
+      "E02726",
+      "E02706",
+      "E02700",
+      "E02717",
+      "E02716"
+    ],
+    "reason": "Test h8 across AZD1775+DINACICLIB (TP53-mut lines) and AZD1775+GEMCITABINE (TP53-mut, TP53-WT MSI/DDR HCT116/RKO, and TP53-WT MSS PA1 control)."
+  },
+  "summary": "not on the latest shortlist: ['E02524', 'E02527', 'E02528', 'E02717']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "r137",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MITOMYCINE",
+      "ZOLINZA",
+      "PD325901",
+      "CARBOPLATIN",
+      "OXALIPLATIN"
+    ]
+  },
+  "summary": "MITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA",
+  "ok": true,
+  "evidence": []
+}

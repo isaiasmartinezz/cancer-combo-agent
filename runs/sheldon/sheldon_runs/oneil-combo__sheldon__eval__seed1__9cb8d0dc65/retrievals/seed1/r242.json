@@ -1,0 +1,22 @@
+{
+  "id": "r242",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03674",
+      "E04766",
+      "E16895",
+      "E20561",
+      "E02387",
+      "E10070",
+      "E10087",
+      "E10072",
+      "E03713",
+      "E15101"
+    ],
+    "reason": "Compare TP53-mutant vs ATM-mutant vs WT checkpoint pairs (h3/h9), single-node AKT vs dual PI3K/mTOR (h2), and high-pred_mean BEZ-235/ZOLINZA DNA-damage combinations in ES2 (h6/h8)."
+  },
+  "summary": "10 results (110 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,CARBOPLATIN,ES2,4.217,68.164\nBEZ-235,TEMOZOLOMIDE,ES2,2.86,62.028\nMITOMYCINE,MK-2206,ES2,1.581,52.606\nMK-8776,TEMOZOLOMIDE,ES2,1.053,72.021\nAZD1775,CYCLOPHOSPHAMIDE,ES2,-41.513,38.441\nDINACICLIB,MK-8776,ES2,-4.618,62.681\nDINACICLIB,MK-8776,PA1,1.736,77.922\nDINACICLIB,MK-8776,HT144,-13.156,55.491\nBEZ-235,CYCLOPHOSPHAMIDE,ES2,-42.79,49.212\nL778123,ZOLINZA,ES2,3.86,62.323\n",
+  "ok": true,
+  "evidence": []
+}

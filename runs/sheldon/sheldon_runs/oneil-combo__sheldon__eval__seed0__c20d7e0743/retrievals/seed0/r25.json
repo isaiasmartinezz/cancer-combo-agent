@@ -1,0 +1,23 @@
+{
+  "id": "r25",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "OVCAR3",
+      "CAOV3",
+      "NCIH2122",
+      "SW-620",
+      "SW837",
+      "MDAMB436",
+      "UWB1289",
+      "VCAP",
+      "A375",
+      "HCT116",
+      "PA1",
+      "NCI-H460"
+    ]
+  },
+  "summary": "OVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nCAOV3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 Q136*, BCORL1 W1557*; amplified drug targets: BCR, PIK3CA, PIK3CB\nNCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nA375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none\nHCT116: Colorectal Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, PRDM2 V1490fs*74, KMT2D R2443fs*6, RNF6 N283fs*9, NBEA N1121fs*9, NF1 I679fs*21, NF1 P678fs*10, STAT5B Q368fs*2, SMARCA4 S122fs*7, KMT2B K553fs*46, KMT2B G1879fs*16, BAX E41fs*19, MSH6 F1088fs*5, ACVR2A K437fs*5, BMPR2 N583fs*44, PTPRT P1094fs*6, EP300 M1470fs*26, EP300 N1700fs*9, FLT4 Q423fs*70, KMT2C K2797fs*26, KMT2C I1344fs*1, CDKN2A E33fs*15, BCORL1 P1681fs*20, PIK3CA H1047R, FLT4 S1046L, ATM A1127V, KRAS G13D, ACVR2A K435*; amplified drug targets: none\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none\nNCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

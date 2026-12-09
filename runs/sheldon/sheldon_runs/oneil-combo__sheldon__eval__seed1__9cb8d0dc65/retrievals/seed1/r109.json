@@ -1,0 +1,22 @@
+{
+  "id": "r109",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04922",
+      "E04951",
+      "E03791",
+      "E03596",
+      "E11474",
+      "E11466",
+      "E12995",
+      "E17339",
+      "E17351",
+      "E01540"
+    ],
+    "reason": "Test BEZ-235 partner specificity in MAPK-altered ES2 vs pathway-WT VCAP (ZOLINZA, DEXAMETHASONE) and benchmark within-line scores in ES2, A2058, NCIH2122, OV90, and UWB1289."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

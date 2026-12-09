@@ -1,0 +1,11 @@
+{
+  "id": "r391",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "MK-8776"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + MK-8776: their drug classes together (not these exact compounds)\n\n[PMID:36878102] (2023) Novel therapeutic approaches for pleural mesothelioma identified by functional ex vivo drug sensitivity testing.\n...Most of the established cell lines and all patient-derived primary cells exhibited sensitivity to the PI3K/mTOR/DNA-PK inhibitor LY3023414. The Chk1 inhibitor prexasertib showed activity in 4/5 (80%) of the established cell lines and in 2/7 (29%) of the patient-derived primary cell lines. The BET family inhibitor JQ1 showed activity in four patient-derived cell models and in one established cell line. mTOR and Chk1 pathways had promising results with established mesothelioma cell lines in an ex vivo setting. In patient-derived primary cells, drugs targeting mTOR pathway in particular showed efficacy. These findings may inform novel treatment strategies for PM.\n\n[PMID:33206174] (2021) Synergistic targeting of CHK1 and mTOR in MYC-driven tumors.\n...CHIR-124, a selective CHK1 inhibitor, impairs cell viability and induces remarkable synergistic lethality with mTOR inhibitor rapamycin in MYC-overexpressing cells. Mechanistically, rapamycin inactivates carbamoyl-phosphate synthetase 2, aspartate transcarbamoylase, and dihydroorotase (CAD), the essential enzyme for the first three steps of de novo pyrimidine synthesis, and deteriorates CHIR-124-induced replicative stress. We further demonstrate that dual treatments impede T-acute lymphoblastic leukemia and neuroblastoma progression in vivo. These results suggest simultaneous targeting of CHK1 and mTOR as a novel and powerful co-treatment modality for MYC-mediated tumors.",
+  "ok": true,
+  "evidence": []
+}

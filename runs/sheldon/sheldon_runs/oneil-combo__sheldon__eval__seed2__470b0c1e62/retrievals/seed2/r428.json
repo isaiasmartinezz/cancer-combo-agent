@@ -1,0 +1,22 @@
+{
+  "id": "r428",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03909",
+      "E03916",
+      "E03917",
+      "E03932",
+      "E02643",
+      "E02645",
+      "E02637",
+      "E02615",
+      "E02616",
+      "E16918"
+    ],
+    "reason": "Benchmark BEZ-235+ERLOTINIB against AZD1775+BEZ-235 in MSTO/HCT116/NCI-H460/SW837, test TP53-mutant vs TP53-WT AZD1775+DNA-damage (ETOPOSIDE) selectivity across SKMES1/SW837/OVCAR3 vs A375/A427, and evaluate MITOMYCINE+MK-2206 in TP53/KRAS-mutant SW-620."
+  },
+  "summary": "not on the latest shortlist: ['E02615', 'E02616', 'E02637', 'E02643', 'E02645']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

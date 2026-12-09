@@ -1,0 +1,22 @@
+{
+  "id": "r93",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E05707",
+      "E19825",
+      "E04424",
+      "E04425",
+      "E04410",
+      "E04615",
+      "E04628",
+      "E04611",
+      "E04433",
+      "E04416"
+    ],
+    "reason": "Test shortlisted proteostasis/developmental pairs (BORTEZOMIB+MK-8669, MRK-003+MK-8669 in LNCAP) and matched PI3K/mTOR vs PI3K/MEK pairs across STK11-mutant/WT NSCLC (NCI-H460, NCIH1650, A427) and MAPK/PIK3CA-driven CRC/prostate lines (RKO, HCT116, LNCAP)."
+  },
+  "summary": "10 results (210 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBORTEZOMIB,MK-8669,LNCAP,2.151,60.75\nMK-8669,MRK-003,LNCAP,-1.487,47.909\nBEZ-235,MK-8669,NCI-H460,12.866,44.447\nBEZ-235,MK-8669,NCIH1650,13.921,52.192\nBEZ-235,MK-8669,A427,16.012,54.496\nBEZ-235,PD325901,LNCAP,8.514,72.614\nBEZ-235,PD325901,RKO,12.192,62.817\nBEZ-235,PD325901,HCT116,10.119,75.192\nBEZ-235,MK-8669,RKO,12.836,56.842\nBEZ-235,MK-8669,HCT116,4.732,40.312\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "r26",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "MK-8776",
+      "GEMCITABINE",
+      "5-FU",
+      "SN-38",
+      "TOPOTECAN"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\n5-FU: pyrimidine analogue; thymidylate synthase inhibitor; targets: Thymidylate synthase; DNA; RNA\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r64",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E18800",
+      "E18814",
+      "E18722",
+      "E18736",
+      "E03005",
+      "E13886",
+      "E16967",
+      "E04331",
+      "E18878",
+      "E14198"
+    ],
+    "reason": "Test MK-4827 across diverse DDR, DNA-damaging, and signaling partners in A375 and MSTO (plus GEMCITABINE+TEMOZOLOMIDE in A375) to see whether MK-4827 hits generalize beyond TEMOZOLOMIDE and diagnose shortlist anchoring."
+  },
+  "summary": "10 results (220 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMK-4827,OXALIPLATIN,A375,-1.526,57.425\nMK-4827,OXALIPLATIN,MSTO,-1.497,75.553\nMK-4827,MK-8776,A375,12.713,59.303\nMK-4827,MK-8776,MSTO,5.742,88.597\nAZD1775,MK-4827,A375,12.062,67.839\nGEMCITABINE,MK-4827,A375,-6.208,82.765\nMITOMYCINE,MK-4827,A375,8.801,63.982\nBEZ-235,MK-4827,A375,13.045,76.368\nMK-4827,PD325901,A375,-1.257,52.029\nGEMCITABINE,TEMOZOLOMIDE,A375,-8.723,71.591\n",
+  "ok": true,
+  "evidence": []
+}

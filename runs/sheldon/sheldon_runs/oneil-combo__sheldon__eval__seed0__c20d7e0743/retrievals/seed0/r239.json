@@ -1,0 +1,16 @@
+{
+  "id": "r239",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "LNCAP",
+      "SW-620",
+      "SW837",
+      "MDAMB436",
+      "OVCAR3"
+    ]
+  },
+  "summary": "LNCAP: Prostate Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, ARID1A G285fs*78, PTEN K6fs*4, RNF6 L593fs*2, KMT2B V314fs*20, BAX E41fs*19, ACVR2A K437fs*5, PTPRT R881fs*20, KMT2C F4496fs*21, KMT2C E2798fs*11, RET R77H, ATM Q912*, PTPRB R92*, PTPRT D924G, KDR A1065T, PIK3R1 R639*, MALT1 (protein change not given), ARID1B E2204*, KMT2C (protein change not given); amplified drug targets: none\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nOVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR",
+  "ok": true,
+  "evidence": []
+}

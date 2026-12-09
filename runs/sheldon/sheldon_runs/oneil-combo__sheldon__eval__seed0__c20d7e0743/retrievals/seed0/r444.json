@@ -1,0 +1,17 @@
+{
+  "id": "r444",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04810",
+      "E04088",
+      "E02589",
+      "E02721",
+      "E05219"
+    ],
+    "reason": "Test BEZ-235 alternative partners (TOPOTECAN in LNCAP, L778123 in KRAS-mutant SW837), AZD1775 alternative partners (ERLOTINIB in MDAMB436, GEMCITABINE in SKMES1), and top-predicted BORTEZOMIB+ERLOTINIB in SW837."
+  },
+  "summary": "5 results (3 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,TOPOTECAN,LNCAP,7.119,79.022\nBEZ-235,L778123,SW837,-10.242,63.829\nAZD1775,ERLOTINIB,MDAMB436,1.878,48.412\nAZD1775,GEMCITABINE,SKMES1,0.298,88.895\nBORTEZOMIB,ERLOTINIB,SW837,6.398,55.535\n",
+  "ok": true,
+  "evidence": []
+}

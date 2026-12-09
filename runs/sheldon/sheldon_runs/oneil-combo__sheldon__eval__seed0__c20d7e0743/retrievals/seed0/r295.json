@@ -1,0 +1,23 @@
+{
+  "id": "r295",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "OCUBM",
+      "EFM192B",
+      "SKMES1",
+      "COLO320DM",
+      "UWB1289",
+      "PA1",
+      "DLD1",
+      "CAOV3",
+      "ES2",
+      "MSTO",
+      "T-47D",
+      "VCAP"
+    ]
+  },
+  "summary": "OCUBM: Breast Carcinoma; MSI: MSS; driver mutations: TP53 G244S, STAT5B (protein change not given), POLQ V310G, PIK3CA H1047R, NIPBL (protein change not given), FLT4 Q423fs*4, KMT2C D1951fs*9; amplified drug targets: ERBB2\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none\nCOLO320DM: genetics unknown (no confident Cell Model Passports match)\nUWB1289: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R209fs*6, NF1 (protein change not given); amplified drug targets: PIK3CA\nPA1: Ovarian Carcinoma; MSI: MSS; driver mutations: ACVR2A R400H; amplified drug targets: none\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nCAOV3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 Q136*, BCORL1 W1557*; amplified drug targets: BCR, PIK3CA, PIK3CB\nES2: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF V600E, MAP2K1 D67N, TP53 S241F; amplified drug targets: none\nMSTO: Mesothelioma; MSI: MSS; driver mutations: none in panel; amplified drug targets: none\nT-47D: Breast Carcinoma; MSI: MSS; driver mutations: ARID1A Q944*, TP53 L194F, PIK3CA H1047R; amplified drug targets: PIK3CA\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4",
+  "ok": true,
+  "evidence": []
+}

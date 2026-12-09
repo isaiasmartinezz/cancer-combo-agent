@@ -1,0 +1,15 @@
+{
+  "id": "r477",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21872",
+      "E04342",
+      "E03562"
+    ],
+    "reason": "Use the final 3 experiment slots to test MEK+HDAC synergy in KRAS/TP53-mutant SW837 (E21872 for h18), PI3K/mTOR+PARP in ATM/ARID1A/PTEN-mutant LNCAP (E04342 for h17/h12), and WEE1+vinca spindle poison in LNCAP (E03562 for h19/h18/h12)."
+  },
+  "summary": "3 results (0 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nPD325901,ZOLINZA,SW837,-1.522,60.066\nBEZ-235,MK-4827,LNCAP,5.056,69.256\nAZD1775,VINORELBINE,LNCAP,2.299,73.267\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r167",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03785",
+      "E09089",
+      "E02272",
+      "E02281",
+      "E02296",
+      "E02278",
+      "E04236",
+      "E04222",
+      "E04246",
+      "E04228"
+    ],
+    "reason": "Test DEXAMETHASONE+BEZ-235/MK-4827 in A375 (h5) and compare AZD1775+BEZ-235 and BEZ-235+MITOMYCINE across TP53/ATM-deficient (HT144, NCIH2122, OVCAR3) vs TP53/ATM-WT (UACC62, MSTO) lines (h4, h6, h7)."
+  },
+  "summary": "10 results (180 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DEXAMETHASONE,A375,-37.233,49.961\nDEXAMETHASONE,MK-4827,A375,-19.35,36.282\nAZD1775,BEZ-235,HT144,8.524,59.749\nAZD1775,BEZ-235,NCIH2122,-0.494,66.364\nAZD1775,BEZ-235,UACC62,4.252,63.352\nAZD1775,BEZ-235,MSTO,11.133,92.359\nBEZ-235,MITOMYCINE,OVCAR3,-1.596,63.939\nBEZ-235,MITOMYCINE,HT144,8.888,74.45\nBEZ-235,MITOMYCINE,UACC62,7.023,67.721\nBEZ-235,MITOMYCINE,MSTO,3.989,88.355\n",
+  "ok": true,
+  "evidence": []
+}

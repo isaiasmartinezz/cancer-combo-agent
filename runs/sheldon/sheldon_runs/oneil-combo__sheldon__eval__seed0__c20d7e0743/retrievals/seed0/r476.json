@@ -1,0 +1,23 @@
+{
+  "id": "r476",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "LNCAP",
+      "SW837",
+      "SW-620",
+      "OVCAR3",
+      "MDAMB436",
+      "SK-OV-3",
+      "DLD1",
+      "VCAP",
+      "OCUBM",
+      "OV90",
+      "NCIH2122",
+      "SKMES1"
+    ]
+  },
+  "summary": "LNCAP: Prostate Carcinoma; MSI: MSI; driver mutations: RPL22 K15fs*5, ARID1A G285fs*78, PTEN K6fs*4, RNF6 L593fs*2, KMT2B V314fs*20, BAX E41fs*19, ACVR2A K437fs*5, PTPRT R881fs*20, KMT2C F4496fs*21, KMT2C E2798fs*11, RET R77H, ATM Q912*, PTPRB R92*, PTPRT D924G, KDR A1065T, PIK3R1 R639*, MALT1 (protein change not given), ARID1B E2204*, KMT2C (protein change not given); amplified drug targets: none\nSW837: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 R248W, ACVR2A (protein change not given), APC R213*, APC R1450*, FBXW7 L403fs*34; amplified drug targets: none\nSW-620: Colorectal Carcinoma; MSI: MSS; driver mutations: KRAS G12V, TP53 P309S, TP53 R273H, SMAD4 (protein change not given), LRP1B R4062*, EP300 P1440L, APC Q1338*, KMT2C A1685S; amplified drug targets: EGFR\nOVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nMDAMB436: Breast Carcinoma; MSI: MSS; driver mutations: TP53 E204fs*7, ARID1B G858fs*41, PIK3R1 Y73*; amplified drug targets: FLT4\nSK-OV-3: Ovarian Carcinoma; MSI: MSI; driver mutations: TP53 S90fs*33, MALT1 K273fs*32, APC T1556fs*9, ARID1A Q586*, ATM (protein change not given), POLD1 (protein change not given), EP300 Y1414C, PIK3CA H1047R, FBXW7 R505L; amplified drug targets: ERBB2\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nVCAP: Prostate Carcinoma; MSI: MSS; driver mutations: TP53 R248W, MSH6 F1088fs*5; amplified drug targets: FLT4\nOCUBM: Breast Carcinoma; MSI: MSS; driver mutations: TP53 G244S, STAT5B (protein change not given), POLQ V310G, PIK3CA H1047R, NIPBL (protein change not given), FLT4 Q423fs*4, KMT2C D1951fs*9; amplified drug targets: ERBB2\nOV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1\nNCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nSKMES1: Squamous Cell Lung Carcinoma; MSI: MSS; driver mutations: TP53 E298*, NF1 G849fs*16; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

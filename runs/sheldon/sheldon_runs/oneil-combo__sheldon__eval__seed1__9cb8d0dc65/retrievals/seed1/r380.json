@@ -1,0 +1,11 @@
+{
+  "id": "r380",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "GEMCITABINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + GEMCITABINE: together\n\n[PMID:42286393] (2026) Establishment and validation of a prognostic model for pancreatic cancer utilizing genes of tumor-associated neutrophils.\n...The immune infiltration analysis revealed that resting dendritic cells (resting DCs), naive B cells, CD8T cells, as well as follicular helper T cells, were highly infiltrated among patients suffering from PC. According to the drug sensitivity analysis, the high-risk pancreatic ductal adenocarcinoma (PAAD) group had a significantly higher inhibitory concentration 50 (IC50) for dactolisib, docetaxel, gemcitabine, and ulixertinib compared to the group by patients with low-risk PAAD. The results of IHC and qPCR confirmed those of bioinformatics analysis. New TANs-related biomarkers have been found that effectively forecast the prognosis of patients suffering from PAAD.\n\n[PMID:24955955] (2014) Re-purposing clinical kinase inhibitors to enhance chemosensitivity by overriding checkpoints.\n...These inhibitors enhanced sensitivity to the DNA damaging agents' gemcitabine, cisplatin, and doxorubicin in pancreatic cancer cell lines. The in vivo efficacy of Bos-I was validated using cells derived directly from a pancreatic cancer patient's tumor. Notably, the xenograft studies showed that the combination of gemcitabine and Bos-I was significantly more effective in suppressing tumor growth than either agent alone. Finally, we show that the gatekeeper residue in Wee1 dictates its sensitivity to the 2 compounds. Our strategy to screen clinically relevant kinase inhibitors for off-target effects on cell cycle checkpoints is a promising approach to re-purpose drugs as chemosensitizers.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "r208",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04838",
+      "E04877",
+      "E04565"
+    ],
+    "reason": "Directly test hypothesis h12 by measuring Loewe synergy and inhibition for BEZ-235 paired with VINBLASTINE, VINORELBINE, and PACLITAXEL in A375 melanoma."
+  },
+  "summary": "3 results (157 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,VINBLASTINE,A375,7.63,74.032\nBEZ-235,VINORELBINE,A375,8.403,77.455\nBEZ-235,PACLITAXEL,A375,2.973,72.52\n",
+  "ok": true,
+  "evidence": []
+}

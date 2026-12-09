@@ -1,0 +1,22 @@
+{
+  "id": "r48",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04602",
+      "E04610",
+      "E17667",
+      "E17675",
+      "E19929",
+      "E21801",
+      "E21809",
+      "E03284",
+      "E21575",
+      "E11006"
+    ],
+    "reason": "Test BEZ-235+PD325901 in BRAF/PTEN-altered A2058 and BRAF-mutant ES2 alongside AKT/mTOR class neighbors (MK-2206, MK-8669) and shortlist PD325901 comparators."
+  },
+  "summary": "10 results (220 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,PD325901,A2058,13.241,70.63\nBEZ-235,PD325901,ES2,6.775,62.976\nMK-2206,PD325901,A2058,14.634,62.024\nMK-2206,PD325901,ES2,-11.208,37.544\nMK-8669,PD325901,A2058,15.197,49.741\nPD325901,VINORELBINE,A2058,-12.231,48.807\nPD325901,VINORELBINE,ES2,-0.026,52.106\nAZD1775,PD325901,ES2,6.085,61.068\nPD325901,SN-38,ES2,-6.394,53.991\nDOXORUBICIN,PD325901,ES2,0.368,67.096\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r92",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04345",
+      "E04329",
+      "E04363",
+      "E04346",
+      "E04354",
+      "E03629",
+      "E03643",
+      "E03627",
+      "E03661",
+      "E04675"
+    ],
+    "reason": "Test BEZ-235 combinations (with MK-4827, BORTEZOMIB, and SN-38) across double-mutant (A2058, UACC62, NCI-H460) vs MAPK-only/WT (A375, MSTO, PA1) lines while updating shortlist uncertainty."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

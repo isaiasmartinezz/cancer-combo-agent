@@ -1,0 +1,22 @@
+{
+  "id": "r320",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03703",
+      "E03682",
+      "E03691",
+      "E04532",
+      "E04561",
+      "E04540",
+      "E02299",
+      "E04483",
+      "E04446",
+      "E04025"
+    ],
+    "reason": "Test BEZ-235 paired with platinum/DNA-crosslinking drugs (CARBOPLATIN, OXALIPLATIN) and checkpoint/replication-stress comparators (AZD1775, MK-8776, GEMCITABINE) across pathway-WT (VCAP, MSTO, PA1) and MAPK/PI3K-altered (ES2, A2058) lines to evaluate h10."
+  },
+  "summary": "10 results (88 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,CARBOPLATIN,VCAP,-7.01,40.166\nBEZ-235,CARBOPLATIN,MSTO,5.734,73.735\nBEZ-235,CARBOPLATIN,PA1,3.575,82.33\nBEZ-235,OXALIPLATIN,ES2,-3.429,51.517\nBEZ-235,OXALIPLATIN,VCAP,5.643,46.142\nBEZ-235,OXALIPLATIN,MSTO,8.964,76.441\nAZD1775,BEZ-235,VCAP,5.004,59.346\nBEZ-235,MK-8776,VCAP,3.869,45.34\nBEZ-235,MK-8776,A2058,10.802,71.204\nBEZ-235,GEMCITABINE,ES2,2.184,84.367\n",
+  "ok": true,
+  "evidence": []
+}

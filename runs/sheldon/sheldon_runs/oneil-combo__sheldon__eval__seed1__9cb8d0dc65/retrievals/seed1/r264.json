@@ -1,0 +1,11 @@
+{
+  "id": "r264",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "METFORMIN"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + METFORMIN: their drug classes together (not these exact compounds)\n\n[PMID:38386420] (2024) Enhancing CAR-T cell metabolism to overcome hypoxic conditions in the brain tumor microenvironment.\n...Moreover, Met+Rap-pretreated CAR-T cells demonstrated persistent and effective antiglioma cytotoxic activities in the hypoxic condition. Furthermore, a single intravenous infusion of Met+Rap-pretreated CAR-T cells significantly extended the survival of mice bearing intracerebral SB28 EGFRvIII gliomas. Mass cytometric analyses highlighted increased glioma-infiltrating CAR-T cells in the Met+Rap group, with fewer Ly6c+CD11b+ monocytic myeloid-derived suppressor cells in the tumors. Finally, human CAR-T cells pretreated with Met+Rap recapitulated the observations with murine CAR-T cells, demonstrating improved functions under in vitro hypoxic conditions. These findings advocate for translational and clinical exploration of Met+Rap-pretreated CAR-T cells in human trials.\n\n[PMID:38319732] (2024) PI3K/mTOR is a therapeutically targetable genetic dependency in diffuse intrinsic pontine glioma.\n...DIPG models treated with paxalisib increased calcium-activated PKC signaling. The brain penetrant PKC inhibitor enzastaurin, in combination with paxalisib, synergistically extended the survival of multiple orthotopic patient-derived and immunocompetent syngeneic allograft models; benefits potentiated in combination with metformin and standard-of-care radiotherapy. Therapeutic adaptation was assessed using spatial transcriptomics and ATAC-Seq, identifying changes in myelination and tumor immune microenvironment crosstalk. Collectively, this study has identified what we believe to be a clinically relevant DIPG therapeutic combinational strategy.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "r429",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E07685",
+      "E09847"
+    ],
+    "reason": "E07685 directly tests the h21 falsification contrast DASATINIB+DINACICLIB in A375, and E09847 benchmarks DINACICLIB in KRAS-mutant NCIH2122 against top partner MITOMYCINE and updates DINACICLIB model predictions."
+  },
+  "summary": "not on the latest shortlist: ['E07685']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

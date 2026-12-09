@@ -1,0 +1,12 @@
+{
+  "id": "r254",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "OV90"
+    ]
+  },
+  "summary": "OV90: Ovarian Carcinoma; MSI: MSS; driver mutations: BRAF N486_P490delNVTAP, TP53 S215R, SMAD4 R445*, CDKN2A A86D; amplified drug targets: AKT2, BRAF, POLD1",
+  "ok": true,
+  "evidence": []
+}

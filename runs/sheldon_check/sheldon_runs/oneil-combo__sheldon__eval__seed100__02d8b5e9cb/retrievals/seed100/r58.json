@@ -1,0 +1,22 @@
+{
+  "id": "r58",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13347",
+      "E13360",
+      "E13351",
+      "E13369",
+      "E13366",
+      "E13355",
+      "E18278",
+      "E20384",
+      "E18863",
+      "E19409"
+    ],
+    "reason": "Test h1 by evaluating GELDANAMYCIN + PACLITAXEL across 6 diverse solid-tumor lines (HCT116, OCUBM, LNCAP, SW-620, SK-OV-3, NCI-H460) and 4 top non-chaperone PACLITAXEL partners in RKO (MK-4541, MK-8776, MK-4827, MK-5108)."
+  },
+  "summary": "not on the latest shortlist: ['E13347', 'E13355', 'E13360', 'E13366', 'E13369']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

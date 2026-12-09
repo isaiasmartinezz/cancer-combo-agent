@@ -1,0 +1,22 @@
+{
+  "id": "r132",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17339",
+      "E17351",
+      "E06911",
+      "E06925",
+      "E06936",
+      "E06922",
+      "E06940",
+      "E03596",
+      "E04922",
+      "E12995"
+    ],
+    "reason": "Test ZOLINZA combinations across ovarian, breast, NSCLC, and prostate lines (MITOMYCINE, CARBOPLATIN, AZD1775, BEZ-235) alongside HSP90 comparator GELDANAMYCIN+MITOMYCINE in ES2 to evaluate lineage generalizability and whether ZOLINZA outperforms HSP90 proteostasis combinations."
+  },
+  "summary": "not on the latest shortlist: ['E03596', 'E04922', 'E06911', 'E06922', 'E06925']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

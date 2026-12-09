@@ -1,0 +1,22 @@
+{
+  "id": "r52",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04000",
+      "E04006",
+      "E03996",
+      "E04009",
+      "E04002",
+      "E04001",
+      "E03980",
+      "E03987",
+      "E03991",
+      "E04011"
+    ],
+    "reason": "Test h2 across ERBB2/EGFR/AKT2/MTOR-amplified lines (OCUBM, SK-OV-3, NCIH1650, SW-620, OVCAR3, OV90) and non-amplified lines across diverse lineages (A375, HCT116, LNCAP, T-47D)."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

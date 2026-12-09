@@ -10,8 +10,8 @@ __pycache__/
 data/raw/
 data/processed/
 data/cache/
-# run outputs (final results are copied to results/ deliberately)
-runs/
+# run outputs are tracked; the failed rate-limited attempts are not (tracebacks with local paths)
+runs/sheldon/failed_ratelimit_*/
 # editor / OS
 .DS_Store
 .idea/

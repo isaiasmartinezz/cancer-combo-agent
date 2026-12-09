@@ -1,0 +1,5 @@
+model gemini-4-hydrogen, effort medium; key 1 spent so far $1.20 of $48.00
+seed 0: 70 strong, 73 model calls, $5.02, 3284s
+seed 1: 46 strong, 73 model calls, $5.22, 3486s
+seed 2: 50 strong, 74 model calls, $5.08, 3833s
+agent_real_none_joint: 55.3 +/- 12.9  per seed [70, 46, 50]

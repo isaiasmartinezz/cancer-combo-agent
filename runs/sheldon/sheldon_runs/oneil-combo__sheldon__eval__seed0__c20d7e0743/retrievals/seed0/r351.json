@@ -1,0 +1,23 @@
+{
+  "id": "r351",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "ZOLINZA",
+      "AZD1775",
+      "BEZ-235",
+      "BORTEZOMIB",
+      "MK-2206",
+      "SUNITINIB",
+      "DASATINIB",
+      "DINACICLIB",
+      "VINBLASTINE",
+      "PACLITAXEL",
+      "ETOPOSIDE",
+      "PD325901"
+    ]
+  },
+  "summary": "ZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2",
+  "ok": true,
+  "evidence": []
+}

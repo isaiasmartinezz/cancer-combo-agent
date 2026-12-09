@@ -1,0 +1,11 @@
+{
+  "id": "r28",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BORTEZOMIB",
+    "drug_b": "GELDANAMYCIN"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BORTEZOMIB + GELDANAMYCIN: together\n\n[PMID:21454186] (2011) Tanespimycin as antitumor therapy.\n...No responses have been reported in studies of tanespimycin monotherapy in patients with metastatic melanoma. Tanespimycin given in combination with trastuzumab in patients with metastatic breast cancer induced a partial response in 24% of patients. Single-agent tanespimycin showed activity in MM and in combination with bortezomib, 27% of patients achieved minor response or better (48% bortezomib-naive patients, 22% bortezomib-pretreated patients, 13% bortezomib-refractory patients). Tanespimycin represents a promising new agent for the treatment of relapsed/refractory MM. Results of ongoing and future trials will determine the role of tanespimycin both in MM and other malignancies, including breast cancer.\n\n[PMID:19901558] (2009) Anti-malaria drug blocks proteotoxic stress response: anti-cancer implications.\n...The treatment of tumor cells in vitro with a combination of non-toxic concentrations of QC and proteotoxic stress inducers resulted in rapid induction of apoptosis. The effect was similar if QC was substituted by siRNA against hsp70, suggesting that the HSR inhibitory activity of QC was responsible for cell sensitization to proteotoxic stress inducers. QC was also found to enhance the antitumor efficacy of proteotoxic stress inducers in vivo: combinatorial treatment with 17-DMAG + QC resulted in suppression of tumor growth in two mouse syngeneic models. These results reveal that QC is an inhibitor of HSF1-mediated HSR. As such, this compound has significant clinical potential as an adjuvant in therapeutic strategies aimed at exploiting the cytotoxic potential of proteotoxic stress.",
+  "ok": true,
+  "evidence": []
+}

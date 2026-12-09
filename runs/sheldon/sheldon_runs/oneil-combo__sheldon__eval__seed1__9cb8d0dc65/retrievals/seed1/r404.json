@@ -1,0 +1,22 @@
+{
+  "id": "r404",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03144",
+      "E03122",
+      "E03153",
+      "E03143",
+      "E03133",
+      "E03130",
+      "E03146",
+      "E03129",
+      "E03137",
+      "E03155"
+    ],
+    "reason": "Evaluate AZD1775 + MK-8776 across replication-stressed DDR/TP53-mutant lines (OVCAR3, OV90, UWB1289, HT144, LNCAP, T-47D) and BRAF/KRAS/MSI lines (A375, RKO, HCT116, NCI-H460) to test h21 selectivity and pct_in_line >= 0.75."
+  },
+  "summary": "not on the latest shortlist: ['E03129', 'E03130', 'E03137', 'E03144']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

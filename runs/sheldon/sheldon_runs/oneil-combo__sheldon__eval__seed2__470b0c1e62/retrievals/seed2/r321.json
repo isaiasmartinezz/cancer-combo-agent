@@ -1,0 +1,22 @@
+{
+  "id": "r321",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04097",
+      "E07958",
+      "E04682",
+      "E03880",
+      "E03685",
+      "E03958",
+      "E03878",
+      "E04079",
+      "E04086",
+      "E04072"
+    ],
+    "reason": "Test BEZ-235+RTK/L778123 generalization in A375 and cross-tissue lines (OV90, SKMES1, MSTO) alongside BEZ-235+DNA-damaging comparators in KRAS-mutant NCIH2122 and NCI-H460."
+  },
+  "summary": "10 results (79 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,LAPATINIB,A375,-18.798,55.057\nDASATINIB,LAPATINIB,A375,-15.992,36.972\nBEZ-235,SORAFENIB,A375,4.791,82.507\nBEZ-235,DOXORUBICIN,NCIH2122,1.888,73.061\nBEZ-235,CARBOPLATIN,NCIH2122,-5.787,61.473\nBEZ-235,ETOPOSIDE,NCIH2122,2.028,68.204\nBEZ-235,DOXORUBICIN,NCI-H460,7.896,76.838\nBEZ-235,L778123,OV90,-6.568,62.319\nBEZ-235,L778123,SKMES1,9.226,74.052\nBEZ-235,L778123,MSTO,11.572,83.964\n",
+  "ok": true,
+  "evidence": []
+}

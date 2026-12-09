@@ -1,0 +1,11 @@
+{
+  "id": "r381",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-8776",
+    "drug_b": "PACLITAXEL"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MK-8776 + PACLITAXEL: together\n\n[PMID:31443367] (2019) Chk1 Inhibitor MK-8776 Restores the Sensitivity of Chemotherapeutics in P-glycoprotein Overexpressing Cancer Cells.\n...MK-8776 remarkably enhanced the cellular [3H]-paclitaxel accumulation and suppressed the efflux function of P-gp without reducing its expression and affecting its cellular localization in cancer cells. Furthermore, MK-8776 (0-40 \u03bcM) stimulated the activity of ATPase in P-gp, which was 4.1-fold greater than the control. In addition, MK-8776 formed a cation-\u03c0 bond and \u03c0-\u03c0 interaction with key residues of the substrate-binding site in P-gp, as indicated by computer-aided molecular docking study. Our study indicated that MK-8776 may significantly enhance the sensitivity of chemotherapeutics that are substrates of P-gp, providing important information for its application in the reversal of MDR.\n\n[PMID:37451671] (2023) Inhibition of checkpoint kinase prevents human oocyte apoptosis induced by chemotherapy and allows enhanced tumour chemotherapeutic efficacy.\n...This protective effect appeared to be mediated by inhibiting DNA damage via the CHEK-TAp63\u03b1 pathway and by generation of anti-apoptotic signals in the oocytes. N/A. This was a preclinical study performed with human ovarian samples, and clinical research is required for validation. These findings highlight the therapeutic potential of CHEK1/2 inhibitors as a complementary strategy for preserving fertility in female cancer patients. This work was financially supported by the National Natural Science Foundation of China (nos. 82001514 and 81902669) and the Fundamental Research Funds for the Central Universities (2021yjsCXCY087). The authors declare no conflict of interest.",
+  "ok": true,
+  "evidence": []
+}

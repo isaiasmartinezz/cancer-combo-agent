@@ -1,0 +1,8 @@
+{
+  "id": "r32",
+  "tool": "results_so_far",
+  "arguments": {},
+  "summary": "10 experiments run so far.\nHighest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nMK-4827,TEMOZOLOMIDE,A375,14.847,75.319,0.962\nBORTEZOMIB,SN-38,MSTO,6.21,94.646,0.566\nGELDANAMYCIN,VINBLASTINE,SW837,-0.282,49.292,0.07\nCARBOPLATIN,PD325901,UWB1289,0.545,40.372,-0.247\nDINACICLIB,SN-38,A375,-3.826,59.418,-0.309\nMK-4541,TOPOTECAN,OCUBM,-4.535,56.718,-0.452\nABT-888,TEMOZOLOMIDE,OCUBM,20.14,29.251,-0.84\nCYCLOPHOSPHAMIDE,ZOLINZA,EFM192B,-33.778,56.53,-1.49\n\nLowest joint:\ndrug_a,drug_b,cell_line,synergy,inhibition,joint\nABT-888,TEMOZOLOMIDE,OCUBM,20.14,29.251,-0.84\nCYCLOPHOSPHAMIDE,ZOLINZA,EFM192B,-33.778,56.53,-1.49\nAZD1775,DEXAMETHASONE,RKO,-36.168,21.491,-1.613\nDEXAMETHASONE,TEMOZOLOMIDE,DLD1,-0.675,-2.65,-1.772\n\nTested pairs involving shortlisted drugs (pct_in_line: rank within the cell line, 1 = best):\ndrug_a,drug_b,lines_tested,mean_pct_in_line,best_line\nAZD1775,DEXAMETHASONE,1,1.0,RKO\nBORTEZOMIB,SN-38,1,1.0,MSTO\nDEXAMETHASONE,TEMOZOLOMIDE,1,1.0,DLD1\nGELDANAMYCIN,VINBLASTINE,1,1.0,SW837\nMK-4827,TEMOZOLOMIDE,1,1.0,A375\nABT-888,TEMOZOLOMIDE,1,0.5,OCUBM\n",
+  "ok": true,
+  "evidence": []
+}

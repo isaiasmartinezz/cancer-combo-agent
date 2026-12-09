@@ -1,0 +1,22 @@
+{
+  "id": "r114",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04937",
+      "E04508",
+      "E13283",
+      "E04586",
+      "E03884",
+      "E03962",
+      "E10631",
+      "E03923",
+      "E08915",
+      "E13439"
+    ],
+    "reason": "Test ZOLINZA vs MRK-003 head-to-head on BEZ-235 in OV90 alongside MRK-003 + GELDANAMYCIN, BEZ-235 + cytotoxics (PACLITAXEL, DOXORUBICIN, ETOPOSIDE), and top shortlist candidates."
+  },
+  "summary": "10 results (190 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ZOLINZA,OV90,6.032,72.17\nBEZ-235,MRK-003,OV90,5.598,61.395\nGELDANAMYCIN,MRK-003,OV90,-2.636,51.265\nBEZ-235,PACLITAXEL,OV90,3.058,54.457\nBEZ-235,DOXORUBICIN,OV90,-1.512,64.159\nBEZ-235,ETOPOSIDE,OV90,3.509,59.211\nDOXORUBICIN,GELDANAMYCIN,OV90,-1.967,71.606\nBEZ-235,ERLOTINIB,OV90,4.744,58.652\nDEXAMETHASONE,GELDANAMYCIN,OV90,-11.219,41.004\nGELDANAMYCIN,SN-38,OV90,3.761,63.329\n",
+  "ok": true,
+  "evidence": []
+}

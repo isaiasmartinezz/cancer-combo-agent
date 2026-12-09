@@ -1,0 +1,19 @@
+{
+  "id": "r11",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "NCI-H460",
+      "NCIH2122",
+      "NCIH1650",
+      "A427",
+      "EFM192B",
+      "DLD1",
+      "OVCAR3",
+      "CAOV3"
+    ]
+  },
+  "summary": "NCI-H460: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS Q61H, STK11 Q37*, PIK3CA E545K; amplified drug targets: none\nNCIH2122: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12C, TP53 C176F, STK11 P281fs*6; amplified drug targets: none\nNCIH1650: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: EGFR E746_A750delELREA; amplified drug targets: EGFR, SRC, TOP1\nA427: Non-Small Cell Lung Carcinoma; MSI: MSS; driver mutations: KRAS G12D; amplified drug targets: PIK3CA\nEFM192B: Breast Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nOVCAR3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 R248Q, PIK3R1 (protein change not given); amplified drug targets: AKT2, EPHA2, MTOR\nCAOV3: Ovarian Carcinoma; MSI: MSS; driver mutations: TP53 Q136*, BCORL1 W1557*; amplified drug targets: BCR, PIK3CA, PIK3CB",
+  "ok": true,
+  "evidence": []
+}

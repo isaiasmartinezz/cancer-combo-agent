@@ -1,0 +1,25 @@
+{
+  "id": "r265",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "BEZ-235",
+      "MITOMYCINE",
+      "DASATINIB",
+      "ERLOTINIB",
+      "LAPATINIB",
+      "L778123",
+      "SORAFENIB",
+      "VINBLASTINE",
+      "VINORELBINE",
+      "PACLITAXEL",
+      "BORTEZOMIB",
+      "MK-2206",
+      "MK-8776"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor\nL778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nSORAFENIB: multi-kinase inhibitor (RAF, VEGFR, PDGFR-beta, KIT, FLT3, RET); targets: RAF proto-oncogene serine/threonine-protein kinase; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Serine/threonine-protein kinase B-raf; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1",
+  "ok": true,
+  "evidence": []
+}

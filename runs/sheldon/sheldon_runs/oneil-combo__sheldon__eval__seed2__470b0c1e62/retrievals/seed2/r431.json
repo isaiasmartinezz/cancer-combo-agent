@@ -1,0 +1,17 @@
+{
+  "id": "r431",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03909",
+      "E03916",
+      "E03917",
+      "E03932",
+      "E16918"
+    ],
+    "reason": "Benchmark non-WEE1 BEZ-235+ERLOTINIB against AZD1775+BEZ-235 in MSTO and HCT116 and across NCI-H460 and SW837, and test MITOMYCINE+MK-2206 in TP53/KRAS-mutant SW-620."
+  },
+  "summary": "not on the latest shortlist: ['E03909', 'E03916', 'E03917', 'E03932']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

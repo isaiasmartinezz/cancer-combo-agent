@@ -1,0 +1,10 @@
+{
+  "id": "r48",
+  "tool": "drug_literature",
+  "arguments": {
+    "drug": "PACLITAXEL"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### PACLITAXEL: mechanism\n\n[PMID:23770008] (2013) nab-Paclitaxel mechanisms of action and delivery.\n...Recent data also suggest that nab-paclitaxel may enhance tumor accumulation of gemcitabine in pancreatic cancer treated with both agents. Additionally, a possible mechanistic synergy between nab-paclitaxel and capecitabine has been cited as the rationale to combine the two agents for MBC treatment. Thus, nab-paclitaxel appears to interact with tumors in a number of interesting, but not fully understood, ways. Continued preclinical and clinical research across a range of tumor types is warranted to answer the questions that remain on the mechanisms of delivery and antitumor activity of nab-paclitaxel.\n\n[PMID:25213191] (2014) How Taxol/paclitaxel kills cancer cells.\n...It is used off-label to treat gastroesophageal, endometrial, cervical, prostate, and head and neck cancers, in addition to sarcoma, lymphoma, and leukemia. Paclitaxel has long been recognized to induce mitotic arrest, which leads to cell death in a subset of the arrested population. However, recent evidence demonstrates that intratumoral concentrations of paclitaxel are too low to cause mitotic arrest and result in multipolar divisions instead. It is hoped that this insight can now be used to develop a biomarker to identify the \u223c50% of patients that will benefit from paclitaxel therapy. Here I discuss the history of paclitaxel and our recently evolved understanding of its mechanism of action.",
+  "ok": true,
+  "evidence": []
+}

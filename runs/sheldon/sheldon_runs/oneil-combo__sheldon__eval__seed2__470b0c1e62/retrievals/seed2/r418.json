@@ -1,0 +1,20 @@
+{
+  "id": "r418",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02615",
+      "E02616",
+      "E02629",
+      "E02643",
+      "E02617",
+      "E03317",
+      "E03473",
+      "E03331"
+    ],
+    "reason": "Test h22 core AZD1775+ETOPOSIDE lines (A375, A427, MSTO, SKMES1, CAOV3) vs TOP1 poisons (SN-38 in A375/MSTO, TOPOTECAN in A375)."
+  },
+  "summary": "8 results (31 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,ETOPOSIDE,A375,7.811,67.277\nAZD1775,ETOPOSIDE,A427,-0.714,79.312\nAZD1775,ETOPOSIDE,MSTO,5.632,88.991\nAZD1775,ETOPOSIDE,SKMES1,1.163,75.087\nAZD1775,ETOPOSIDE,CAOV3,6.534,78.075\nAZD1775,SN-38,A375,0.02,58.205\nAZD1775,TOPOTECAN,A375,2.599,77.215\nAZD1775,SN-38,MSTO,4.988,90.008\n",
+  "ok": true,
+  "evidence": []
+}

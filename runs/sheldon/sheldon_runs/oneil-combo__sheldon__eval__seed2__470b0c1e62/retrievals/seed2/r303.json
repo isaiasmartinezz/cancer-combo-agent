@@ -1,0 +1,22 @@
+{
+  "id": "r303",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E00899",
+      "E03824",
+      "E03980",
+      "E04760",
+      "E03870",
+      "E04846",
+      "E04660",
+      "E04218",
+      "E02435",
+      "E08565"
+    ],
+    "reason": "Benchmark non-WEE1 BEZ-235 partners in A375, HCT116, HT144, DLD1, and NCIH2122 alongside AZD1775+DASATINIB in KRAS/STK11-mutant NCI-H460 and DASATINIB+SORAFENIB in OVCAR3 to test h14 specificity and tissue/genotype boundaries."
+  },
+  "summary": "10 results (99 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nABT-888,BEZ-235,A375,-29.698,53.594\nBEZ-235,DINACICLIB,A375,4.017,75.663\nBEZ-235,GELDANAMYCIN,A375,6.927,67.49\nBEZ-235,TEMOZOLOMIDE,A375,1.099,62.775\nBEZ-235,DOXORUBICIN,HCT116,-1.35,72.97\nBEZ-235,VINBLASTINE,HT144,9.391,60.962\nBEZ-235,SN-38,NCIH2122,8.367,69.687\nBEZ-235,MITOMYCINE,DLD1,-2.112,54.489\nAZD1775,DASATINIB,NCI-H460,-3.416,24.095\nDASATINIB,SORAFENIB,OVCAR3,0.735,52.245\n",
+  "ok": true,
+  "evidence": []
+}

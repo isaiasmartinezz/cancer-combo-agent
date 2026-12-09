@@ -1,0 +1,11 @@
+{
+  "id": "r138",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MITOMYCINE",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MITOMYCINE + ZOLINZA: together\n\n[PMID:31496560] (2019) Modulating Ocular Scarring in Glaucoma Filtration Surgery Using the Epigenetic Adjunct Suberoylanilide Hydroxamic Acid.\n...SAHA was well tolerated and showed no significant avascularity, necrosis, or conjunctival thinning. Although it was well tolerated, a single intraoperative injection of SAHA did not significantly prolong bleb survival in the rabbit model. Epigenetic adjuncts hold promise for improving GFS outcome; however, future studies must continue to examine different administration protocols and dosages to substantiate their efficacy. Rodgers CD, Lukowski ZL, et al. Modulating Ocular Scarring in Glaucoma Filtration Surgery Using the Epigenetic Adjunct Suberoylanilide Hydroxamic Acid. J Curr Glaucoma Pract 2019;13(1):37-41.\n\n[PMID:41593801] (2026) Differential transcriptomic modulation by histone deacetylase inhibitor SAHA in LUAD and LUSC.\n...four SAHA feature-sensing modules; the LUAD_RISK module was enriched for cell-cycle/mitotic genes and was attenuated by SAHA, whereas the LUSC_RISK module captured checkpoint, ECM, and stress-response programs preferentially down-regulated in H1703. Both risk modules stratified prognosis and were linked to distinct HDAC-centred neighbourhoods (HDAC7/9-LUAD_RISK and HDAC4/6-LUSC_RISK) in TCGA tumours. SAHA imposes a common anti-proliferative core but engages distinct lineage-conditioned risk modules in LUAD and LUSC-cell-cycle/migration-linked in LUAD and checkpoint/stress-linked in LUSC. These SAHA feature-sensing modules provide a mechanistic and clinically anchored framework for subtype-tailored HDAC-directed combinations and for future development of HDACi-aligned biomarkers in NSCLC.",
+  "ok": true,
+  "evidence": []
+}

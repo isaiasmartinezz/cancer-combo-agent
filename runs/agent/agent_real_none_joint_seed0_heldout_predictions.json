@@ -1,0 +1,635 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H3",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 plus GELDANAMYCIN will achieve high within-line joint scores across genetically diverse solid tumor lines, including both PIK3CA-altered and PIK3CA-wild-type (e.g., BRAF- or PIK3R1-mutant) backgrounds, by co-targeting PI3K/mTOR and HSP90-dependent clients.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) all harbor PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H5",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 scores high across both PTEN-wild-type lines (including top-scoring SW-620, T-47D, and MSTO) and PTEN-mutant lines (A2058 and LNCAP).",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H7",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 scores high broadly across tested cell lines regardless of PIK3CA or PTEN status, including PIK3CA/PTEN-wild-type lines (SW-620, MSTO), PIK3CA-mutant lines (T-47D), and PTEN-mutant lines (A2058, LNCAP).",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry the PIK3CA mutation or amplification responder feature."
+  },
+  {
+   "hypothesis_id": "H8",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 scores high broadly across 29 tested cell lines (0.88 mean_pct_in_line), including PIK3R1-wild-type SW-620 (1.217 joint), MSTO (1.188 joint), T-47D (1.183 joint), and OCUBM (1.077 joint) as well as PIK3R1-mutant LNCAP (1.058 joint), indicating pan-line activity not restricted to PIK3R1 or PTEN loss.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a PIK3R1 mutation in the panel."
+  },
+  {
+   "hypothesis_id": "H17",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 will score high in ovarian cancer cell lines harboring PI3K/AKT/mTOR alterations (CAOV3, OV90, OVCAR3 at 1.248, SK-OV-3, and UWB1289), though non-ovarian lines also respond strongly.",
+   "responder_feature": "ovarian tissue",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the two untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H18",
+   "drugs": [
+    "LAPATINIB",
+    "MK-8669"
+   ],
+   "statement": "LAPATINIB combined with MK-8669 will score high in ERBB2-amplified cell lines by simultaneously blocking HER2 signaling and downstream mTOR activation.",
+   "responder_feature": "ERBB2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have ERBB2 amplification."
+  },
+  {
+   "hypothesis_id": "H19",
+   "drugs": [
+    "LAPATINIB",
+    "MK-8669"
+   ],
+   "statement": "LAPATINIB combined with MK-8669 will achieve high joint scores in ERBB2-amplified cell lines with PIK3CA alterations (OCUBM and SK-OV-3) by suppressing PI3K/mTOR-mediated lapatinib resistance.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) harbor PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H22",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "Testing STK11-mutant NSCLC lines NCI-H460 and NCIH2122 with BEZ-235 combined with MK-8669 will evaluate whether the high pan-lineage activity of this pair (0.94 mean percentile across 29 lines, including STK11-wild-type top responders) extends to STK11-mutant NSCLC.",
+   "responder_feature": "STK11 loss-of-function mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with a truncating STK11 loss-of-function mutation (STK11 W332*)."
+  },
+  {
+   "hypothesis_id": "H35",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 combined with MK-2206 will score high in PTEN-mutant cell lines through vertical blockade of PI3K, AKT, and mTOR signaling.",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H36",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 scores high broadly across cancer cell lines, including NF1-mutant SKMES1, independent of NF1 loss-of-function status.",
+   "responder_feature": "NF1 loss-of-function mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is the only untested cell line carrying an NF1 driver mutation."
+  },
+  {
+   "hypothesis_id": "H37",
+   "drugs": [
+    "MITOMYCINE",
+    "MK-8669"
+   ],
+   "statement": "MITOMYCINE combined with MK-8669 will score high in ATM-mutant cell lines (HT144, LNCAP, and SK-OV-3 on the shortlist) because impaired DNA double-strand break repair compounds mTOR-inhibited survival signaling.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H39",
+   "drugs": [
+    "AZD1775",
+    "MK-8669"
+   ],
+   "statement": "AZD1775 combined with MK-8669 will score high in both KRAS-mutant lines and KRAS-wild-type lines such as MSTO, rather than being specific to KRAS-driven replication stress.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested cell lines harboring KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H42",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 shows broad pan-cancer activity across 26 tested lines (0.95 mean_pct_in_line), including high joint scores in breast lines T-47D (1.544) and EFM192B (1.159), rather than breast-tissue specificity.",
+   "responder_feature": "breast tissue",
+   "status": "supported",
+   "predicted_responders": [
+    "KPL1",
+    "ZR751"
+   ],
+   "reason": "KPL1 and ZR751 are the two untested breast carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H45",
+   "drugs": [
+    "DINACICLIB",
+    "MK-2206"
+   ],
+   "statement": "DINACICLIB combined with MK-2206 shows promising activity across tested lines including KRAS-wild-type MSTO, though KRAS-mutant specificity remains unconfirmed in this screen.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) carry KRAS driver mutations."
+  },
+  {
+   "hypothesis_id": "H46",
+   "drugs": [
+    "BEZ-235",
+    "PACLITAXEL"
+   ],
+   "statement": "BEZ-235 combined with PACLITAXEL will score high in PIK3CA-altered cell lines such as OCUBM and SK-OV-3 because PI3K/mTOR blockade counters survival signaling that blunts taxane-induced apoptosis.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) have PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H48",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 combined with MK-8669 will score high in colorectal cancer cell lines such as HCT116 as part of its broad pan-cancer activity already seen across multiple lineages including SW837 (joint score 1.123).",
+   "responder_feature": "colorectal tissue",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "LOVO"
+   ],
+   "reason": "HT29 and LOVO are the two untested colorectal carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H49",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 combined with MITOMYCINE will score high in PIK3CA-altered cell lines such as T-47D because PI3K/mTOR blockade sensitizes PI3K-driven cells to DNA crosslinking.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H51",
+   "drugs": [
+    "AZD1775",
+    "MK-2206"
+   ],
+   "statement": "AZD1775 combined with MK-2206 will score high in TP53-mutant non-small cell lung carcinoma line NCIH2122 due to synthetic lethality from WEE1 checkpoint abrogation and AKT inhibition.",
+   "responder_feature": "TP53-mutant non-small cell lung carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 (NSCLC, TP53 M246I) and NCIH520 (squamous cell lung carcinoma, TP53 W146*) are TP53-mutant lung carcinoma lines."
+  },
+  {
+   "hypothesis_id": "H52",
+   "drugs": [
+    "BEZ-235",
+    "SN-38"
+   ],
+   "statement": "BEZ-235 combined with SN-38 will score high in PTEN-deficient cell lines such as LNCAP because dual PI3K/mTOR inhibition sensitizes PTEN-loss tumors to topoisomerase I-mediated DNA damage.",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H54",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will achieve high joint scores in cell lines harboring PIK3CA activating mutations or amplifications, although sensitivity is not restricted to PIK3CA-altered lines given MSTO's top response.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) have PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H55",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will score high on the joint metric in cell lines with loss-of-function mutations in PTEN or PIK3R1 without downstream MAPK bypass mutations (LNCAP, MDAMB436, OVCAR3), though non-mutant lines such as MSTO also respond.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 carries a PTEN L108R mutation without downstream MAPK bypass mutations, while no untested line has a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H56",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will achieve high joint scores in EGFR-altered cell lines lacking downstream KRAS mutations such as NCIH1650, whereas EGFR-amplified lines with KRAS mutations such as SW-620 are resistant.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an EGFR mutation or EGFR amplification."
+  },
+  {
+   "hypothesis_id": "H57",
+   "drugs": [
+    "ERLOTINIB",
+    "MK-2206"
+   ],
+   "statement": "ERLOTINIB combined with MK-2206 will score high in ovarian carcinoma cell lines harboring PI3K/AKT/mTOR alterations (CAOV3, OV90, OVCAR3, SK-OV-3, and UWB1289), excluding ovarian lines without those alterations such as ES2 and PA1.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are ovarian carcinoma cell lines, and both also harbor PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H60",
+   "drugs": [
+    "ERLOTINIB",
+    "MITOMYCINE"
+   ],
+   "statement": "ERLOTINIB combined with MITOMYCINE will achieve high joint scores in non-small cell lung carcinoma cell lines because elevated NQO1 bioactivates mitomycin C alongside EGFR blockade.",
+   "responder_feature": "Non-Small Cell Lung Carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the untested cell line annotated as Non-Small Cell Lung Carcinoma."
+  },
+  {
+   "hypothesis_id": "H66",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 combined with ERLOTINIB shows broad activity across tested lines including MSTO (0.73 mean percentile across 10 lines), though sensitivity in PIK3CA-, PIK3R1-, or PTEN-altered lines may be limited by co-occurring KRAS or BRAF mutations.",
+   "responder_feature": "PIK3CA, PIK3R1, or PTEN alteration",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1",
+    "ZR751"
+   ],
+   "reason": "A2780, HT29, NCIH520, and UWB1289+BRCA1 have PIK3CA alterations and ZR751 has a PTEN L108R mutation."
+  },
+  {
+   "hypothesis_id": "H67",
+   "drugs": [
+    "AZD1775",
+    "ERLOTINIB"
+   ],
+   "statement": "AZD1775 combined with ERLOTINIB will score high in TP53-mutated ovarian carcinoma lines as well as in TP53-wildtype lines such as MSTO by combining WEE1 cell-cycle checkpoint inhibition with EGFR blockade.",
+   "responder_feature": "TP53-mutated ovarian carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is an ovarian carcinoma line with a TP53 R209fs*6 mutation, whereas A2780 is TP53 wild-type."
+  },
+  {
+   "hypothesis_id": "H77",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "statement": "ERLOTINIB combined with ZOLINZA achieved a high joint score in EGFR-wild-type MSTO (1.234) and may also be active in EGFR-mutant, KRAS-wild-type NCIH1650, whereas KRAS-mutant SW-620 is unlikely to respond despite EGFR amplification.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have an EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H81",
+   "drugs": [
+    "ERLOTINIB",
+    "ZOLINZA"
+   ],
+   "statement": "ERLOTINIB combined with ZOLINZA will score high in KRAS-wild-type thoracic cell lines, including MSTO, EGFR-mutant NCIH1650, and SKMES1.",
+   "responder_feature": "lung tissue",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 and NCIH520 are the two untested lung carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H87",
+   "drugs": [
+    "BEZ-235",
+    "VINBLASTINE"
+   ],
+   "statement": "BEZ-235 combined with VINBLASTINE may score above the cell-line median in PIK3CA-mutated or PIK3CA-amplified lines lacking downstream KRAS or BRAF mutations, such as CAOV3, OCUBM, SK-OV-3, and UWB1289, though this untested pair has a negative predicted mean (-0.27) in T-47D.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H92",
+   "drugs": [
+    "MK-2206",
+    "SN-38"
+   ],
+   "statement": "MK-2206 combined with SN-38 is active in MSTO (0.72 pct_in_line) without a PIK3CA mutation, and further testing is needed to determine whether PIK3CA-mutated lines other than SK-OV-3 (-0.11 pred_mean) respond.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the untested cell lines with PIK3CA mutations."
+  },
+  {
+   "hypothesis_id": "H97",
+   "drugs": [
+    "MK-2206",
+    "ZOLINZA"
+   ],
+   "statement": "MK-2206 combined with ZOLINZA scores high in PTEN/PIK3R1-wild-type MSTO cells and is hypothesized to also score high in PTEN- or PIK3R1-mutant lines including A2058, LNCAP, MDAMB436, OVCAR3, and UACC62.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 carries a PTEN L108R mutation, and no untested line has a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H106",
+   "drugs": [
+    "BEZ-235",
+    "METHOTREXATE"
+   ],
+   "statement": "BEZ-235 combined with METHOTREXATE will score high in PIK3CA-altered cell lines such as T-47D because dual PI3K/mTOR inhibition sensitizes PI3K-driven cells to DHFR inhibition and nucleotide depletion.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) harbor PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H107",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 combined with ZOLINZA will score high across both PIK3CA-altered cell lines such as T-47D and PIK3CA-wild-type lines such as MSTO, rather than being restricted to PIK3CA-altered responders.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H109",
+   "drugs": [
+    "MITOMYCINE",
+    "MK-2206"
+   ],
+   "statement": "MITOMYCINE combined with MK-2206 will score high in AKT2-amplified cell lines such as OVCAR3 and OV90 as well as non-amplified lines such as MSTO.",
+   "responder_feature": "AKT2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have AKT2 amplification."
+  },
+  {
+   "hypothesis_id": "H113",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 combined with ZOLINZA can score high across both PTEN-mutant and PTEN-wild-type cell lines such as MSTO, rather than being restricted to PTEN-mutant cells.",
+   "responder_feature": "PTEN loss-of-function mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (PTEN L108R)."
+  },
+  {
+   "hypothesis_id": "H114",
+   "drugs": [
+    "BEZ-235",
+    "TEMOZOLOMIDE"
+   ],
+   "statement": "BEZ-235 combined with TEMOZOLOMIDE may score high in PIK3R1-mutant cell lines such as MDAMB436 by blocking PI3K/mTOR survival signaling during DNA alkylation, though direct evidence is thin.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H119",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "AZD1775 combined with BEZ-235 should be tested in PIK3CA-altered cell lines such as T-47D and SK-OV-3 to determine whether PI3K/mTOR blockade sensitizes PIK3CA-driven cells to WEE1 inhibition beyond the response already seen in PIK3CA-wild-type SW-620.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) have PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H120",
+   "drugs": [
+    "BEZ-235",
+    "ERLOTINIB"
+   ],
+   "statement": "BEZ-235 combined with ERLOTINIB will score high in PIK3R1-mutant cell lines such as MDAMB436 because dual PI3K/mTOR and EGFR blockade suppresses PI3K pathway activation caused by PIK3R1 loss.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H121",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 combined with MK-2206 will score high in AKT2-amplified cell lines such as OVCAR3 by vertically inhibiting hyperactive PI3K/AKT/mTOR signaling.",
+   "responder_feature": "AKT2 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have AKT2 amplification."
+  },
+  {
+   "hypothesis_id": "H125",
+   "drugs": [
+    "5-FU",
+    "AZD1775"
+   ],
+   "statement": "5-FU combined with AZD1775 will score high in TP53-mutated ovarian carcinoma cells such as UWB1289 because WEE1 inhibition increases double-strand DNA breaks induced by 5-FU.",
+   "responder_feature": "TP53-mutated ovarian carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "UWB1289+BRCA1"
+   ],
+   "reason": "UWB1289+BRCA1 is the only untested TP53-mutated (TP53 R209fs*6) ovarian carcinoma cell line."
+  },
+  {
+   "hypothesis_id": "H126",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 combined with DOXORUBICIN will score high in PIK3CA H1047R-mutated cell lines such as OCUBM and SK-OV-3 because dual PI3K/mTOR inhibition blocks survival signaling that counteracts doxorubicin-induced DNA damage.",
+   "responder_feature": "PIK3CA H1047R",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines carry the PIK3CA H1047R mutation."
+  },
+  {
+   "hypothesis_id": "H135",
+   "drugs": [
+    "BEZ-235",
+    "MRK-003"
+   ],
+   "statement": "BEZ-235 combined with MRK-003 will score high in cell lines with PIK3CA mutation or amplification, such as T-47D, by co-targeting PI3K/mTOR signaling and Notch survival pathways.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) harbor PIK3CA alterations."
+  },
+  {
+   "hypothesis_id": "H139",
+   "drugs": [
+    "ETOPOSIDE",
+    "MK-8669"
+   ],
+   "statement": "ETOPOSIDE combined with MK-8669 will score high in cell lines with PIK3CA mutation or amplification because mTOR inhibition impairs PI3K-driven survival signaling during topoisomerase II DNA damage.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  }
+ ]
+}

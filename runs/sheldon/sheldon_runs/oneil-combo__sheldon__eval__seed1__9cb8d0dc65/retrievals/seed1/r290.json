@@ -1,0 +1,16 @@
+{
+  "id": "r290",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03791",
+      "E09446",
+      "E09454",
+      "E03799"
+    ],
+    "reason": "Run the four h16 experiments currently on the latest shortlist (BEZ-235+DEXAMETHASONE and DEXAMETHASONE+ZOLINZA in ES2 and MSTO) to test glucocorticoid combination efficacy in predicted sensitive ovarian and mesothelioma lines."
+  },
+  "summary": "4 results (100 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DEXAMETHASONE,ES2,-47.753,45.151\nDEXAMETHASONE,ZOLINZA,ES2,-42.578,42.15\nDEXAMETHASONE,ZOLINZA,MSTO,-28.217,74.601\nBEZ-235,DEXAMETHASONE,MSTO,-2.129,60.333\n",
+  "ok": true,
+  "evidence": []
+}

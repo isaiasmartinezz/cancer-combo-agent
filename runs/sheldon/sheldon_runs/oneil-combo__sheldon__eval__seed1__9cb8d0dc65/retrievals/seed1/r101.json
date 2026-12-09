@@ -1,0 +1,22 @@
+{
+  "id": "r101",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02917",
+      "E17178",
+      "E17176",
+      "E09836",
+      "E16973",
+      "E01529",
+      "E17324",
+      "E17347",
+      "E17316",
+      "E17129"
+    ],
+    "reason": "Test h3 AZD1775+MITOMYCINE in TP53-mutant SW-620, evaluate TP53/ATM-WT comparators for MITOMYCINE+PD325901, benchmark DDR/CDK neighbors in ES2, and sample top shortlist MITOMYCINE pairs across tissues."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

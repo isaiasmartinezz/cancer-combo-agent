@@ -1,0 +1,22 @@
+{
+  "id": "r194",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04228",
+      "E04215",
+      "E04229",
+      "E04230",
+      "E04214",
+      "E04238",
+      "E04227",
+      "E04236",
+      "E04247",
+      "E04249"
+    ],
+    "reason": "Test BEZ-235 + MITOMYCINE across all 6 tissues and the h9 panel of TP53/MAPK-WT and mutant cell lines, while reducing uncertainty on BEZ-235 + MITOMYCINE to let MITOMYCINE + MK-4827/DINACICLIB/ZOLINZA resurface on the shortlist."
+  },
+  "summary": "not on the latest shortlist: ['E04214', 'E04215', 'E04227', 'E04228', 'E04229']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

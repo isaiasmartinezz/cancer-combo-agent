@@ -1,0 +1,17 @@
+{
+  "id": "r299",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-8669",
+      "SORAFENIB",
+      "LAPATINIB",
+      "DOXORUBICIN",
+      "VINBLASTINE",
+      "SN-38"
+    ]
+  },
+  "summary": "MK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nSORAFENIB: multi-kinase inhibitor (RAF, VEGFR, PDGFR-beta, KIT, FLT3, RET); targets: RAF proto-oncogene serine/threonine-protein kinase; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Serine/threonine-protein kinase B-raf; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1",
+  "ok": true,
+  "evidence": []
+}

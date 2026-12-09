@@ -1,0 +1,22 @@
+{
+  "id": "r358",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02916",
+      "E02918",
+      "E02903",
+      "E02910",
+      "E02902",
+      "E02895",
+      "E02917",
+      "E02914",
+      "E02912",
+      "E03334"
+    ],
+    "reason": "Test h17's untested AZD1775+MITOMYCINE predictions across TP53/KRAS/PIK3CA-mutant and WT lines (SKMES1, SW837, NCI-H460, OVCAR3, MSTO, HCT116, SW-620, SK-OV-3, RKO) and AZD1775+SN-38 in NCIH2122 against h15/h16/h17 benchmarks."
+  },
+  "summary": "10 results (59 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MITOMYCINE,SKMES1,-2.036,80.792\nAZD1775,MITOMYCINE,SW837,6.296,64.565\nAZD1775,MITOMYCINE,NCI-H460,-1.359,62.977\nAZD1775,MITOMYCINE,OVCAR3,16.042,75.602\nAZD1775,MITOMYCINE,MSTO,5.257,88.065\nAZD1775,MITOMYCINE,HCT116,4.105,62.07\nAZD1775,MITOMYCINE,SW-620,7.341,77.412\nAZD1775,MITOMYCINE,SK-OV-3,2.033,67.264\nAZD1775,MITOMYCINE,RKO,-4.93,52.775\nAZD1775,SN-38,NCIH2122,-49.325,1.36\n",
+  "ok": true,
+  "evidence": []
+}

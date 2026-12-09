@@ -1,0 +1,11 @@
+{
+  "id": "r461",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "VINORELBINE",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### VINORELBINE + ZOLINZA: together\n\n[PMID:21620512] (2011) Chemotherapy and targeted therapies for unresectable malignant mesothelioma.\n...regarding second line therapy for patients who have progressed or not responded to pemetrexed based therapies although gemcitabine in combination with a platinum compound or single agent vinorelbine is a reasonable option. The development of effective targeted agents that are active in mesothelioma has to date been disappointing. Strategies involving the addition of bevacizumab to pemetrexed and cisplatin in the frontline setting, the histone deacetylase inhibitor vorinostat as second line therapy and studies evaluating the utility of maintenance therapy in mesothelioma are all ongoing and appear promising. In addition clinical trials investigating immunotherapy and gene therapy in combination with chemotherapy could potentially improve the prognosis of patients with mesothelioma.\n\n[PMID:34329838] (2021) Integrated analysis of immune-related gene subtype and immune index for immunotherapy in clear cell renal cell carcinoma.\n...Subtype C2 was linked to a better survival outcome. By using the Connective Map database, subtype specific small molecular drugs identified that could facilitate the treatment of ccRCC patients. In addition, A immune index that used to evaluated the immune modification patterns and further validated in the other types RCC dataset, such as papillary renal cell carcinoma (pRCC) and chromophobe renal cell carcinoma (chRCC). Together, this study identified two distinct molecular subtypes with immune index, aid to the treatment of ccRCC and enhancing our cognition of the tumor microenvironment infiltration characterization in ccRCC immunotherapy.",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r139",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02286",
+      "E02294",
+      "E02290",
+      "E04478",
+      "E04470",
+      "E04474",
+      "E04041",
+      "E04665",
+      "E00102",
+      "E04821"
+    ],
+    "reason": "Test shortlisted AZD1775, MK-8776, and replication-stress cytotoxics (GEMCITABINE, SN-38, 5-FU, TOPOTECAN) paired with BEZ-235 in TP53-altered lines (OVCAR3, SW837, SK-OV-3) to compare WEE1 vs CHK1 and cytotoxic responsiveness."
+  },
+  "summary": "10 results (190 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,OVCAR3,5.287,86.457\nAZD1775,BEZ-235,SW837,9.386,78.039\nAZD1775,BEZ-235,SK-OV-3,7.542,73.044\nBEZ-235,MK-8776,SW837,-60.129,-9.418\nBEZ-235,MK-8776,OVCAR3,1.148,68.802\nBEZ-235,MK-8776,SK-OV-3,6.116,72.491\nBEZ-235,GEMCITABINE,OVCAR3,0.336,67.772\nBEZ-235,SN-38,OVCAR3,3.945,62.983\n5-FU,BEZ-235,OVCAR3,-8.734,64.648\nBEZ-235,TOPOTECAN,OVCAR3,2.164,87.457\n",
+  "ok": true,
+  "evidence": []
+}

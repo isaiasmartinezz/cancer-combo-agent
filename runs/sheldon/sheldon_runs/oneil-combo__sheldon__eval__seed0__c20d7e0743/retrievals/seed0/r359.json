@@ -1,0 +1,22 @@
+{
+  "id": "r359",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03127",
+      "E03126",
+      "E03125",
+      "E03143",
+      "E00052",
+      "E02626",
+      "E03289",
+      "E03768",
+      "E03769",
+      "E03772"
+    ],
+    "reason": "Test h16 predictions for AZD1775+MK-8776 across remaining shortlist lines (EFM192B, DLD1, COLO320DM, OV90), test AZD1775 partner specificity/resistance in LNCAP (5-FU, ETOPOSIDE, PD325901), and benchmark BEZ-235+DASATINIB against AZD1775+MK-8776 in OVCAR3, PA1, and SK-OV-3."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

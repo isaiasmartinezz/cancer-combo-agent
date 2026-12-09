@@ -1,0 +1,22 @@
+{
+  "id": "r55",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21563",
+      "E21536",
+      "E21552",
+      "E21543",
+      "E21561",
+      "E21558",
+      "E21531",
+      "E21546",
+      "E21533",
+      "E21528"
+    ],
+    "reason": "Test PACLITAXEL + ZOLINZA across shortlisted ovarian, breast, NSCLC, colorectal, and melanoma cell lines to evaluate hypothesis h4 on cross-lineage synergy, inhibition (>65%), and joint scores."
+  },
+  "summary": "not on the latest shortlist: ['E21528', 'E21531', 'E21533', 'E21536', 'E21543']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

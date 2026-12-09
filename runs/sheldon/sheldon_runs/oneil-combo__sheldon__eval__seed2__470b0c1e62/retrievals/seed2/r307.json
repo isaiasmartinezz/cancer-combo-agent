@@ -1,0 +1,22 @@
+{
+  "id": "r307",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04660",
+      "E03880",
+      "E03685",
+      "E04270",
+      "E03870",
+      "E04760",
+      "E00899",
+      "E03871",
+      "E04846",
+      "E15212"
+    ],
+    "reason": "Benchmark BEZ-235 with DNA-damaging and vertical partners in KRAS-mutant lines (NCIH2122, HCT116) and BRAF V600E melanomas (A375, HT144), plus a non-PI3K RTK comparator (LAPATINIB + MITOMYCINE) in A375, to test h15."
+  },
+  "summary": "not on the latest shortlist: ['E00899', 'E03870', 'E04270', 'E04660', 'E04760']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

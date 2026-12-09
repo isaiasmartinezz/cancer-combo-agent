@@ -1,0 +1,14 @@
+{
+  "id": "r115",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MK-8669",
+      "METFORMIN"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial",
+  "ok": true,
+  "evidence": []
+}

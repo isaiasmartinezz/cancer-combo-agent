@@ -1,0 +1,19 @@
+{
+  "id": "r91",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "L778123",
+      "MK-4541",
+      "DINACICLIB",
+      "DASATINIB",
+      "TEMOZOLOMIDE",
+      "ERLOTINIB",
+      "SORAFENIB",
+      "LAPATINIB"
+    ]
+  },
+  "summary": "L778123: farnesyltransferase and geranylgeranyltransferase-I inhibitor; targets: Protein farnesyltransferase; Protein geranylgeranyltransferase type I\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor\nSORAFENIB: multi-kinase inhibitor (RAF, VEGFR, PDGFR-beta, KIT, FLT3, RET); targets: RAF proto-oncogene serine/threonine-protein kinase; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Serine/threonine-protein kinase B-raf; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret\nLAPATINIB: HER2 and EGFR tyrosine kinase inhibitor; targets: Receptor tyrosine-protein kinase erbB-2; Epidermal growth factor receptor",
+  "ok": true,
+  "evidence": []
+}

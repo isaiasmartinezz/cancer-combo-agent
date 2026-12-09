@@ -1,0 +1,22 @@
+{
+  "id": "r392",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03136",
+      "E03125",
+      "E03139",
+      "E03137",
+      "E03157",
+      "E03129",
+      "E03152",
+      "E03145",
+      "E03120",
+      "E03151"
+    ],
+    "reason": "Test top-shortlisted AZD1775 + MK-8776 across high-predicted MAPK/PI3K-altered (NCIH2122, NCI-H460, HCT116, A2058, SW-620) and pathway-WT (MSTO, VCAP, PA1) lines to discover strong combinations and benchmark within-line rankings against h22's BEZ-235 regimens."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r226",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03902",
+      "E03926",
+      "E04097",
+      "E04058",
+      "E04682",
+      "E14393",
+      "E07763",
+      "E15836",
+      "E08075",
+      "E03980"
+    ],
+    "reason": "Test h11 BEZ-235 + RTK/RAS-prenylation/RAF pairs in A375 and RKO alongside non-PI3K comparators and BEZ-235 + GELDANAMYCIN in A375."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

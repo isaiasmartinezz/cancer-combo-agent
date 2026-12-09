@@ -1,0 +1,11 @@
+{
+  "id": "r420",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DINACICLIB",
+    "drug_b": "MITOMYCINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DINACICLIB + MITOMYCINE: their drug classes together (not these exact compounds)\n\n[PMID:8707413] (1996) In vitro evaluation of a p53-expressing adenovirus as an anti-cancer drug.\n...Ad-p53 induced apoptotic death in cancer cells that express mutant p53, including multi-drug resistant cells, but fewer deaths were observed in some w.t. p53 expressing cells. Ad-p53-infected SKBr3 breast cancer cells were more sensitive to cytotoxicity of the DNA damaging drugs mitomycin C or Adriamycin, but not the M-phase specific drug vincristine. Our results suggest that Ad-p53 is capable of infecting and killing cancer cells of diverse tissue origins (including multi-drug resistant cancer cells), that p21WAFI/CIPI may be a useful marker of p53 infectivity and that there may be synergy between Ad-p53 and either mitomycin C or Adriamycin induced cell death in tumors with p53 mutations.\n\n[PMID:25553436] (2015) Curcumin as an adjuvant to breast cancer treatment.\n...In this review different molecular mechanisms including cell cycle arrest; G0/G1 and/or G2/M phase cell cycle arrest by up-regulating Cdk inhibitor, p21/WAF/CIPI and p53, inhibition of transcriptional factors; NF\u03baB, AP-1, TNF\u03b1, IL, STAT-3, and PPAR-\u03b3, downstream gene regulation; c-myc, Bcl-2, COX-2, NOS, Cyclin D1, TNF\u03b1, interleukins and MMP-9, growth factors; bFGF, EGF, GCSF, IL-8, PDGF, TGF\u03b1, TNF, VEGF and cell adhesion molecules; fibronectin, vitronectin, and collagen which are involved in angiogenesis and metastasis, alsothe effectiveness of curcumin, when given in combination with chemotherapeutics like cyclophosphamide, doxorubicin, mitomycin etc. in treating breast cancer have been reviewed.",
+  "ok": true,
+  "evidence": []
+}

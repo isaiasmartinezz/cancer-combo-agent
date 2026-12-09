@@ -1,0 +1,18 @@
+{
+  "id": "r75",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04571",
+      "E04922",
+      "E17324",
+      "E21848",
+      "E21391",
+      "E17316"
+    ],
+    "reason": "PACLITAXEL+ZOLINZA dropped off the top-50 shortlist after 30 external runs; test all 6 shortlisted PACLITAXEL- or ZOLINZA-containing pairs in ovarian (ES2), lung (NCIH2122), and melanoma (A2058) lines to assess compound activity and update the shortlist."
+  },
+  "summary": "not on the latest shortlist: ['E04571', 'E21391', 'E21848']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

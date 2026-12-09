@@ -1,0 +1,16 @@
+{
+  "id": "r293",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04454",
+      "E04483",
+      "E04471",
+      "E04462"
+    ],
+    "reason": "Test h17 directly by running BEZ-235 + MK-8776 in ES2 (E04454), VCAP (E04483), and PA1 (E04471), plus MSTO (E04462) for cross-lineage replication and mesothelioma literature relevance."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

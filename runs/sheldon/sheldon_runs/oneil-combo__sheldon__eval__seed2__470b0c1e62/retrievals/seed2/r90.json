@@ -1,0 +1,22 @@
+{
+  "id": "r90",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E05086",
+      "E05089",
+      "E05072",
+      "E05100",
+      "E03643",
+      "E03646",
+      "E03629",
+      "E03657",
+      "E05632",
+      "E03019"
+    ],
+    "reason": "Test BORTEZOMIB+DEXAMETHASONE across 4 cell lines (MSTO, NCIH2122, A375, SKMES1) alongside matched BEZ-235+BORTEZOMIB controls and MSTO MK-4827 comparators to probe whether DEXAMETHASONE antagonism generalizes to proteasome inhibition or reverses."
+  },
+  "summary": "10 results (210 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBORTEZOMIB,DEXAMETHASONE,MSTO,-4.168,71.53\nBORTEZOMIB,DEXAMETHASONE,NCIH2122,-9.583,56.92\nBORTEZOMIB,DEXAMETHASONE,A375,-55.83,51.128\nBORTEZOMIB,DEXAMETHASONE,SKMES1,-19.977,39.614\nBEZ-235,BORTEZOMIB,MSTO,10.51,92.307\nBEZ-235,BORTEZOMIB,NCIH2122,4.259,81.092\nBEZ-235,BORTEZOMIB,A375,4.735,79.702\nBEZ-235,BORTEZOMIB,SKMES1,3.834,75.693\nBORTEZOMIB,MK-4827,MSTO,-0.349,94.681\nAZD1775,MK-4827,MSTO,-14.574,80.803\n",
+  "ok": true,
+  "evidence": []
+}

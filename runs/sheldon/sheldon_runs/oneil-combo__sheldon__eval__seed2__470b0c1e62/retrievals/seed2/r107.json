@@ -1,0 +1,22 @@
+{
+  "id": "r107",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04363",
+      "E04345",
+      "E04337",
+      "E04267",
+      "E04274",
+      "E03895",
+      "E03861",
+      "E03877",
+      "E03863",
+      "E04647"
+    ],
+    "reason": "Test BEZ-235+MK-4827 and BEZ-235+DOXORUBICIN across double-mutant (UACC62, A2058) vs MAPK-only/WT (A375, ES2, MSTO) lines and sample BEZ-235+MK-2206 to bring MK-2206/PD325901 combinations onto the shortlist."
+  },
+  "summary": "10 results (200 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,MK-4827,UACC62,-21.329,52.906\nBEZ-235,MK-4827,MSTO,6.233,86.45\nBEZ-235,MK-4827,ES2,-0.015,56.686\nBEZ-235,MK-2206,MSTO,8.12,84.74\nBEZ-235,MK-2206,OV90,7.724,64.67\nBEZ-235,DOXORUBICIN,UACC62,6.819,83.664\nBEZ-235,DOXORUBICIN,A2058,-1.322,82.688\nBEZ-235,DOXORUBICIN,MSTO,-9.825,56.618\nBEZ-235,DOXORUBICIN,A375,9.654,81.895\nBEZ-235,SN-38,DLD1,4.281,58.869\n",
+  "ok": true,
+  "evidence": []
+}

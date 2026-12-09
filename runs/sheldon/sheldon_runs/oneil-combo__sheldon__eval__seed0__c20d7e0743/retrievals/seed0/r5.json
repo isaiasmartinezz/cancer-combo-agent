@@ -1,0 +1,16 @@
+{
+  "id": "r5",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "TEMOZOLOMIDE",
+      "TOPOTECAN",
+      "VINBLASTINE",
+      "VINORELBINE",
+      "ZOLINZA"
+    ]
+  },
+  "summary": "TEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nVINBLASTINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nVINORELBINE: vinca alkaloid; tubulin inhibitor; targets: Tubulin\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2",
+  "ok": true,
+  "evidence": []
+}

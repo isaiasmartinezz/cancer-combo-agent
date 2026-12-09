@@ -1,0 +1,17 @@
+{
+  "id": "r435",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E14017",
+      "E14001",
+      "E14020",
+      "E14029",
+      "E18728"
+    ],
+    "reason": "Test crosslinker-free GEMCITABINE + MK-8776 across h21 benchmark lines (MSTO, A2058, NCIH2122, SK-OV-3) and MK-4827 + MK-8776 in ES2 to evaluate partner selectivity and genetic context of CHK1 checkpoint abrogation."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

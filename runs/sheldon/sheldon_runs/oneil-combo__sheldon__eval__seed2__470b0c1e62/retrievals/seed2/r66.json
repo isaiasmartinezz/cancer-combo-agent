@@ -1,0 +1,21 @@
+{
+  "id": "r66",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "DEXAMETHASONE",
+      "MK-4541",
+      "METFORMIN",
+      "MK-4827",
+      "TEMOZOLOMIDE",
+      "AZD1775",
+      "TOPOTECAN",
+      "MK-8776",
+      "DINACICLIB",
+      "GEMCITABINE"
+    ]
+  },
+  "summary": "DEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nMK-4541: selective androgen receptor modulator (SARM); targets: Androgen receptor\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)",
+  "ok": true,
+  "evidence": []
+}

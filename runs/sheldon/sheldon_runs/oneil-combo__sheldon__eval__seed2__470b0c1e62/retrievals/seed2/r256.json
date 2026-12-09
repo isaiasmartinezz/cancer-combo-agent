@@ -1,0 +1,22 @@
+{
+  "id": "r256",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04235",
+      "E02279",
+      "E03644",
+      "E03636",
+      "E04231",
+      "E08089",
+      "E08092",
+      "E04240",
+      "E04243",
+      "E04845"
+    ],
+    "reason": "Benchmark AZD1775+BEZ-235 vs non-WEE1 BEZ-235 partners (MITOMYCINE, BORTEZOMIB, VINBLASTINE) and DASATINIB+MITOMYCINE across TP53-mutant (OV90, NCIH2122, SK-OV-3, SW-620), ATM-mutant (HCT116), and TP53-WT (NCI-H460, MSTO) lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

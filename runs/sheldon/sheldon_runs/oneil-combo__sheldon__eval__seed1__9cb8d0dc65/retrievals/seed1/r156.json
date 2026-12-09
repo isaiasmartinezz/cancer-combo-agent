@@ -1,0 +1,22 @@
+{
+  "id": "r156",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04337",
+      "E04348",
+      "E01540",
+      "E01558",
+      "E16984",
+      "E17002",
+      "E16991",
+      "E16974",
+      "E16981",
+      "E09859"
+    ],
+    "reason": "Test PARP+PI3K/mTOR (BEZ-235+MK-4827) in MSS lines, ABT-888 vs MK-4827 divergence with MITOMYCINE in DDR-WT vs MSH6/ATM/MSI lines, and DINACICLIB+MITOMYCINE vs AZD1775/ZOLINZA in SW-620 to weigh h2, h3, h5, and h6."
+  },
+  "summary": "10 results (180 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,MK-4827,ES2,-0.015,56.686\nBEZ-235,MK-4827,NCIH2122,-0.739,60.469\nABT-888,MITOMYCINE,NCIH2122,-12.703,73.044\nABT-888,MITOMYCINE,VCAP,-32.282,23.318\nMITOMYCINE,MK-4827,NCIH2122,8.528,70.905\nMITOMYCINE,MK-4827,VCAP,1.157,39.634\nMITOMYCINE,MK-4827,RKO,1.512,58.117\nMITOMYCINE,MK-4827,HCT116,2.688,59.18\nMITOMYCINE,MK-4827,MSTO,4.842,84.896\nDINACICLIB,MITOMYCINE,SW-620,4.283,84.19\n",
+  "ok": true,
+  "evidence": []
+}

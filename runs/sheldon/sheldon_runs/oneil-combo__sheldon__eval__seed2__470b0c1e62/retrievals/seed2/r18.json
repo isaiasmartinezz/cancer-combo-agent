@@ -1,0 +1,14 @@
+{
+  "id": "r18",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "ABT-888",
+      "TEMOZOLOMIDE"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA",
+  "ok": true,
+  "evidence": []
+}

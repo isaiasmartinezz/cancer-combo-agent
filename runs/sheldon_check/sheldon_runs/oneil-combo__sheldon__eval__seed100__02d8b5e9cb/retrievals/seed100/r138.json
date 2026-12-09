@@ -1,0 +1,22 @@
+{
+  "id": "r138",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13213",
+      "E13214",
+      "E13208",
+      "E04555",
+      "E04274",
+      "E04352",
+      "E03767",
+      "E04742",
+      "E04820",
+      "E04430"
+    ],
+    "reason": "Test h5 partner drugs (MK-2206, MK-4827, DASATINIB) and comparators (SUNITINIB, TOPOTECAN, MK-8669) in RTK-unamplified OV90 alongside pathway-adjacent HSP90/mTOR and DNA-damage regimens in EGFR-amplified SW-620 vs matched KRAS-mutant SW837 and RKO."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

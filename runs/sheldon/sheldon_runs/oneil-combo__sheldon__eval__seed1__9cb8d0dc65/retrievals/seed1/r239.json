@@ -1,0 +1,22 @@
+{
+  "id": "r239",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E21547",
+      "E21544",
+      "E21528",
+      "E20728",
+      "E17326",
+      "E17257",
+      "E03245",
+      "E06677",
+      "E22589",
+      "E04571"
+    ],
+    "reason": "Test competing predictions across h3, h4, h6, h8, and h9 using shortlisted ZOLINZA, MITOMYCINE, WEE1/CHK1, and BEZ-235 pairs across TP53/MAPK-mutant and WT lines."
+  },
+  "summary": "10 results (120 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nPACLITAXEL,ZOLINZA,NCIH2122,-1.162,79.185\nPACLITAXEL,ZOLINZA,MSTO,15.922,89.103\nPACLITAXEL,ZOLINZA,A2058,-7.072,70.549\nMK-8776,ZOLINZA,NCIH2122,4.732,80.895\nMITOMYCINE,ZOLINZA,HT144,-1.68,78.976\nMITOMYCINE,SUNITINIB,NCIH2122,-4.299,73.336\nAZD1775,PACLITAXEL,ES2,-0.41,68.49\nCARBOPLATIN,MK-8776,ES2,0.587,61.542\nTEMOZOLOMIDE,ZOLINZA,ES2,1.726,69.095\nBEZ-235,PACLITAXEL,ES2,-0.562,62.958\n",
+  "ok": true,
+  "evidence": []
+}

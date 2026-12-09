@@ -1,0 +1,20 @@
+{
+  "id": "r245",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03913",
+      "E03601",
+      "E03620",
+      "E03594",
+      "E03603",
+      "E02940",
+      "E02606",
+      "E02710"
+    ],
+    "reason": "Test mechanistic controls for h12: BEZ-235+ERLOTINIB and AZD1775+ZOLINZA in LNCAP, plus AZD1775 with non-CDK1/2 partners (ZOLINZA, ERLOTINIB, MK-2206, GEMCITABINE) in SW837, DLD1, MDAMB436, and NCIH2122."
+  },
+  "summary": "8 results (136 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ERLOTINIB,LNCAP,3.496,78.949\nAZD1775,ZOLINZA,LNCAP,20.163,89.209\nAZD1775,ZOLINZA,SW837,5.333,69.505\nAZD1775,ZOLINZA,DLD1,3.057,66.754\nAZD1775,ZOLINZA,MDAMB436,3.833,57.045\nAZD1775,MK-2206,MDAMB436,4.961,48.0\nAZD1775,ERLOTINIB,SW837,12.294,65.367\nAZD1775,GEMCITABINE,NCIH2122,-1.716,64.656\n",
+  "ok": true,
+  "evidence": []
+}

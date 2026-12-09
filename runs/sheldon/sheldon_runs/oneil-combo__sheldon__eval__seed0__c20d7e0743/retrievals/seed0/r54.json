@@ -1,0 +1,22 @@
+{
+  "id": "r54",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03993",
+      "E03991",
+      "E03987",
+      "E04001",
+      "E04420",
+      "E04422",
+      "E04415",
+      "E03837",
+      "E03835",
+      "E03845"
+    ],
+    "reason": "Probe the three shortlisted BEZ-235 pairs across DDR-defective (MDAMB436, LNCAP, HCT116) and comparator (OV90, ES2) lines to gather PI3K-combination data and update the shortlist toward PARP/DDR pairs."
+  },
+  "summary": "not on the latest shortlist: ['E03837', 'E03845', 'E03987', 'E03991', 'E03993']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

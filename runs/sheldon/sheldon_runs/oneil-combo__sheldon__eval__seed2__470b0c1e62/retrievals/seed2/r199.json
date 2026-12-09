@@ -1,0 +1,12 @@
+{
+  "id": "r199",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "A375"
+    ]
+  },
+  "summary": "A375: Melanoma; MSI: MSS; driver mutations: EP300 (protein change not given), TRRAP S722F, BRAF V600E, CDKN2A E61*; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

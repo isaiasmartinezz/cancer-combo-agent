@@ -1,0 +1,11 @@
+{
+  "id": "r211",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "GEMCITABINE",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### GEMCITABINE + ZOLINZA: together\n\n[PMID:32135247] (2020) Developing effective combination therapy for pancreatic cancer: An overview.\n...Since the only therapeutic option for the over 80 percent of pancreatic cancer patients ineligible for surgical resection is chemotherapy with or without radiation, the last few decades have seen a significant effort to develop effective therapy for this disease. This review addresses preclinical and clinical efforts to identify agents that target molecular characteristics common to pancreatic tumors and to develop mechanism-based combination approaches to therapy. Some of the most promising combinations include agents that inhibit transcription dependent on BET proteins (BET bromodomain inhibitors) or that inhibit DNA repair mediated by PARP (PARP inhibitors).\n\n[PMID:22789917] (2013) Anaplastic large cell lymphoma, ALK-negative.\n...Myeloablative conditioning has been associated with 5-year PFS and OS of 40% and 41%, respectively, but a 5-year TRM of 33% was reported. Allo-SCT can be an option for relapsed/refractory ALCL in younger patients, preferably in the setting of a clinical trial. Pralatrexate, anti-CD30 monoclonal antibodies, brentuximab vedotin (SGN-35) in particular, (131)I-anti-CD45 radioantibody, yttrium-anti-CD25 radioimmunoconjugates, histone deacetylase inhibitors, bortezomib, gemcitabine, vorinostat, lenalidomide, and their combinations represent the most appealing chemotherapy and/or targeted agents to be investigated in future trials.",
+  "ok": true,
+  "evidence": []
+}

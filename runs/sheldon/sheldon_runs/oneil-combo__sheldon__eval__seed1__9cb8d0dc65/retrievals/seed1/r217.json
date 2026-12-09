@@ -1,0 +1,22 @@
+{
+  "id": "r217",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E10546",
+      "E14251",
+      "E03947",
+      "E08081",
+      "E08073",
+      "E20725",
+      "E21547",
+      "E21536",
+      "E12761",
+      "E17207"
+    ],
+    "reason": "Test h8 supporting ZOLINZA-anchored and BEZ-235+ETOPOSIDE combinations alongside boundary/refutation tests of MITOMYCINE+kinase inhibitors (DASATINIB, SORAFENIB) in ES2, MSTO, A2058, and NCIH2122."
+  },
+  "summary": "not on the latest shortlist: ['E08073', 'E08081', 'E10546', 'E12761', 'E14251']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

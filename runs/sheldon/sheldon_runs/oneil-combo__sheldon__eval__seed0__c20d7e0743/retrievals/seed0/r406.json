@@ -1,0 +1,22 @@
+{
+  "id": "r406",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03616",
+      "E03874",
+      "E04721",
+      "E04724",
+      "E04810",
+      "E04849",
+      "E04888",
+      "E19903",
+      "E00052",
+      "E04342"
+    ],
+    "reason": "Test AZD1775+ZOLINZA in MSI/ARID1A/ATM/PIK3CA/TP53/EP300 SK-OV-3 (directly probing h18's genomic boundary) alongside top-predicted PI3K/mTOR and WEE1 combinations in LNCAP, A375, and COLO320DM."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

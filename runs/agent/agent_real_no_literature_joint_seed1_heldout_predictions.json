@@ -1,0 +1,1351 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H1",
+   "drugs": [
+    "MITOMYCINE",
+    "PD325901"
+   ],
+   "statement": "MITOMYCINE plus PD325901 achieves high joint scores in MAPK-activated (BRAF V600E or select KRAS-mutant) cell lines, though response among KRAS-mutant lines is inconsistent.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO harbors KRAS G13D and NCIH23 harbors KRAS G12C, matching the KRAS mutation responder feature for MITOMYCINE plus PD325901."
+  },
+  {
+   "hypothesis_id": "H2",
+   "drugs": [
+    "MITOMYCINE",
+    "PD325901"
+   ],
+   "statement": "MITOMYCINE plus PD325901 will score high on the joint metric in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 both carry BRAF V600E mutations, matching the responder feature for MITOMYCINE plus PD325901."
+  },
+  {
+   "hypothesis_id": "H3",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will be tested in KRAS-mutant cell lines such as NCIH2122 to determine whether KRAS-mutant models match the high joint score seen in KRAS-wild-type HT144 (0.822) rather than the modest 0.64 mean percentile rank across all three tested lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the only untested lines with KRAS mutations for BEZ-235 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H4",
+   "drugs": [
+    "ABT-888",
+    "PD325901"
+   ],
+   "statement": "ABT-888 plus PD325901 will achieve high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for ABT-888 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H5",
+   "drugs": [
+    "PACLITAXEL",
+    "ZOLINZA"
+   ],
+   "statement": "PACLITAXEL plus ZOLINZA will achieve high joint scores in ovarian carcinoma cell lines, extending its strong activity observed across 3 tested lines including prostate VCAP (joint score 0.739).",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are ovarian carcinoma cell lines, matching the ovarian tissue responder feature for PACLITAXEL plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H7",
+   "drugs": [
+    "MITOMYCINE",
+    "MK-2206"
+   ],
+   "statement": "MITOMYCINE plus MK-2206 will achieve high joint scores in cell lines with PTEN or PIK3R1 mutations.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for MITOMYCINE plus MK-2206."
+  },
+  {
+   "hypothesis_id": "H8",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 plus MITOMYCINE will achieve high joint scores in A2058, LNCAP, and UACC62 as part of its broad activity across cell lines regardless of PTEN mutation status.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for BEZ-235 plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H10",
+   "drugs": [
+    "BORTEZOMIB",
+    "MITOMYCINE"
+   ],
+   "statement": "BORTEZOMIB plus MITOMYCINE will achieve high joint scores in ovarian carcinoma cell lines.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are ovarian carcinoma lines, matching the ovarian tissue responder feature for BORTEZOMIB plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H12",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB plus MITOMYCINE will achieve high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for DINACICLIB plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H13",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "AZD1775 plus MITOMYCINE will achieve high joint scores in cell lines with TP53 missense mutations.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (TP53 R273H), NCIH23 (TP53 M246I), and SKMEL30 (TP53 R273H) carry TP53 missense mutations for AZD1775 plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H14",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will yield high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E mutations, matching the responder feature for BEZ-235 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H17",
+   "drugs": [
+    "DASATINIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DASATINIB plus MITOMYCINE will score high on the joint metric in ovarian carcinoma cell lines.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are ovarian carcinoma lines, matching the ovarian tissue responder feature for DASATINIB plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H18",
+   "drugs": [
+    "BEZ-235",
+    "ETOPOSIDE"
+   ],
+   "statement": "BEZ-235 plus ETOPOSIDE will achieve high joint scores in cell lines harboring PIK3CA mutations or amplifications.",
+   "responder_feature": "PIK3CA alteration",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (E365K) and HT29 (P449T) have PIK3CA mutations while NCIH520 and UWB1289+BRCA1 have PIK3CA amplifications, matching the PIK3CA alteration feature for BEZ-235 plus ETOPOSIDE."
+  },
+  {
+   "hypothesis_id": "H19",
+   "drugs": [
+    "BEZ-235",
+    "CARBOPLATIN"
+   ],
+   "statement": "BEZ-235 plus CARBOPLATIN will achieve high joint scores in cell lines with ATM loss-of-function or driver mutations.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H23",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 plus GEMCITABINE will achieve high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H24",
+   "drugs": [
+    "BEZ-235",
+    "METFORMIN"
+   ],
+   "statement": "BEZ-235 plus METFORMIN will achieve high joint scores in cell lines harboring EGFR mutations or amplifications.",
+   "responder_feature": "EGFR alteration",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H25",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 plus MITOMYCINE achieves high joint scores broadly across 16 tested cell lines (mean percentile rank 0.83), including PIK3CA-wild-type lines (A375, ES2, HT144), so PIK3CA alteration is not required for response.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplifications for BEZ-235 plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H26",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 plus MITOMYCINE achieves high joint scores broadly across tested cell lines, including STK11-wild-type non-NSCLC lines (A375, ES2, HT144), while STK11-mutant NSCLC lines remain untested.",
+   "responder_feature": "STK11 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with an STK11 mutation (W332*) for BEZ-235 plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H28",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 plus ZOLINZA will achieve high joint scores in PTEN-mutant cell lines.",
+   "responder_feature": "PTEN mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for BEZ-235 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H29",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "MITOMYCINE plus ZOLINZA will score high on the joint metric in ATM-mutant cell lines.",
+   "responder_feature": "ATM mutation",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H30",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will yield high joint scores in EGFR-mutant or EGFR-amplified cell lines.",
+   "responder_feature": "EGFR mutation or amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an EGFR mutation or amplification."
+  },
+  {
+   "hypothesis_id": "H32",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 plus MITOMYCINE will achieve high joint scores in untested BRAF V600E-mutant cell lines (A2058, RKO, UACC62), extending its top joint scores in BRAF V600E-mutant A375 (0.937), ES2 (0.911), and HT144 (0.867).",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H33",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN will achieve high joint scores in cell lines with TOP1 amplification.",
+   "responder_feature": "TOP1 amplification",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with TOP1 amplification for BEZ-235 plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H34",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 plus GEMCITABINE will achieve high joint scores in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) carry KRAS mutations for BEZ-235 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H35",
+   "drugs": [
+    "PACLITAXEL",
+    "ZOLINZA"
+   ],
+   "statement": "PACLITAXEL plus ZOLINZA will achieve high joint scores in prostate carcinoma cell lines including shortlisted LNCAP.",
+   "responder_feature": "prostate tissue",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines are of prostate tissue origin."
+  },
+  {
+   "hypothesis_id": "H36",
+   "drugs": [
+    "BEZ-235",
+    "ETOPOSIDE"
+   ],
+   "statement": "BEZ-235 plus ETOPOSIDE will achieve high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus ETOPOSIDE."
+  },
+  {
+   "hypothesis_id": "H37",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN will achieve high joint scores in BRAF V600E-mutant cell lines on the shortlist.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H38",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN achieves high joint scores across PIK3CA-wild-type lines (mean percentile 0.88 across eight tested lines) and should be tested in PIK3CA-altered lines to assess whether PIK3CA mutation or amplification confers additional sensitivity.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 harbor PIK3CA amplifications for BEZ-235 plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H39",
+   "drugs": [
+    "BEZ-235",
+    "TOPOTECAN"
+   ],
+   "statement": "BEZ-235 plus TOPOTECAN achieves high joint scores broadly across eight tested lines including ATM-mutant HT144 (joint score 1.178) and should be evaluated in the remaining ATM-mutant lines to determine whether ATM loss increases sensitivity.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H41",
+   "drugs": [
+    "BEZ-235",
+    "SN-38"
+   ],
+   "statement": "BEZ-235 plus SN-38 will achieve high joint scores in BRAF V600E-mutant cell lines.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus SN-38."
+  },
+  {
+   "hypothesis_id": "H44",
+   "drugs": [
+    "AZD1775",
+    "TOPOTECAN"
+   ],
+   "statement": "AZD1775 plus TOPOTECAN will achieve high joint scores in BRAF V600E-mutant cell lines on the shortlist (A375 and HT144).",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for AZD1775 plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H46",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 plus ZOLINZA will achieve high joint scores in cell lines with PIK3CA mutation or amplification such as shortlisted SK-OV-3.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 carry PIK3CA mutations while NCIH520 and UWB1289+BRCA1 carry PIK3CA amplifications for BEZ-235 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H47",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "statement": "AZD1775 plus ZOLINZA will achieve high joint scores in cell lines with TP53 missense mutations.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations for AZD1775 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H49",
+   "drugs": [
+    "AZD1775",
+    "PD325901"
+   ],
+   "statement": "AZD1775 plus PD325901 will achieve high joint scores in BRAF V600E-mutant cell lines including shortlisted HT144.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for AZD1775 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H50",
+   "drugs": [
+    "TOPOTECAN",
+    "ZOLINZA"
+   ],
+   "statement": "TOPOTECAN plus ZOLINZA will achieve high joint scores in cell lines with TOP1 amplification, including shortlisted HT144.",
+   "responder_feature": "TOP1 amplification",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with TOP1 amplification for TOPOTECAN plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H51",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN has already achieved a high joint score in ATM-mutant HT144 (0.838, best of 6 tested lines) and should be tested in the remaining ATM-mutant cell lines (HCT116, LNCAP, SK-OV-3).",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H52",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "statement": "AZD1775 plus ZOLINZA will achieve high joint scores in KRAS-mutant cell lines.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) harbor KRAS mutations for AZD1775 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H54",
+   "drugs": [
+    "SUNITINIB",
+    "ZOLINZA"
+   ],
+   "statement": "SUNITINIB plus ZOLINZA will achieve high joint scores in cell lines with FLT4 amplification.",
+   "responder_feature": "FLT4 amplification",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines have FLT4 amplification."
+  },
+  {
+   "hypothesis_id": "H55",
+   "drugs": [
+    "AZD1775",
+    "PACLITAXEL"
+   ],
+   "statement": "AZD1775 plus PACLITAXEL will achieve high joint scores in cell lines with TP53 missense mutations, including eight untested lines on the shortlist.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations for AZD1775 plus PACLITAXEL."
+  },
+  {
+   "hypothesis_id": "H56",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN shows high activity in PIK3CA-wild-type HT144 and should be tested in PIK3CA-altered lines such as OCUBM and SK-OV-3 to determine whether PIK3CA mutation or amplification further enhances sensitivity.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 harbor PIK3CA amplifications for BEZ-235 plus DOXORUBICIN."
+  },
+  {
+   "hypothesis_id": "H57",
+   "drugs": [
+    "MK-2206",
+    "TOPOTECAN"
+   ],
+   "statement": "MK-2206 plus TOPOTECAN will achieve high joint scores in ATM-mutant cell lines including shortlisted HT144.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H58",
+   "drugs": [
+    "PD325901",
+    "ZOLINZA"
+   ],
+   "statement": "PD325901 plus ZOLINZA will achieve high joint scores in BRAF V600E-mutant cell lines including shortlisted HT144.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for PD325901 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H59",
+   "drugs": [
+    "BORTEZOMIB",
+    "TOPOTECAN"
+   ],
+   "statement": "BORTEZOMIB plus TOPOTECAN will achieve high joint scores in cell lines with TOP1 amplification, including shortlisted HT144.",
+   "responder_feature": "TOP1 amplification",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23"
+   ],
+   "reason": "NCIH23 is the only untested cell line with TOP1 amplification for BORTEZOMIB plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H61",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN will achieve high joint scores in BRAF V600E-mutant cell lines on the shortlist (A2058, A375, ES2, HT144, RKO, UACC62).",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus DOXORUBICIN."
+  },
+  {
+   "hypothesis_id": "H62",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN will achieve high joint scores in PTEN-mutant cell lines on the shortlist (A2058 and UACC62).",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for BEZ-235 plus DOXORUBICIN."
+  },
+  {
+   "hypothesis_id": "H64",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB plus MITOMYCINE will achieve a high joint score in BRAF V600E-mutant ES2 on the shortlist, extending its solid performance in BRAF V600E-mutant A2058.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for DINACICLIB plus MITOMYCINE."
+  },
+  {
+   "hypothesis_id": "H66",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "AZD1775 plus GEMCITABINE already achieved high joint scores in TP53 missense-mutant OVCAR3 (1.146), OCUBM (0.983), and VCAP (0.946), and is predicted to achieve high joint scores in remaining shortlisted TP53 missense-mutant lines A2058 and ES2.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations for AZD1775 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H67",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "AZD1775 plus GEMCITABINE may achieve high joint scores in KRAS-mutant cell lines on the shortlist (A427, HCT116, NCI-H460, NCIH2122, SW-620, and SW837), though no KRAS-mutant lines have been tested yet and three KRAS-wild-type lines already achieved high scores (1.146 in OVCAR3, 0.983 in OCUBM, and 0.946 in VCAP).",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) harbor KRAS mutations for AZD1775 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H71",
+   "drugs": [
+    "DINACICLIB",
+    "GEMCITABINE"
+   ],
+   "statement": "DINACICLIB plus GEMCITABINE will achieve high joint scores in KRAS-mutant cell lines on the shortlist (A427, HCT116, NCI-H460, NCIH2122, SW-620, and SW837).",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) harbor KRAS mutations for DINACICLIB plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H73",
+   "drugs": [
+    "BEZ-235",
+    "SN-38"
+   ],
+   "statement": "BEZ-235 plus SN-38 will achieve high joint scores in PTEN- or PIK3R1-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for BEZ-235 plus SN-38."
+  },
+  {
+   "hypothesis_id": "H74",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 plus DOXORUBICIN will achieve high joint scores in ATM-mutant cell lines such as shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H76",
+   "drugs": [
+    "MITOMYCINE",
+    "MK-2206"
+   ],
+   "statement": "MITOMYCINE plus MK-2206 will achieve high joint scores in PTEN-mutant cell lines such as shortlisted LNCAP, extending its activity in PTEN-mutant A2058.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for MITOMYCINE plus MK-2206."
+  },
+  {
+   "hypothesis_id": "H77",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "AZD1775 plus GEMCITABINE will achieve high joint scores in TP53-mutant cell lines, including missense-mutant OVCAR3 (1.132), OCUBM (0.975), and VCAP (0.934) as well as untested truncating-mutant lines (CAOV3, MDAMB436, SK-OV-3, SKMES1, and UWB1289).",
+   "responder_feature": "TP53 truncating mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "NCIH520 (W146*), RPMI7951 (S166*), SKMEL30 (T284fs*21), and UWB1289+BRCA1 (R209fs*6) harbor TP53 truncating mutations for AZD1775 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H79",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 plus MK-2206 will achieve high joint scores in PTEN-mutant cell lines including shortlisted LNCAP.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for BEZ-235 plus MK-2206."
+  },
+  {
+   "hypothesis_id": "H80",
+   "drugs": [
+    "BEZ-235",
+    "CARBOPLATIN"
+   ],
+   "statement": "BEZ-235 plus CARBOPLATIN will achieve high joint scores in ATM-mutant cell lines such as shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H82",
+   "drugs": [
+    "BEZ-235",
+    "SUNITINIB"
+   ],
+   "statement": "BEZ-235 plus SUNITINIB will achieve high joint scores in PIK3R1-mutant cell lines including shortlisted LNCAP.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H84",
+   "drugs": [
+    "MK-4541",
+    "ZOLINZA"
+   ],
+   "statement": "MK-4541 plus ZOLINZA will achieve high joint scores in prostate cancer cell lines including shortlisted LNCAP.",
+   "responder_feature": "prostate tissue",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines are of prostate tissue origin."
+  },
+  {
+   "hypothesis_id": "H85",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "AZD1775 plus BEZ-235 will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H86",
+   "drugs": [
+    "MK-2206",
+    "ZOLINZA"
+   ],
+   "statement": "MK-2206 plus ZOLINZA will achieve high joint scores in PTEN-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for MK-2206 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H90",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 plus BEZ-235 will achieve high joint scores in ARID1A-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ARID1A mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "LOVO"
+   ],
+   "reason": "A2780 (R1721fs*4, Q1430*) and LOVO (F2141fs*59) harbor ARID1A mutations for ABT-888 plus BEZ-235."
+  },
+  {
+   "hypothesis_id": "H94",
+   "drugs": [
+    "DOXORUBICIN",
+    "ZOLINZA"
+   ],
+   "statement": "DOXORUBICIN plus ZOLINZA will achieve high joint scores in ARID1A-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ARID1A mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "LOVO"
+   ],
+   "reason": "A2780 (R1721fs*4, Q1430*) and LOVO (F2141fs*59) harbor ARID1A mutations for DOXORUBICIN plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H97",
+   "drugs": [
+    "DINACICLIB",
+    "DOXORUBICIN"
+   ],
+   "statement": "DINACICLIB plus DOXORUBICIN will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H98",
+   "drugs": [
+    "GEMCITABINE",
+    "MK-2206"
+   ],
+   "statement": "GEMCITABINE plus MK-2206 will achieve high joint scores in PIK3R1-mutant cell lines, including shortlisted LNCAP and MDAMB436.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H99",
+   "drugs": [
+    "AZD1775",
+    "DOXORUBICIN"
+   ],
+   "statement": "AZD1775 plus DOXORUBICIN will achieve high joint scores in cell lines with TP53 truncating mutations, including shortlisted MDAMB436.",
+   "responder_feature": "TP53 truncating mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "NCIH520 (W146*), RPMI7951 (S166*), SKMEL30 (T284fs*21), and UWB1289+BRCA1 (R209fs*6) harbor TP53 truncating mutations for AZD1775 plus DOXORUBICIN."
+  },
+  {
+   "hypothesis_id": "H100",
+   "drugs": [
+    "5-FU",
+    "BEZ-235"
+   ],
+   "statement": "5-FU plus BEZ-235 will achieve high joint scores in PTEN-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for 5-FU plus BEZ-235."
+  },
+  {
+   "hypothesis_id": "H105",
+   "drugs": [
+    "MK-8669",
+    "ZOLINZA"
+   ],
+   "statement": "MK-8669 plus ZOLINZA will achieve high joint scores in cell lines with PTEN or PIK3R1 mutations, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for MK-8669 plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H107",
+   "drugs": [
+    "AZD1775",
+    "TOPOTECAN"
+   ],
+   "statement": "AZD1775 plus TOPOTECAN will achieve high joint scores in cell lines with TP53 truncating mutations, including shortlisted MDAMB436.",
+   "responder_feature": "TP53 truncating mutation",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH520",
+    "RPMI7951",
+    "SKMEL30",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "NCIH520 (W146*), RPMI7951 (S166*), SKMEL30 (T284fs*21), and UWB1289+BRCA1 (R209fs*6) harbor TP53 truncating mutations for AZD1775 plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H108",
+   "drugs": [
+    "BORTEZOMIB",
+    "DOXORUBICIN"
+   ],
+   "statement": "BORTEZOMIB plus DOXORUBICIN will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H109",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 plus GELDANAMYCIN can achieve a high joint score in BRAF V600E-mutant HT144 (1.134), though responses across other BRAF V600E-mutant cell lines appear mixed given the 0.583 score across 6 tests.",
+   "responder_feature": "BRAF V600E mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for BEZ-235 plus GELDANAMYCIN."
+  },
+  {
+   "hypothesis_id": "H110",
+   "drugs": [
+    "GEMCITABINE",
+    "ZOLINZA"
+   ],
+   "statement": "GEMCITABINE plus ZOLINZA will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H111",
+   "drugs": [
+    "ETOPOSIDE",
+    "MK-2206"
+   ],
+   "statement": "ETOPOSIDE plus MK-2206 will achieve high joint scores in PTEN- or PIK3R1-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for ETOPOSIDE plus MK-2206."
+  },
+  {
+   "hypothesis_id": "H114",
+   "drugs": [
+    "AZD1775",
+    "GELDANAMYCIN"
+   ],
+   "statement": "AZD1775 plus GELDANAMYCIN will achieve high joint scores in TP53 missense-mutant cell lines, including shortlisted OVCAR3.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations for AZD1775 plus GELDANAMYCIN."
+  },
+  {
+   "hypothesis_id": "H115",
+   "drugs": [
+    "BEZ-235",
+    "OXALIPLATIN"
+   ],
+   "statement": "BEZ-235 plus OXALIPLATIN will achieve high joint scores in cell lines with PIK3CA, PTEN, or PIK3R1 mutations, including shortlisted LNCAP.",
+   "responder_feature": "PIK3CA, PTEN, or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "ZR751"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), and ZR751 (PTEN L108R) harbor PIK3CA or PTEN mutations for BEZ-235 plus OXALIPLATIN."
+  },
+  {
+   "hypothesis_id": "H116",
+   "drugs": [
+    "BEZ-235",
+    "GELDANAMYCIN"
+   ],
+   "statement": "BEZ-235 plus GELDANAMYCIN will achieve high joint scores in PIK3CA-mutant cell lines, including shortlisted HCT116 and SK-OV-3.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the untested cell lines with PIK3CA mutations for BEZ-235 plus GELDANAMYCIN."
+  },
+  {
+   "hypothesis_id": "H117",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "MITOMYCINE plus ZOLINZA will achieve high joint scores in cell lines with SWI/SNF chromatin-remodeling mutations (ARID1A, ARID1B, or SMARCA4), including shortlisted MDAMB436 and SK-OV-3.",
+   "responder_feature": "ARID1A, ARID1B, or SMARCA4 mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "A2780 (ARID1A, ARID1B, SMARCA4), LOVO (ARID1A), and NCIH23 (SMARCA4) harbor SWI/SNF mutations for MITOMYCINE plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H118",
+   "drugs": [
+    "GELDANAMYCIN",
+    "MK-2206"
+   ],
+   "statement": "GELDANAMYCIN plus MK-2206 will achieve high joint scores in cell lines with PTEN or PIK3R1 mutations, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for GELDANAMYCIN plus MK-2206."
+  },
+  {
+   "hypothesis_id": "H119",
+   "drugs": [
+    "DOXORUBICIN",
+    "MK-4827"
+   ],
+   "statement": "DOXORUBICIN plus MK-4827 will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H122",
+   "drugs": [
+    "DOXORUBICIN",
+    "ZOLINZA"
+   ],
+   "statement": "DOXORUBICIN plus ZOLINZA will achieve high joint scores in MSI-positive cell lines, including shortlisted HCT116.",
+   "responder_feature": "MSI",
+   "status": "supported",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is the only untested cell line with MSI status for DOXORUBICIN plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H123",
+   "drugs": [
+    "TOPOTECAN",
+    "ZOLINZA"
+   ],
+   "statement": "TOPOTECAN plus ZOLINZA will achieve high joint scores in ARID1A-mutant cell lines, including shortlisted LNCAP and SK-OV-3.",
+   "responder_feature": "ARID1A mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "LOVO"
+   ],
+   "reason": "A2780 and LOVO harbor ARID1A mutations, matching the responder feature for TOPOTECAN plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H125",
+   "drugs": [
+    "AZD1775",
+    "GEMCITABINE"
+   ],
+   "statement": "AZD1775 plus GEMCITABINE achieved high joint scores in PIK3CA-mutant OCUBM (0.957) as well as PIK3CA-wild-type OVCAR3 (1.116) and VCAP (0.921), indicating that PIK3CA alteration is not required for response even if shortlisted PIK3CA-altered lines T-47D and UWB1289 remain candidates.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 harbor PIK3CA amplifications for AZD1775 plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H126",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 plus BORTEZOMIB will achieve high joint scores in cell lines with PTEN or PIK3R1 mutations, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for BEZ-235 plus BORTEZOMIB."
+  },
+  {
+   "hypothesis_id": "H127",
+   "drugs": [
+    "BEZ-235",
+    "PACLITAXEL"
+   ],
+   "statement": "BEZ-235 plus PACLITAXEL will achieve high joint scores in cell lines with PTEN or PIK3R1 loss-of-function mutations, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for BEZ-235 plus PACLITAXEL."
+  },
+  {
+   "hypothesis_id": "H128",
+   "drugs": [
+    "DINACICLIB",
+    "GEMCITABINE"
+   ],
+   "statement": "DINACICLIB plus GEMCITABINE will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H131",
+   "drugs": [
+    "TOPOTECAN",
+    "ZOLINZA"
+   ],
+   "statement": "TOPOTECAN plus ZOLINZA will achieve high joint scores in BRAF V600E-mutant cell lines, including shortlisted A2058, A375, ES2, and UACC62.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for TOPOTECAN plus ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H132",
+   "drugs": [
+    "DOXORUBICIN",
+    "GELDANAMYCIN"
+   ],
+   "statement": "DOXORUBICIN plus GELDANAMYCIN will achieve high joint scores in MSI cell lines, including shortlisted LNCAP.",
+   "responder_feature": "MSI",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO"
+   ],
+   "reason": "LOVO is the only untested cell line with MSI status for DOXORUBICIN plus GELDANAMYCIN."
+  },
+  {
+   "hypothesis_id": "H134",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 plus PD325901 will achieve high joint scores in cell lines with PTEN or PIK3R1 mutations, including shortlisted LNCAP.",
+   "responder_feature": "PTEN or PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 harbors a PTEN L108R mutation, matching the PTEN or PIK3R1 mutation feature for BEZ-235 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H135",
+   "drugs": [
+    "AZD1775",
+    "SN-38"
+   ],
+   "statement": "AZD1775 plus SN-38 will achieve high joint scores in cell lines with TP53 missense mutations, including shortlisted VCAP.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations for AZD1775 plus SN-38."
+  },
+  {
+   "hypothesis_id": "H136",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "statement": "AZD1775 plus ZOLINZA will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H137",
+   "drugs": [
+    "GELDANAMYCIN",
+    "TOPOTECAN"
+   ],
+   "statement": "GELDANAMYCIN plus TOPOTECAN will achieve high joint scores in BRAF V600E-mutant cell lines, including shortlisted HT144.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E mutations, matching the responder feature for GELDANAMYCIN plus TOPOTECAN."
+  },
+  {
+   "hypothesis_id": "H139",
+   "drugs": [
+    "BEZ-235",
+    "MK-8669"
+   ],
+   "statement": "BEZ-235 plus MK-8669 will achieve high joint scores in PTEN-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R) for BEZ-235 plus MK-8669."
+  },
+  {
+   "hypothesis_id": "H140",
+   "drugs": [
+    "AZD1775",
+    "MK-4827"
+   ],
+   "statement": "AZD1775 plus MK-4827 will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H142",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "AZD1775 plus MITOMYCINE will achieve high joint scores in ATM-mutant cell lines, including shortlisted LNCAP.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H143",
+   "drugs": [
+    "BORTEZOMIB",
+    "GEMCITABINE"
+   ],
+   "statement": "BORTEZOMIB plus GEMCITABINE will achieve high joint scores in PIK3CA-mutant cell lines, including shortlisted OCUBM.",
+   "responder_feature": "PIK3CA mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29"
+   ],
+   "reason": "A2780 (PIK3CA E365K) and HT29 (PIK3CA P449T) are the untested cell lines with PIK3CA mutations for BORTEZOMIB plus GEMCITABINE."
+  },
+  {
+   "hypothesis_id": "H144",
+   "drugs": [
+    "TOPOTECAN",
+    "ZOLINZA"
+   ],
+   "statement": "TOPOTECAN plus ZOLINZA will achieve high joint scores in PIK3CA-altered cell lines, including shortlisted A427, CAOV3, and OCUBM.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and HT29 harbor PIK3CA mutations while NCIH520 and UWB1289+BRCA1 harbor PIK3CA amplifications for TOPOTECAN plus ZOLINZA."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r64",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02558",
+      "E02519",
+      "E03260",
+      "E20381",
+      "E03265",
+      "E02324",
+      "E03299",
+      "E18860",
+      "E18977",
+      "E01895"
+    ],
+    "reason": "Compare AZD1775 with DNA-damaging DOXORUBICIN versus non-genotoxic partners (DINACICLIB, PACLITAXEL, BORTEZOMIB, PD325901) plus MK-8776/MK-4827/ABT-888 comparators in OV90 and SK-OV-3 to evaluate h2 and guide shortlist toward DDR combinations."
+  },
+  "summary": "10 results (220 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,DOXORUBICIN,OV90,-12.138,49.758\nAZD1775,DINACICLIB,OV90,-8.471,25.264\nAZD1775,PACLITAXEL,OV90,-1.054,34.103\nMK-8776,PACLITAXEL,OV90,2.265,40.958\nAZD1775,PACLITAXEL,SK-OV-3,6.414,58.295\nAZD1775,BORTEZOMIB,OV90,-4.514,54.906\nAZD1775,PD325901,OV90,-3.987,49.509\nMK-4827,PACLITAXEL,OV90,-3.807,28.692\nMK-4827,SORAFENIB,OV90,-4.795,72.454\nABT-888,PACLITAXEL,OV90,-18.816,27.676\n",
+  "ok": true,
+  "evidence": []
+}

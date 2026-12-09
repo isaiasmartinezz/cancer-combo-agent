@@ -1,0 +1,18 @@
+{
+  "id": "r308",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "GEMCITABINE",
+      "MK-8776",
+      "SN-38",
+      "TEMOZOLOMIDE",
+      "DEXAMETHASONE",
+      "ZOLINZA"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2",
+  "ok": true,
+  "evidence": []
+}

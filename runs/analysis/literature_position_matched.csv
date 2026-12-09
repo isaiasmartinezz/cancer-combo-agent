@@ -1,0 +1,9 @@
+method,band,n_literature,rate_literature,n_other,rate_other,difference
+Agent + literature,rows 1-10,111,0.315,146,0.247,0.069
+Agent + literature,rows 11-25,64,0.219,140,0.221,-0.003
+Agent + literature,rows 26-50,71,0.183,188,0.191,-0.008
+Agent + literature,"all bands, position-matched",246,0.252,474,0.217,0.028
+SHELDON,rows 1-10,175,0.291,70,0.157,0.134
+SHELDON,rows 11-25,142,0.289,65,0.154,0.135
+SHELDON,rows 26-50,194,0.263,74,0.203,0.06
+SHELDON,"all bands, position-matched",511,0.28,209,0.172,0.106

@@ -1,0 +1,22 @@
+{
+  "id": "r62",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02277",
+      "E02275",
+      "E02271",
+      "E02288",
+      "E02272",
+      "E02285",
+      "E02279",
+      "E04420",
+      "E04422",
+      "E04430"
+    ],
+    "reason": "Test shortlisted PI3K/mTOR (BEZ-235) + WEE1 checkpoint (AZD1775) and + mTOR (MK-8669) across DDR-defective (MDAMB436, LNCAP, HCT116, RKO, HT144) and comparator (OV90, NCI-H460) lines to evaluate DDR enrichment and advance the shortlist toward PARP combinations."
+  },
+  "summary": "10 results (220 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,MDAMB436,11.644,63.965\nAZD1775,BEZ-235,LNCAP,4.327,80.541\nAZD1775,BEZ-235,HCT116,7.235,66.708\nAZD1775,BEZ-235,RKO,11.158,68.335\nAZD1775,BEZ-235,HT144,8.524,59.749\nAZD1775,BEZ-235,OV90,4.671,60.918\nAZD1775,BEZ-235,NCI-H460,10.473,65.14\nBEZ-235,MK-8669,LNCAP,19.352,84.948\nBEZ-235,MK-8669,MDAMB436,10.499,50.635\nBEZ-235,MK-8669,OV90,13.583,69.435\n",
+  "ok": true,
+  "evidence": []
+}

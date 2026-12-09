@@ -1,0 +1,25 @@
+{
+  "id": "r139",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "ZOLINZA",
+      "MRK-003",
+      "PD325901",
+      "GELDANAMYCIN",
+      "MK-8669",
+      "SN-38",
+      "TOPOTECAN",
+      "GEMCITABINE",
+      "OXALIPLATIN",
+      "5-FU",
+      "METHOTREXATE",
+      "BORTEZOMIB",
+      "DINACICLIB"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nMRK-003: gamma-secretase inhibitor (blocks Notch signaling); targets: Gamma-secretase\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA\n5-FU: pyrimidine analogue; thymidylate synthase inhibitor; targets: Thymidylate synthase; DNA; RNA\nMETHOTREXATE: folic acid analogue; DHFR inhibitor; targets: Dihydrofolate reductase\nBORTEZOMIB: proteasome inhibitor; targets: 26S proteasome\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9",
+  "ok": true,
+  "evidence": []
+}

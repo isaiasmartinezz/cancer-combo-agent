@@ -1,0 +1,11 @@
+{
+  "id": "r180",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DINACICLIB",
+    "drug_b": "GEMCITABINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DINACICLIB + GEMCITABINE: together\n\n[PMID:38719932] (2024) Selective but not pan-CDK inhibition abrogates 5-FU-driven tissue factor upregulation in colon cancer.\n...Dinaciclib and THZ-1 also upregulated TF, while abemaciclib\u00a0and palbociclib downregulated it. Similar results were observed in coagulation assays. The same anticoagulant activity of abemaciclib was seen after incubation with peripheral immune cells from healthy donors and CRC patients. Abemaciclib reversed 5-FU-induced TF upregulation and prolonged clotting times in second-line treatment. Effects were independent of cytotoxicity, senescence, and p27kip1 induction. TF-antibody blocking experiments confirmed the importance of TF in plasma coagulation, with Factor XII playing a minor role. Short-term abemaciclib counteracts 5-FU-induced hypercoagulation and eventually even prevents thromboembolic events.\n\n[PMID:33777535] (2021) Bioinformatics analysis identified CDC20 as a potential drug target for cholangiocarcinoma.\n...DEGs were significantly enriched in cell cycle, hemostasis and metabolism pathways according to Reactome pathway analysis. In addition, 20 potential hub genes in CCA were identified using the protein-protein interaction (PPI) network and sub-PPI network analysis. Subsequently, CDC20 was identified as a potential novel targeted drug for CCA based on a drug prioritizing program. In addition, the anti-tumor activity of a potential CDC20 inhibitor, namely dinaciclib, was investigated in CCA cell lines. Dinaciclib demonstrated huge anti-tumor activity better than gemcitabine, the standard chemotherapeutic drug for CCA. Using integrated bioinformatics analysis, CDC20 was identified as a novel candidate therapeutic target for CCA.",
+  "ok": true,
+  "evidence": []
+}

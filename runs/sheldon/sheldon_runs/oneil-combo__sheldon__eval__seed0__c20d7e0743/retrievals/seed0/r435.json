@@ -1,0 +1,11 @@
+{
+  "id": "r435",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "ZOLINZA",
+    "drug_b": "AZD1775"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

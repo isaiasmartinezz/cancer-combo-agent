@@ -1,0 +1,22 @@
+{
+  "id": "r331",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03776",
+      "E11186",
+      "E11178",
+      "E08788",
+      "E11169",
+      "E12766",
+      "E04712",
+      "E11185",
+      "E20722",
+      "E14259"
+    ],
+    "reason": "Test non-kinase ZOLINZA comparators (DOXORUBICIN, ETOPOSIDE, GEMCITABINE) and alternative kinase ZOLINZA/BEZ-235 partners (MK-8776, DASATINIB, SORAFENIB) across LNCAP, SW837, SW-620, OVCAR3, and MDAMB436 to probe both supporting and refuting evidence for h14."
+  },
+  "summary": "10 results (70 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DASATINIB,SW837,11.089,73.505\nDOXORUBICIN,ZOLINZA,SW837,-2.752,65.156\nDOXORUBICIN,ZOLINZA,OVCAR3,-4.1,82.258\nDASATINIB,ZOLINZA,LNCAP,1.628,52.628\nDOXORUBICIN,ZOLINZA,MDAMB436,2.635,55.448\nETOPOSIDE,ZOLINZA,LNCAP,7.613,70.356\nBEZ-235,SORAFENIB,SW837,-11.275,65.786\nDOXORUBICIN,ZOLINZA,SW-620,0.79,76.525\nMK-8776,ZOLINZA,LNCAP,-1.716,59.501\nGEMCITABINE,ZOLINZA,OVCAR3,-1.335,68.074\n",
+  "ok": true,
+  "evidence": []
+}

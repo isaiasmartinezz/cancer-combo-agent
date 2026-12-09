@@ -1,0 +1,20 @@
+{
+  "id": "r408",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02290",
+      "E02293",
+      "E02953",
+      "E02719",
+      "E02715",
+      "E02691",
+      "E02706",
+      "E02533"
+    ],
+    "reason": "Test AZD1775+BEZ-235 in SK-OV-3 and SW-620 with matched AZD1775+MK-2206 comparator in SK-OV-3, plus top-predicted AZD1775+GEMCITABINE/DINACICLIB combinations."
+  },
+  "summary": "8 results (15 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,BEZ-235,SK-OV-3,7.542,73.044\nAZD1775,BEZ-235,SW-620,4.801,73.371\nAZD1775,MK-2206,SK-OV-3,10.142,59.934\nAZD1775,GEMCITABINE,SK-OV-3,1.539,73.51\nAZD1775,GEMCITABINE,OVCAR3,21.69,91.456\nAZD1775,GEMCITABINE,A2058,10.033,83.502\nAZD1775,GEMCITABINE,MDAMB436,17.639,72.598\nAZD1775,DINACICLIB,VCAP,-15.188,62.236\n",
+  "ok": true,
+  "evidence": []
+}

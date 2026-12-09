@@ -1,0 +1,17 @@
+{
+  "id": "r464",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04657",
+      "E04816",
+      "E11524",
+      "E16903",
+      "E16917"
+    ],
+    "reason": "Run the remaining valid shortlist subset testing BEZ-235+TOP1 (MSTO, NCIH2122) and MK-2206 substitution with ERLOTINIB (NCIH2122) and MITOMYCINE (MSTO, SKMES1) in h18 cell lines."
+  },
+  "summary": "not on the latest shortlist: ['E04657', 'E04816', 'E11524', 'E16903', 'E16917']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

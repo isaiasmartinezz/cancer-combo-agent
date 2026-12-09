@@ -1,0 +1,22 @@
+{
+  "id": "r422",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03904",
+      "E03928",
+      "E03913",
+      "E07685",
+      "E09847",
+      "E04409",
+      "E04504",
+      "E02944",
+      "E02593",
+      "E16910"
+    ],
+    "reason": "Test BEZ-235+ERLOTINIB replication across PI3K/ERBB2-altered ovarian/prostate lines, BEZ-235/AZD1775 partner specificity in A375 and NCIH2122, top A375/NCIH2122 shortlist candidates, and AKT+MITOMYCINE in AKT2-amplified OV90 where BEZ-235+L778123 failed."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

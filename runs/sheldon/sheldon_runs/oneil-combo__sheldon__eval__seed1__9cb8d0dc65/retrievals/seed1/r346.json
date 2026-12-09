@@ -1,0 +1,22 @@
+{
+  "id": "r346",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04727",
+      "E04735",
+      "E03869",
+      "E03947",
+      "E04181",
+      "E03625",
+      "E03598",
+      "E02699",
+      "E02728",
+      "E03128"
+    ],
+    "reason": "Benchmark untested BEZ-235 partner classes (SUNITINIB, DOXORUBICIN, ETOPOSIDE, METHOTREXATE) in ES2/MSTO alongside high-scoring AZD1775+ZOLINZA/GEMCITABINE/MK-8776 combinations across MAPK-altered (ES2, HT144) and pathway-WT (MSTO, VCAP) lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

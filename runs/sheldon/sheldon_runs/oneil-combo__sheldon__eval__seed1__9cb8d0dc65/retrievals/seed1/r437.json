@@ -1,0 +1,20 @@
+{
+  "id": "r437",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "MK-2206",
+      "MK-8669",
+      "GEMCITABINE",
+      "AZD1775",
+      "ZOLINZA",
+      "DINACICLIB",
+      "MK-8776",
+      "MITOMYCINE"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA",
+  "ok": true,
+  "evidence": []
+}

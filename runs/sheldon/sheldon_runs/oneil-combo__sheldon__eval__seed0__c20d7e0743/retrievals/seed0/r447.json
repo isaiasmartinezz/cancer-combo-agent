@@ -1,0 +1,15 @@
+{
+  "id": "r447",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03250",
+      "E13821",
+      "E10935"
+    ],
+    "reason": "Test AZD1775+PACLITAXEL in LNCAP (E03250), GEMCITABINE+MK-2206 in MDAMB436 (E13821), and DOXORUBICIN+MK-8776 in MDAMB436 (E10935) to probe WEE1/CHK1/GEMCITABINE partner specificity in h19 cohorts."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

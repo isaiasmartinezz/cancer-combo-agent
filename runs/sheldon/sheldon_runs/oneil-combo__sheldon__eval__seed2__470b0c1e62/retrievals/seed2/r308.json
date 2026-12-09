@@ -1,0 +1,22 @@
+{
+  "id": "r308",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03777",
+      "E08270",
+      "E08107",
+      "E08575",
+      "E08076",
+      "E08091",
+      "E04065",
+      "E03871",
+      "E05033",
+      "E02452"
+    ],
+    "reason": "Test BEZ-235+DASATINIB breast lineage generalization (T-47D), mTOR-only vs dual PI3K/mTOR substitution with DASATINIB (A375), BEZ-235 partner rescue in HCT116/HT144, and DASATINIB partner/lineage specificity in UACC62, A427, and NCIH1650."
+  },
+  "summary": "10 results (89 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,DASATINIB,T-47D,12.454,56.024\nDASATINIB,MK-8669,A375,15.067,52.291\nDASATINIB,MITOMYCINE,UACC62,-1.441,43.679\nDASATINIB,SORAFENIB,UACC62,2.307,59.225\nDASATINIB,MITOMYCINE,A427,12.293,68.368\nDASATINIB,MITOMYCINE,NCIH1650,10.772,71.666\nBEZ-235,L778123,HCT116,8.179,66.064\nBEZ-235,DOXORUBICIN,HT144,8.194,83.205\nBORTEZOMIB,DASATINIB,A375,-3.031,66.705\nAZD1775,DASATINIB,UACC62,11.159,41.814\n",
+  "ok": true,
+  "evidence": []
+}

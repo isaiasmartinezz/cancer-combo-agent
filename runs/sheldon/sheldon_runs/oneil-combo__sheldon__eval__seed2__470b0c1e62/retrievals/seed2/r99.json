@@ -1,0 +1,16 @@
+{
+  "id": "r99",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "BEZ-235",
+      "TEMOZOLOMIDE",
+      "AZD1775",
+      "MK-8776"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1",
+  "ok": true,
+  "evidence": []
+}

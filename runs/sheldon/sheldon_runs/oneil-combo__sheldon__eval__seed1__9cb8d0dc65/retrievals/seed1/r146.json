@@ -1,0 +1,22 @@
+{
+  "id": "r146",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E16984",
+      "E16996",
+      "E16965",
+      "E16997",
+      "E16968",
+      "E16967",
+      "E16981",
+      "E16983",
+      "E16995",
+      "E16971"
+    ],
+    "reason": "Test class neighbor MITOMYCINE+MK-4827 across h6 target lines (A375, SW837, A427, MSTO) and benchmarked lines (NCIH2122, SW-620, A2058, NCIH1650) to compare PARP vs HDAC sensitization and reduce shortlist uncertainty so MITOMYCINE+ZOLINZA can resurface."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

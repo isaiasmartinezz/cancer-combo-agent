@@ -1,0 +1,22 @@
+{
+  "id": "r350",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02916",
+      "E02918",
+      "E02903",
+      "E02910",
+      "E02908",
+      "E02895",
+      "E02902",
+      "E02894",
+      "E02896",
+      "E03334"
+    ],
+    "reason": "Test h17 predictions for AZD1775 + MITOMYCINE across TP53/KRAS/PIK3CA-mutant lines (SKMES1, SW837, NCI-H460, OVCAR3, OCUBM, ES2), TP53-WT/MSI/DDR comparators (HCT116, MSTO, HT144), and DNA-damaging partner specificity in NCIH2122 (AZD1775 + SN-38)."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

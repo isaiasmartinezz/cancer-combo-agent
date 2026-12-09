@@ -1,0 +1,20 @@
+{
+  "id": "r102",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "MK-8776",
+      "GEMCITABINE",
+      "5-FU",
+      "SN-38",
+      "TOPOTECAN",
+      "BEZ-235",
+      "MK-8669",
+      "DINACICLIB"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\n5-FU: pyrimidine analogue; thymidylate synthase inhibitor; targets: Thymidylate synthase; DNA; RNA\nSN-38: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nTOPOTECAN: topoisomerase I inhibitor; targets: DNA topoisomerase 1\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9",
+  "ok": true,
+  "evidence": []
+}

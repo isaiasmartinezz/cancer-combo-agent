@@ -1,0 +1,22 @@
+{
+  "id": "r214",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04576",
+      "E19903",
+      "E03268",
+      "E03424",
+      "E03932",
+      "E02606",
+      "E03835",
+      "E04810",
+      "E02527",
+      "E02956"
+    ],
+    "reason": "Test h10 spindle-poison arms (BEZ-235+PACLITAXEL in LNCAP, AZD1775+PACLITAXEL in SW-620) directly against their mTORC1 and RTK-targeted comparators (MK-8669+PACLITAXEL, AZD1775+SUNITINIB, BEZ-235/AZD1775+ERLOTINIB) plus top-ranked transcriptional-CDK, AKT, and topoisomerase comparators in LNCAP and SW-620."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

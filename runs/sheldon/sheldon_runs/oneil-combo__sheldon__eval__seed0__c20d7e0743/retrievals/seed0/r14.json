@@ -1,0 +1,19 @@
+{
+  "id": "r14",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "MK-4827",
+      "ABT-888",
+      "CARBOPLATIN",
+      "OXALIPLATIN",
+      "MITOMYCINE",
+      "TEMOZOLOMIDE",
+      "BEZ-235",
+      "MK-2206"
+    ]
+  },
+  "summary": "MK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nTEMOZOLOMIDE: alkylating agent; acts on DNA; targets: DNA\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r219",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09853",
+      "E09828",
+      "E09856",
+      "E09865",
+      "E09838",
+      "E10538",
+      "E20717",
+      "E03830",
+      "E21536",
+      "E17238"
+    ],
+    "reason": "Test h8 core DINACICLIB+MITOMYCINE across 5 diverse cell lines (PA1, A2058, SK-OV-3, VCAP, HT144), top ZOLINZA/DINACICLIB/BEZ-235 pairs in ES2, and MITOMYCINE+SUNITINIB in A2058 to test RTK-antagonism boundary."
+  },
+  "summary": "10 results (130 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nDINACICLIB,MITOMYCINE,PA1,5.618,95.583\nDINACICLIB,MITOMYCINE,A2058,6.502,82.137\nDINACICLIB,MITOMYCINE,SK-OV-3,-7.726,51.713\nDINACICLIB,MITOMYCINE,VCAP,2.759,56.236\nDINACICLIB,MITOMYCINE,HT144,-3.678,72.711\nDINACICLIB,ZOLINZA,ES2,-7.073,60.019\nMK-8776,ZOLINZA,ES2,3.041,82.015\nBEZ-235,DINACICLIB,ES2,2.042,72.184\nPACLITAXEL,ZOLINZA,ES2,3.548,66.844\nMITOMYCINE,SUNITINIB,A2058,9.428,75.563\n",
+  "ok": true,
+  "evidence": []
+}

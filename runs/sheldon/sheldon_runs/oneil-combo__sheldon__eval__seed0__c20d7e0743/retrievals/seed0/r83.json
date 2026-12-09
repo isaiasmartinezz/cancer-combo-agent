@@ -1,0 +1,11 @@
+{
+  "id": "r83",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "GELDANAMYCIN",
+    "drug_b": "LAPATINIB"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### GELDANAMYCIN + LAPATINIB: together\n\n[PMID:33841528] (2020) Centrality Analysis of Protein-Protein Interaction Networks and Molecular Docking Prioritize Potential Drug-Targets in Type 1 Diabetes.\n...Thirteen drugs which targeted eight central proteins were identified by further analysis of drug-target interactions. Some drugs which investigated for diabetes treatment in the experimental models of T1D were prioritized by literature verification, including melatonin, resveratrol, lapatinib, geldanamycin, eugenol and fostaminib. Finally, according on molecular docking analysis, lapatinib-ERBB2 and eugenol-ESR1 exhibited highest and lowest binding energy, respectively. This study presented promising results for the prioritization of potential drug-targets which might facilitate T1D targeted therapy and its drug discovery process more effectively.\n\n### GELDANAMYCIN + LAPATINIB: their drug classes together (not these exact compounds)\n\n[PMID:30591093] (2018) HSP90 inhibitor, AUY922, debilitates intrinsic and acquired lapatinib-resistant HER2-positive gastric cancer cells.\n...We found that activation of HER2 and protein kinase B (AKT) were key factors in inducing intrinsic and acquired lapatinib-resistant gastric cancer cell lines, and that AUY922 effectively suppressed activation of both HER2 and AKT in acquired lapatinib-resistant gastric cancer cell lines. In conclusion, AUY922 showed a synergistic anti-cancer effect with lapatinib and sensitized gastric cancer cells with intrinsic resistance to lapatinib. Dual inhibition of the HSP90 and HER2 signaling pathways could represent a potent therapeutic strategy to treat HER2-positive gastric cancer with intrinsic and acquired resistance to lapatinib. [BMB Reports 2018; 51(12): 660-665].",
+  "ok": true,
+  "evidence": []
+}

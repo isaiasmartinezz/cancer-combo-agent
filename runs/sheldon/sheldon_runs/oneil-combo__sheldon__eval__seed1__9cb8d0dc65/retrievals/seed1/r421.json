@@ -1,0 +1,19 @@
+{
+  "id": "r421",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "AZD1775",
+      "MK-8776",
+      "GEMCITABINE",
+      "ZOLINZA",
+      "MITOMYCINE",
+      "DINACICLIB",
+      "DOXORUBICIN",
+      "MK-4827"
+    ]
+  },
+  "summary": "AZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nMK-4827: PARP inhibitor; targets: Poly [ADP-ribose] polymerase 2; Poly [ADP-ribose] polymerase 1",
+  "ok": true,
+  "evidence": []
+}

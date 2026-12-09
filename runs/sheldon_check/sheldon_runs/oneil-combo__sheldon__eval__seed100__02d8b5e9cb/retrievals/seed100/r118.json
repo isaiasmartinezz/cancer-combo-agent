@@ -1,0 +1,22 @@
+{
+  "id": "r118",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03923",
+      "E08915",
+      "E13439",
+      "E13517",
+      "E12815",
+      "E10631",
+      "E04820",
+      "E04664",
+      "E02836",
+      "E02834"
+    ],
+    "reason": "Exploit top BEZ-235 and GELDANAMYCIN combinations (including DNA-damaging SN-38, GEMCITABINE, TOPOTECAN, DOXORUBICIN) in TP53-mutant OV90 while testing high-uncertainty AZD1775+METFORMIN non-genotoxic controls in TP53/ATM-mutant SK-OV-3 and TP53-WT RKO."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

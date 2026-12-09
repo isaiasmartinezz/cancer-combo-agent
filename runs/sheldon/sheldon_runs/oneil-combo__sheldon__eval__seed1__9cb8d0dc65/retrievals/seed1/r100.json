@@ -1,0 +1,22 @@
+{
+  "id": "r100",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04337",
+      "E00905",
+      "E16973",
+      "E01529",
+      "E16996",
+      "E01552",
+      "E17178",
+      "E02917",
+      "E17324",
+      "E04922"
+    ],
+    "reason": "Test PARP (MK-4827 and ABT-888) paired with PI3K/mTOR (BEZ-235) and DNA-damaging MITOMYCINE in MSS lines ES2 and SW-620 to evaluate h5 specificity/potency conditions, alongside top-ranked shortlist combinations."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

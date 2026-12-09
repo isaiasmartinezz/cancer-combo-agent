@@ -1,0 +1,22 @@
+{
+  "id": "r281",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02550",
+      "E02559",
+      "E02567",
+      "E02548",
+      "E03328",
+      "E03484",
+      "E00071",
+      "E00052",
+      "E02871",
+      "E03152"
+    ],
+    "reason": "Test partner specificity (TOP2i DOXORUBICIN, antimetabolites 5-FU and METHOTREXATE, TOP1i SN-38/TOPOTECAN, CHK1i MK-8776) with AZD1775 across TP53-mutant (OVCAR3, MDAMB436, SW837) vs TP53-WT (LNCAP) lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r285",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03424",
+      "E04750",
+      "E04595",
+      "E03542",
+      "E04032",
+      "E14248",
+      "E04517",
+      "E03152",
+      "E03655",
+      "E02548"
+    ],
+    "reason": "Test cross-hypothesis discriminators across spindle, RTK, HDAC/Notch/proteasome, CHK1, and replication-stress pairs in SW-620, SW837, LNCAP, MDAMB436, and SK-OV-3."
+  },
+  "summary": "10 results (106 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,SUNITINIB,SW-620,-5.39,70.053\nBEZ-235,SUNITINIB,SW-620,7.254,83.705\nBEZ-235,PACLITAXEL,SW837,-1.186,63.056\nAZD1775,VINBLASTINE,SW837,1.905,58.476\nBEZ-235,GEMCITABINE,MDAMB436,10.836,65.213\nGEMCITABINE,ZOLINZA,LNCAP,-55.346,4.195\nBEZ-235,MRK-003,SW837,-13.389,57.497\nAZD1775,MK-8776,SW837,16.081,70.742\nBEZ-235,BORTEZOMIB,SK-OV-3,4.117,73.497\nAZD1775,DOXORUBICIN,LNCAP,3.714,70.77\n",
+  "ok": true,
+  "evidence": []
+}

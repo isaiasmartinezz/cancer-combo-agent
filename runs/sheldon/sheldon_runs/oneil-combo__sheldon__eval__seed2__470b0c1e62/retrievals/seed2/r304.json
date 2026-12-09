@@ -1,0 +1,22 @@
+{
+  "id": "r304",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04218",
+      "E04846",
+      "E03871",
+      "E03870",
+      "E08270",
+      "E08565",
+      "E08107",
+      "E08575",
+      "E08076",
+      "E04660"
+    ],
+    "reason": "Test h16 claims on BEZ-235+MITOMYCINE colorectal breadth (DLD1), BEZ-235 partner-specificity in HCT116/HT144/NCIH2122, mTOR-only vs dual PI3K/mTOR substitution with DASATINIB in A375, and DASATINIB+SORAFENIB/MITOMYCINE lineage enrichment in OVCAR3, UACC62, and A427."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

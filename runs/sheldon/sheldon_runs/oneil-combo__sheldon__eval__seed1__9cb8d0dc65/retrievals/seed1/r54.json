@@ -1,0 +1,10 @@
+{
+  "id": "r54",
+  "tool": "drug_literature",
+  "arguments": {
+    "drug": "MITOMYCINE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MITOMYCINE: mechanism\n\n[PMID:8312113] (1993) Mitomycin C.\nIn conclusion, recent work has highlighted the fact that NSCLCs have elevated levels of NQO1 activity and that such an increase represents an excellent target for therapeutic exploitation. The 5-year survival rate seen with lung cancer is dismal and there is a high number of cancer deaths associated with this disease each year. This renders the design of molecules that can be activated by NQO1 (such as MeDZQ or CB 10-200) an extremely important and urgent issue.\n\n[PMID:40115936] (2025) Selective intra-arterial mitomycin-C infusions for treatment-refractory colorectal liver metastases.\n...Median PFS, LPFS and OS were 4.1 [95% confidence interval (CI): 3.2-4.9], 5.5 (95% CI: 2.5-8.4) and 9.6 (95% CI: 8.2-11.1) months respectively. The infusions were discontinued in 26 (56.5%) patients due to disease progression. Eighteen patients (39.1%) discontinued the infusion protocol due to toxicities/complications, including hepatic/biliary toxicity (26.1%), hepatic arterial thrombosis (15.2%) and/or pulmonary toxicity (8.7%). In this heavily pretreated population, addition of intra-arterial mitomycin-C was associated with initial liver disease control rates exceeding 80%. Toxicities were observed, particularly in patients with prolonged disease control who received \u22654 infusions.",
+  "ok": true,
+  "evidence": []
+}

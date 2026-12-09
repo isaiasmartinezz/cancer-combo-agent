@@ -1,0 +1,22 @@
+{
+  "id": "r387",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03136",
+      "E03145",
+      "E03139",
+      "E03125",
+      "E03157",
+      "E03135",
+      "E03120",
+      "E03151",
+      "E08792",
+      "E02434"
+    ],
+    "reason": "Test multi-lineage generalization of top-ranked AZD1775+MK-8776 across 8 lines (including WT MSTO/PA1 and KRAS-mutant lines) alongside DASATINIB+ZOLINZA MSTO-restriction in NCI-H460 and AZD1775+DASATINIB in MSTO."
+  },
+  "summary": "10 results (43 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,MSTO,19.825,96.879\nAZD1775,MK-8776,PA1,17.379,80.28\nAZD1775,MK-8776,NCIH2122,4.709,78.68\nAZD1775,MK-8776,COLO320DM,13.536,70.373\nAZD1775,MK-8776,VCAP,30.042,75.647\nAZD1775,MK-8776,MDAMB436,21.13,73.557\nAZD1775,MK-8776,A2058,19.379,81.205\nAZD1775,MK-8776,SW-620,-32.496,56.273\nDASATINIB,ZOLINZA,NCI-H460,-4.362,42.98\nAZD1775,DASATINIB,MSTO,1.232,76.667\n",
+  "ok": true,
+  "evidence": []
+}

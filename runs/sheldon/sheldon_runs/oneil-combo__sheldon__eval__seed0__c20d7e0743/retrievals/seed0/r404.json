@@ -1,0 +1,18 @@
+{
+  "id": "r404",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04721",
+      "E04724",
+      "E03874",
+      "E19903",
+      "E03616",
+      "E04587"
+    ],
+    "reason": "Test BEZ-235+SUNITINIB multi-line rank stability (A375, COLO320DM) and benchmark BEZ-235, MK-8669, and AZD1775 against alternative partners in LNCAP, SK-OV-3, and OVCAR3."
+  },
+  "summary": "6 results (24 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,SUNITINIB,A375,8.763,79.614\nBEZ-235,SUNITINIB,COLO320DM,11.906,76.595\nBEZ-235,DOXORUBICIN,LNCAP,6.03,83.542\nMK-8669,PACLITAXEL,LNCAP,-1.401,69.516\nAZD1775,ZOLINZA,SK-OV-3,8.388,74.732\nBEZ-235,PACLITAXEL,OVCAR3,-2.078,75.196\n",
+  "ok": true,
+  "evidence": []
+}

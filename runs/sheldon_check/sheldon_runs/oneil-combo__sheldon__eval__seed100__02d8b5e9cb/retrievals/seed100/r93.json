@@ -1,0 +1,20 @@
+{
+  "id": "r93",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "ZOLINZA",
+      "MRK-003",
+      "GELDANAMYCIN",
+      "PACLITAXEL",
+      "DOXORUBICIN",
+      "ETOPOSIDE",
+      "PD325901",
+      "AZD1775",
+      "ABT-888"
+    ]
+  },
+  "summary": "ZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nMRK-003: gamma-secretase inhibitor (blocks Notch signaling); targets: Gamma-secretase\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nETOPOSIDE: podophyllotoxin derivative; topoisomerase II inhibitor; targets: DNA topoisomerase II\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nABT-888: PARP inhibitor; targets: PARP 1, 2 and 3",
+  "ok": true,
+  "evidence": []
+}

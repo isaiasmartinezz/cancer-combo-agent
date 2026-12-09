@@ -1,0 +1,20 @@
+{
+  "id": "r486",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "DINACICLIB",
+      "PACLITAXEL",
+      "AZD1775",
+      "DASATINIB",
+      "MITOMYCINE",
+      "GELDANAMYCIN",
+      "MK-2206",
+      "ERLOTINIB"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nPACLITAXEL: taxane; tubulin inhibitor; targets: Tubulin\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nDASATINIB: multi-kinase inhibitor (BCR-ABL, SRC, KIT, PDGFR-beta, EPHA2); targets: Tyrosine-protein kinase ABL1; Platelet-derived growth factor receptor beta; Mast/stem cell growth factor receptor Kit; Ephrin type-A receptor 2; SRC; Bcr/Abl fusion protein\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nGELDANAMYCIN: HSP90 inhibitor; targets: Heat shock protein HSP 90\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nERLOTINIB: EGFR tyrosine kinase inhibitor; targets: Epidermal growth factor receptor",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r42",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DEXAMETHASONE",
+    "drug_b": "TEMOZOLOMIDE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DEXAMETHASONE + TEMOZOLOMIDE: together\n\n[PMID:12057095] (2001) Low-grade gliomas.\n...Based on prospective randomized phase III trials, 50.4 Gy to 54 Gy of conventionally fractionated radiotherapy appears to be a safe and effective regimen with minimal neurotoxicity; 45 Gy may be adequate for biopsied pilocytic astrocytomas. Currently, RTOG trial 98-02 is investigating the efficacy of postradiation PCV chemotherapy (procarbazine, CCNU, and vincristine) in the treatment of newly diagnosed unfavorable low-grade gliomas. Other areas of investigation include Temozolomide chemotherapy and the association of 1p and 19q chromosomal deletions with prolonged survival in oligodendrogliomas and sensitivity to PCV chemotherapy. Radiosurgery and/or experimental chemotherapy may provide some measure of local control in the recurrent disease setting.\n\n[PMID:39672168] (2025) Daily glucocorticoids promote glioblastoma growth and circadian synchrony to the host.\n...Blocking circadian signals, like vasoactive intestinal peptide or glucocorticoids, dramatically slows GBM growth and disease progression. Analysis of human GBM samples from The Cancer Genome Atlas (TCGA) shows that high GR expression significantly increases hazard of mortality. Finally, mouse and human GBM models have intrinsic circadian rhythms in clock gene expression in\u00a0vitro and in\u00a0vivo that entrain to the host through glucocorticoid signaling, regardless of tumor type or host immune status. We conclude that GBM entrains to the circadian circuit of the brain, modulating its growth through clock-controlled cues, like glucocorticoids.",
+  "ok": true,
+  "evidence": []
+}

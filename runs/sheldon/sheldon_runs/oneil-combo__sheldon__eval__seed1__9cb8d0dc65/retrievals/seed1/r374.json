@@ -1,0 +1,27 @@
+{
+  "id": "r374",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "BEZ-235",
+      "GEMCITABINE",
+      "AZD1775",
+      "ZOLINZA",
+      "DINACICLIB",
+      "MITOMYCINE",
+      "MK-8776",
+      "MK-2206",
+      "MK-8669",
+      "CARBOPLATIN",
+      "OXALIPLATIN",
+      "DOXORUBICIN",
+      "SUNITINIB",
+      "METFORMIN",
+      "DEXAMETHASONE",
+      "PD325901"
+    ]
+  },
+  "summary": "BEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nGEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2\nDINACICLIB: CDK inhibitor (CDK1, 2, 5, 9); targets: Cyclin-dependent kinase 1; Cyclin-dependent kinase 2; Cyclin-dependent kinase 5; Cyclin-dependent kinase 9\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nMK-2206: AKT inhibitor; targets: Serine/threonine-protein kinase AKT\nMK-8669: mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR\nCARBOPLATIN: platinum compound; acts on DNA; targets: DNA\nOXALIPLATIN: platinum compound; acts on DNA; targets: DNA\nDOXORUBICIN: anthracycline; topoisomerase II inhibitor; targets: DNA topoisomerase 2-alpha; DNA\nSUNITINIB: multi-kinase inhibitor (VEGFR, PDGFR, KIT, FLT3, RET, CSF1R); targets: Macrophage colony-stimulating factor 1 receptor; Mast/stem cell growth factor receptor Kit; Receptor-type tyrosine-protein kinase FLT3; Platelet-derived growth factor receptor; Vascular endothelial growth factor receptor; Proto-oncogene tyrosine-protein kinase receptor Ret; Vascular endothelial growth factor receptor 2; Platelet-derived growth factor receptor beta; Platelet-derived growth factor receptor alpha; Vascular endothelial growth factor receptor 1; Vascular endothelial growth factor receptor 3\nMETFORMIN: biguanide; mitochondrial complex I inhibitor; targets: Mitochondrial complex I (NADH dehydrogenase); Glycerol-3-phosphate dehydrogenase, mitochondrial\nDEXAMETHASONE: glucocorticoid (glucocorticoid receptor agonist); targets: Glucocorticoid receptor\nPD325901: MEK1/2 inhibitor; targets: Dual specificity mitogen-activated protein kinase kinase 1; Dual specificity mitogen-activated protein kinase kinase 2",
+  "ok": true,
+  "evidence": []
+}

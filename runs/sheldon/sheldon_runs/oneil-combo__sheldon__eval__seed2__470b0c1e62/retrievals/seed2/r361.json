@@ -1,0 +1,22 @@
+{
+  "id": "r361",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03919",
+      "E05518",
+      "E11485",
+      "E16906",
+      "E17101",
+      "E02632",
+      "E02320",
+      "E04270",
+      "E03841",
+      "E03997"
+    ],
+    "reason": "Benchmark BEZ-235+ERLOTINIB (h15), MITOMYCINE across non-BEZ/DDR partners (h16/h17), and AZD1775/BEZ-235 partner specificity within KRAS/TP53/STK11-mutant NCIH2122."
+  },
+  "summary": "10 results (49 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ERLOTINIB,NCIH2122,10.076,87.082\nBORTEZOMIB,MITOMYCINE,NCIH2122,6.72,79.828\nERLOTINIB,MITOMYCINE,NCIH2122,-0.979,64.254\nMITOMYCINE,MK-2206,NCIH2122,17.706,79.348\nMITOMYCINE,MK-8776,NCIH2122,-1.045,63.969\nAZD1775,ETOPOSIDE,NCIH2122,2.11,73.236\nAZD1775,BORTEZOMIB,NCIH2122,-13.238,77.709\nBEZ-235,MK-2206,NCIH2122,10.877,81.697\nBEZ-235,DINACICLIB,NCIH2122,4.93,80.093\nBEZ-235,GELDANAMYCIN,NCIH2122,2.843,86.327\n",
+  "ok": true,
+  "evidence": []
+}

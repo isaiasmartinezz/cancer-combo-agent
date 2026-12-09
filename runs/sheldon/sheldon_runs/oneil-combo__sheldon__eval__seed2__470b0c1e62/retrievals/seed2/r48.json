@@ -1,0 +1,11 @@
+{
+  "id": "r48",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-8776",
+    "drug_b": "GEMCITABINE"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

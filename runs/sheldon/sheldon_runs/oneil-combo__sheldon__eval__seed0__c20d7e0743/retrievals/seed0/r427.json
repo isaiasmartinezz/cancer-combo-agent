@@ -1,0 +1,11 @@
+{
+  "id": "r427",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "GELDANAMYCIN"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + GELDANAMYCIN: their drug classes together (not these exact compounds)\n\n[PMID:41282100] (2025) Synergistic Inhibition of PI3K and HSP90 Enhanced Antitumorigenic Efficacy in Adrenocortical Carcinoma.\n...Due to the unavailability of PIK75 for clinical trial, another PI3K inhibitor, BGT226, which was clinically available and demonstrated a comparable synergistic efficacy with STA9090, was validated in the ACC cell lines. RNA sequencing analysis and phenotypic studies revealed that the BGT226-STA9090 combination induced autophagy-related cell death in ACC cells, unlike the PIK75-STA9090 combination which induced caspase-dependent apoptosis and G2/M cell cycle arrest. Further antitumor efficacy was confirmed by the BGT226-STA9090 combination in human ACC xenograft model and five PDOs with different pathogenic mutations. Conclusively, the combinations of PI3K and HSP90 inhibitors were highly effective in preclinical studies, warranting a clinical trial in patients with advanced ACC.\n\n[PMID:28062368] (2017) Epothilone B-based 3-in-1 polymeric micelle for anticancer drug therapy.\n...The m-EAR achieved high levels of all three drugs in water; formed micelles with hydrodynamic diameters at ca. 30nm and released the drugs in a sustained manner in vitro at rates slower than individually loaded PEG-b-PLA micelles. In A549-derived xenograft mice, m-EAR (2.0, 15.0, and 7.5mg/kg) caused tumor regression after four weekly injections, whereas EpoB alone (2.0mg/kg) was the same as control. No severe changes in body weight relative to PBS control were observed, attesting to the safety of m-EAR. Collectively, these results suggest that m-EAR provides a simple, but effective and safe EpoB-based combination nanomedicine for cancer therapy.",
+  "ok": true,
+  "evidence": []
+}

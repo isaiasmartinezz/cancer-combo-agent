@@ -1,0 +1,11 @@
+{
+  "id": "r333",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-8776",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### MK-8776 + ZOLINZA: together\n\n[PMID:32135247] (2020) Developing effective combination therapy for pancreatic cancer: An overview.\n...Since the only therapeutic option for the over 80 percent of pancreatic cancer patients ineligible for surgical resection is chemotherapy with or without radiation, the last few decades have seen a significant effort to develop effective therapy for this disease. This review addresses preclinical and clinical efforts to identify agents that target molecular characteristics common to pancreatic tumors and to develop mechanism-based combination approaches to therapy. Some of the most promising combinations include agents that inhibit transcription dependent on BET proteins (BET bromodomain inhibitors) or that inhibit DNA repair mediated by PARP (PARP inhibitors).\n\n[PMID:23536721] (2013) The novel Chk1 inhibitor MK-8776 sensitizes human leukemia cells to HDAC inhibitors by targeting the intra-S checkpoint and DNA replication and repair.\n...Finally, the MK-8776/vorinostat regimen was active in primary acute myelogenous leukemia (AML) blasts, particularly against the CD34(+)/CD38(-)/CD123(+) population enriched for leukemia-initiating cells. In contrast, identical regimens were relatively sparing toward normal cord blood CD34(+) cells. Together, these findings indicate that the novel Chk1 inhibitor MK-8776 markedly potentiates HDACI lethality in leukemia cells displaying various genetic backgrounds through mechanisms involving disruption of the intra-S checkpoint, DNA replication, and DNA repair. They also argue that leukemic cells, including those bearing oncogenic mutations associated with poor prognosis, for example, p53 deletion/mutation or FLT3-ITD, may also be susceptible to this strategy.",
+  "ok": true,
+  "evidence": []
+}

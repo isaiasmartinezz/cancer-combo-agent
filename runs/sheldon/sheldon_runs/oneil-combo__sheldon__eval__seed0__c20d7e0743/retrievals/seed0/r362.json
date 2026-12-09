@@ -1,0 +1,22 @@
+{
+  "id": "r362",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04945",
+      "E03775",
+      "E22456",
+      "E06225",
+      "E06207",
+      "E22672",
+      "E21560",
+      "E17992",
+      "E03768",
+      "E03772"
+    ],
+    "reason": "Test h14's BEZ-235+ZOLINZA prediction in KRAS/TP53-mutant SW-620 alongside ZOLINZA non-kinase/kinase comparators (BORTEZOMIB, VINBLASTINE, PACLITAXEL, MK-2206, SUNITINIB) and BEZ-235+DASATINIB across SW-620, OVCAR3, SK-OV-3, DLD1, LNCAP, and SW837."
+  },
+  "summary": "10 results (50 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ZOLINZA,SW-620,-1.96,77.102\nBEZ-235,DASATINIB,SW-620,-11.554,63.69\nSUNITINIB,ZOLINZA,SW-620,-6.291,79.16\nBORTEZOMIB,ZOLINZA,OVCAR3,-2.753,80.525\nBORTEZOMIB,ZOLINZA,DLD1,-0.301,85.011\nVINBLASTINE,ZOLINZA,LNCAP,-2.454,83.789\nPACLITAXEL,ZOLINZA,SW837,4.072,62.393\nMK-2206,ZOLINZA,LNCAP,7.326,72.408\nBEZ-235,DASATINIB,OVCAR3,8.396,77.084\nBEZ-235,DASATINIB,SK-OV-3,11.116,78.255\n",
+  "ok": true,
+  "evidence": []
+}

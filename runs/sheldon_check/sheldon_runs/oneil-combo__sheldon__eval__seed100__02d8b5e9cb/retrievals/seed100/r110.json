@@ -1,0 +1,22 @@
+{
+  "id": "r110",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04628",
+      "E04611",
+      "E04619",
+      "E04602",
+      "E04633",
+      "E04626",
+      "E04615",
+      "E04630",
+      "E04617",
+      "E04624"
+    ],
+    "reason": "Test BEZ-235+PD325901 selectivity across the remaining 4 h3 dual-mutant lines (RKO, HCT116, NCI-H460, A2058) versus 6 single-pathway-mutant lines (SW-620, OVCAR3, LNCAP, SK-OV-3, MDAMB436, OCUBM)."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

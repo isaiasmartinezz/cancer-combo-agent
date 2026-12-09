@@ -1,0 +1,17 @@
+{
+  "id": "r467",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03256",
+      "E09886",
+      "E09847",
+      "E09548",
+      "E17647"
+    ],
+    "reason": "Test AZD1775+PACLITAXEL in NCIH2122 (direct h21 comparator) and DINACICLIB/PACLITAXEL partner benchmarks in KRAS-mutant NCIH2122 and SW837."
+  },
+  "summary": "5 results (20 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,PACLITAXEL,NCIH2122,-10.029,68.364\nDINACICLIB,MK-2206,NCIH2122,1.954,73.257\nDINACICLIB,MITOMYCINE,NCIH2122,9.396,84.21\nDINACICLIB,ERLOTINIB,SW837,4.128,71.543\nMK-2206,PACLITAXEL,NCIH2122,-0.248,70.653\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r162",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02704",
+      "E02722",
+      "E03347",
+      "E03503",
+      "E04477",
+      "E04455",
+      "E03113",
+      "E03094",
+      "E03659",
+      "E03971"
+    ],
+    "reason": "Test h3 AZD1775+cytotoxic pairs across TP53-mut (SW837, SW-620) vs TP53-WT (LNCAP), audit MK-8776+BEZ-235 outside SW837 (SW-620, HCT116), and test AZD1775+MK-8669 and BORTEZOMIB/ETOPOSIDE+BEZ-235 against h5 and h6."
+  },
+  "summary": "10 results (170 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,GEMCITABINE,LNCAP,-50.795,3.67\nAZD1775,GEMCITABINE,SW-620,8.367,80.539\nAZD1775,SN-38,SW837,12.869,54.996\nAZD1775,TOPOTECAN,SW837,4.482,58.734\nBEZ-235,MK-8776,SW-620,-39.647,58.023\nBEZ-235,MK-8776,HCT116,4.065,55.353\nAZD1775,MK-8669,SW837,12.418,49.56\nAZD1775,MK-8669,LNCAP,10.947,68.292\nBEZ-235,BORTEZOMIB,SW837,7.144,69.986\nBEZ-235,ETOPOSIDE,SW837,-4.531,57.95\n",
+  "ok": true,
+  "evidence": []
+}

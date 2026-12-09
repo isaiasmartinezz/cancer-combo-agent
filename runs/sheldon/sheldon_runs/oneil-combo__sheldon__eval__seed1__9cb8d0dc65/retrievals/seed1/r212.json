@@ -1,0 +1,11 @@
+{
+  "id": "r212",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "BEZ-235",
+    "drug_b": "ETOPOSIDE"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### BEZ-235 + ETOPOSIDE: their drug classes together (not these exact compounds)\n\n[PMID:31310053] (2019) Anti-tumor effects of PIM/PI3K/mTOR triple kinase inhibitor IBL-302 in neuroblastoma.\n...IBL-302 further enhanced the effect of the common cytotoxic chemotherapies cisplatin, doxorubicin, and etoposide. Global genome, proteome, and phospho-proteome analyses identified crucial biological processes, including cell motility and apoptosis, targeted by IBL-302 treatment. While IBL-302 treatment alone reduced tumor growth in\u00a0vivo, combination therapy with low-dose cisplatin inhibited neuroblastoma PDX growth. Complementing conventional chemotherapy treatment with PIM/PI3K/mTOR inhibition has the potential to improve clinical outcomes and reduce severe late effects in children with high-risk neuroblastoma.\n\n[PMID:25460505] (2015) DNA damage-induced S and G2/M cell cycle arrest requires mTORC2-dependent regulation of Chk1.\n...We show that inactivation of mTOR with siRNA or pharmacological inhibition of mTORC1/2 kinase prevents etoposide-induced S and G2/M cell cycle arrest. Further results show that Chk1, a key regulator of the cell cycle arrest, is important for this since ablation of mTOR prevents DNA damage-induced Chk1 phosphorylation and decreases Chk1 protein production. Furthermore, mTORC2 was essential and mTORC1 dispensable, for this role. Importantly, we show that mTORC1/2 inhibition sensitizes breast cancer cells to chemotherapy. Taken together, these results suggest that breast cancer cells may rely on mTORC2-Chk1 pathway for survival and provide evidence that mTOR kinase inhibitors may overcome resistance to DNA-damage based therapies in breast cancer.",
+  "ok": true,
+  "evidence": []
+}

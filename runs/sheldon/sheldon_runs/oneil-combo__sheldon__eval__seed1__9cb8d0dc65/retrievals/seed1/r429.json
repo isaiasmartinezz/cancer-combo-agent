@@ -1,0 +1,22 @@
+{
+  "id": "r429",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03122",
+      "E03154",
+      "E03138",
+      "E03142",
+      "E14025",
+      "E14038",
+      "E14016",
+      "E18728",
+      "E20746",
+      "E10928"
+    ],
+    "reason": "Test crosslinker-free AZD1775 + MK-8776 across remaining TP53-WT/BRAF/EGFR/TP53-POLQ lines and benchmark alternative crosslinker-free MK-8776 partners (GEMCITABINE, MK-4827, ZOLINZA, DOXORUBICIN) in ES2, VCAP, OVCAR3, and MDAMB436."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

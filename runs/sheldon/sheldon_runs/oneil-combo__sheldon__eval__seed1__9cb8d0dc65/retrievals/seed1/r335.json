@@ -1,0 +1,11 @@
+{
+  "id": "r335",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "TEMOZOLOMIDE",
+    "drug_b": "ZOLINZA"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### TEMOZOLOMIDE + ZOLINZA: together\n\n[PMID:38596718] (2024) Vorinostat, temozolomide or bevacizumab with irradiation and maintenance BEV/TMZ in pediatric high-grade glioma: A Children's Oncology Group Study.\n...Patients with telomerase- and alternative lengthening of telomeres (ALT)-negative tumors (n\u2005=\u20054) had an EFS of 100%, significantly greater than those with ALT or telomerase, or both (P\u2005=\u2005.002). While there was no difference in outcomes based on TERT expression, high TERC expression was associated with inferior survival independent of the telomere maintenance mechanism (P\u2005=\u2005.0012). Chemoradiotherapy with vorinostat or bevacizumab is not superior to temozolomide in children with newly diagnosed HGG. Patients with telomerase- and ALT-negative tumors had higher EFS suggesting that, if reproduced, mechanism of telomere maintenance should be considered in molecular-risk stratification in future studies.\n\n[PMID:23440592] (2013) Gliomas in children.\n...Approximately 80\u00a0% of childhood brainstem gliomas arise within the pons as diffuse intrinsic pontine gliomas (DIPG). When biopsied, these are usually HGGs and carry a dismal prognosis. Standard therapy is focal radiation (54-58\u00a0Gy), preferably on a clinical trial testing concurrent chemotherapy or biologic agent. No standard chemotherapy agent has impacted survival. The remaining 20\u00a0% of brainstem gliomas are low-grade, arise in the midbrain, dorsal medulla, or cervicomedullary junction, and are indolent in nature with a much better prognosis. Improvement in the outcome of all childhood gliomas will require increased knowledge of the underlying biology of these tumors, in order to treat with more biologically based and precise therapies.",
+  "ok": true,
+  "evidence": []
+}

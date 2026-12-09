@@ -1,0 +1,22 @@
+{
+  "id": "r109",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E13369",
+      "E13362",
+      "E13353",
+      "E13351",
+      "E21395",
+      "E13400",
+      "E13403",
+      "E10631",
+      "E10634",
+      "E12230"
+    ],
+    "reason": "Test PACLITAXEL, DOXORUBICIN, and ETOPOSIDE non-HDACi baselines across chromatin-modifier-mutant (SW-620, MDAMB436, LNCAP, RKO) vs wild-type (OV90, OVCAR3) lines while refreshing the shortlist for ZOLINZA and MRK-003."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

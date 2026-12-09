@@ -1,0 +1,22 @@
+{
+  "id": "r330",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E14009",
+      "E16622",
+      "E20366",
+      "E04054",
+      "E04042",
+      "E04033",
+      "E02699",
+      "E02266",
+      "E20713",
+      "E03869"
+    ],
+    "reason": "Benchmark BEZ-235 and MK-8776 against nucleotide-depletion (gemcitabine, methotrexate), WEE1 (AZD1775), HDACi (ZOLINZA), and DNA-damage/mitotic partners in ES2, MSTO, VCAP, PA1, and CAOV3 to test h17's mechanistic specificity and cross-line scope."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

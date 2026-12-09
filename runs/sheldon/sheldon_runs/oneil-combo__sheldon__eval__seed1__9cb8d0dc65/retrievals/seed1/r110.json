@@ -1,0 +1,22 @@
+{
+  "id": "r110",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17351",
+      "E17339",
+      "E06911",
+      "E21341",
+      "E04922",
+      "E03596",
+      "E01529",
+      "E17285",
+      "E06903",
+      "E04951"
+    ],
+    "reason": "Test whether MITOMYCINE+ZOLINZA rescues MAPK-WT UWB1289 and BRAF-mut OV90, test class neighbors of crosslinker+HDACi (CARBOPLATIN/OXALIPLATIN+ZOLINZA), HDACi+targeted neighbors (BEZ-235/AZD1775+ZOLINZA across ovary and prostate), and high-uncertainty ES2 pairs (ABT-888/TEMOZOLOMIDE+MITOMYCINE)."
+  },
+  "summary": "10 results (190 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMITOMYCINE,ZOLINZA,UWB1289,5.398,65.146\nMITOMYCINE,ZOLINZA,OV90,1.964,63.635\nCARBOPLATIN,ZOLINZA,ES2,-0.952,64.212\nOXALIPLATIN,ZOLINZA,ES2,-5.609,57.122\nBEZ-235,ZOLINZA,ES2,3.701,73.605\nAZD1775,ZOLINZA,ES2,1.754,71.717\nABT-888,MITOMYCINE,ES2,-42.199,50.788\nMITOMYCINE,TEMOZOLOMIDE,ES2,4.498,63.627\nCARBOPLATIN,ZOLINZA,A2058,3.209,64.123\nBEZ-235,ZOLINZA,VCAP,7.826,65.268\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r324",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04483",
+      "E04446",
+      "E04450",
+      "E02299",
+      "E03703",
+      "E04054",
+      "E04025",
+      "E14009",
+      "E03625",
+      "E03691"
+    ],
+    "reason": "Test BEZ-235 + MK-8776 in VCAP and cross-lineage lines (A2058, CAOV3) alongside head-to-head WEE1, platinum, and gemcitabine partner comparators in VCAP, ES2, and PA1 to evaluate h17."
+  },
+  "summary": "not on the latest shortlist: ['E02299', 'E03625', 'E03691', 'E03703', 'E04025']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

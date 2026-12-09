@@ -1,0 +1,22 @@
+method,group,picks,share_of_picks,strong,hit_rate
+SHELDON,famous,126,0.175,17,0.135
+SHELDON,mixed,414,0.575,91,0.22
+SHELDON,obscure,180,0.25,71,0.394
+Agent + literature,famous,215,0.299,39,0.181
+Agent + literature,mixed,385,0.535,85,0.221
+Agent + literature,obscure,120,0.167,41,0.342
+"Agent, no literature",famous,188,0.261,25,0.133
+"Agent, no literature",mixed,403,0.56,82,0.203
+"Agent, no literature",obscure,129,0.179,50,0.388
+Bayesian optimization,famous,327,0.454,37,0.113
+Bayesian optimization,mixed,350,0.486,74,0.211
+Bayesian optimization,obscure,43,0.06,12,0.279
+Random from shortlist,famous,151,0.21,15,0.099
+Random from shortlist,mixed,430,0.597,80,0.186
+Random from shortlist,obscure,139,0.193,49,0.353
+Random,famous,240,0.333,10,0.042
+Random,mixed,400,0.556,14,0.035
+Random,obscure,80,0.111,2,0.025
+Whole screen,famous,5945,0.352,250,0.042
+Whole screen,mixed,9048,0.535,473,0.052
+Whole screen,obscure,1914,0.113,121,0.063

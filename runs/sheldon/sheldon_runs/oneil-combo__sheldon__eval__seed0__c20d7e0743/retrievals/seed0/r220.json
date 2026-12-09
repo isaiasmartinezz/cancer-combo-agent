@@ -1,0 +1,22 @@
+{
+  "id": "r220",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04576",
+      "E03932",
+      "E03640",
+      "E04927",
+      "E03952",
+      "E04186",
+      "E04030",
+      "E03619",
+      "E02333",
+      "E04435"
+    ],
+    "reason": "Run h10's primary LNCAP spindle arm (E04576: BEZ-235+PACLITAXEL) and SW837 comparator (E03932: BEZ-235+ERLOTINIB) alongside matched LNCAP, SW-620, and SW837 comparators and cross-line controls from the current shortlist."
+  },
+  "summary": "10 results (154 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,PACLITAXEL,LNCAP,-0.197,74.918\nBEZ-235,ERLOTINIB,SW837,8.989,71.179\nBEZ-235,BORTEZOMIB,LNCAP,7.238,85.355\nBEZ-235,ZOLINZA,LNCAP,7.895,80.766\nBEZ-235,ETOPOSIDE,LNCAP,6.436,72.252\nBEZ-235,METHOTREXATE,LNCAP,-0.302,71.007\nBEZ-235,GEMCITABINE,LNCAP,6.776,76.993\nAZD1775,ZOLINZA,SW-620,-1.807,78.886\nAZD1775,BORTEZOMIB,SW837,4.513,51.835\nBEZ-235,MK-8669,SK-OV-3,21.941,72.821\n",
+  "ok": true,
+  "evidence": []
+}

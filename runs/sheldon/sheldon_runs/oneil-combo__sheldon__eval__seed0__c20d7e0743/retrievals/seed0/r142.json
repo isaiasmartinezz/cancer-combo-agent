@@ -1,0 +1,22 @@
+{
+  "id": "r142",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E02286",
+      "E04429",
+      "E04435",
+      "E02294",
+      "E04411",
+      "E04423",
+      "E04442",
+      "E02290",
+      "E04626",
+      "E03846"
+    ],
+    "reason": "Test BEZ-235+MK-8669 and AZD1775+BEZ-235 across h6 target lines (OVCAR3, OCUBM, SK-OV-3, SW837, CAOV3, MSTO, UWB1289) plus OVCAR3 comparators."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

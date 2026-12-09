@@ -1,0 +1,22 @@
+{
+  "id": "r114",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04345",
+      "E04363",
+      "E04352",
+      "E04347",
+      "E04337",
+      "E04359",
+      "E04336",
+      "E04335",
+      "E04334",
+      "E03863"
+    ],
+    "reason": "Test BEZ-235 + MK-4827 across all 9 available shortlist cell lines (including MSTO, PTEN-mutant UACC62, AKT2-amplified OV90, and diverse MSS tissues) plus top-shortlisted BEZ-235 + DOXORUBICIN in A375 as a comparator."
+  },
+  "summary": "not on the latest shortlist: ['E03863', 'E04334', 'E04335', 'E04336', 'E04337']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r457",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04409",
+      "E03838",
+      "E04657",
+      "E04816",
+      "E04036",
+      "E04153",
+      "E04504",
+      "E11524",
+      "E16903",
+      "E16917"
+    ],
+    "reason": "Benchmark BEZ-235 partners (MK-8669 in A375; DINACICLIB and SN-38 in MSTO; TOPOTECAN, GEMCITABINE, METFORMIN, MRK-003 in NCIH2122) and test MK-2206 substitution with ERLOTINIB (NCIH2122) and MITOMYCINE (MSTO, SKMES1) across h18 cell lines."
+  },
+  "summary": "not on the latest shortlist: ['E03838', 'E04036', 'E04153', 'E04409', 'E04504']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

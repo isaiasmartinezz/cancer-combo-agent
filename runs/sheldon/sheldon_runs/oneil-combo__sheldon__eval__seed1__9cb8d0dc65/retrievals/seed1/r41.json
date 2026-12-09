@@ -1,0 +1,22 @@
+{
+  "id": "r41",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E17160",
+      "E17168",
+      "E17179",
+      "E17195",
+      "E17175",
+      "E17184",
+      "E17194",
+      "E17169",
+      "E04621",
+      "E01919"
+    ],
+    "reason": "Test MITOMYCINE+PD325901 across all six h1 target lines plus UACC62 (SN-38 comparator line) and HCT116 (colon/MSI), alongside two PD325901 class neighbors (BEZ-235, ABT-888) in matched MAPK-mutant lines."
+  },
+  "summary": "10 results (230 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nMITOMYCINE,PD325901,A2058,16.781,77.499\nMITOMYCINE,PD325901,ES2,9.993,69.234\nMITOMYCINE,PD325901,NCIH2122,16.829,77.895\nMITOMYCINE,PD325901,UWB1289,-0.117,40.221\nMITOMYCINE,PD325901,MDAMB436,-1.63,43.629\nMITOMYCINE,PD325901,OVCAR3,5.786,28.626\nMITOMYCINE,PD325901,UACC62,1.045,58.751\nMITOMYCINE,PD325901,HCT116,2.045,59.238\nBEZ-235,PD325901,NCIH2122,11.676,77.884\nABT-888,PD325901,ES2,-34.957,26.66\n",
+  "ok": true,
+  "evidence": []
+}

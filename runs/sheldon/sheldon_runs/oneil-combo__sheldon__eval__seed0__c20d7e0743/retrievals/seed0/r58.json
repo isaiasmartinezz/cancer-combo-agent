@@ -1,0 +1,22 @@
+{
+  "id": "r58",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04002",
+      "E03982",
+      "E03987",
+      "E03995",
+      "E04431",
+      "E04411",
+      "E04432",
+      "E03837",
+      "E03841",
+      "E03847"
+    ],
+    "reason": "Sample shortlisted BEZ-235 pairs across TP53-mutant/PI3K-altered and TP53-wild-type lines to find strong hits and update the shortlist toward checkpoint-cytotoxic pairs for h3."
+  },
+  "summary": "not on the latest shortlist: ['E03837', 'E03841', 'E03847', 'E03982', 'E03987']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,812 @@
+{
+ "predictions": [
+  {
+   "hypothesis_id": "H1",
+   "drugs": [
+    "MITOMYCINE",
+    "PD325901"
+   ],
+   "statement": "MITOMYCINE and PD325901 will achieve high joint scores in KRAS-mutant cancer cell lines because MEK1/2 inhibition suppresses MAPK survival signaling during DNA cross-linking damage.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the only untested lines carrying a KRAS mutation that could sensitize cells to combined mitomycin C DNA damage and MEK1/2 inhibition."
+  },
+  {
+   "hypothesis_id": "H4",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 and PD325901 will achieve moderate-to-high joint scores in KRAS-mutant cell lines regardless of PI3K co-alteration status, as PI3K-wild-type NCIH2122 was the best-responding line among the two tested so far.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) harbor KRAS mutations matching the responder feature for dual PI3K/mTOR and MEK1/2 blockade."
+  },
+  {
+   "hypothesis_id": "H6",
+   "drugs": [
+    "MITOMYCINE",
+    "PD325901"
+   ],
+   "statement": "MITOMYCINE and PD325901 will achieve high joint scores in BRAF V600E-mutant cell lines because MEK1/2 inhibition blocks constitutive RAF-MEK-ERK survival signaling during mitomycin C-induced DNA cross-linking.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested cell lines harboring BRAF V600E, which drives constitutive MAPK signaling targeted by PD325901 during mitomycin C treatment."
+  },
+  {
+   "hypothesis_id": "H7",
+   "drugs": [
+    "AZD1775",
+    "MITOMYCINE"
+   ],
+   "statement": "AZD1775 and MITOMYCINE will score high in TP53-mutant or p53-deficient cell lines because WEE1 inhibition abrogates the G2/M checkpoint and forces cells with mitomycin C-induced DNA damage into lethal mitosis.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) carry TP53 missense mutations that compromise G1 checkpoint control and sensitize cells to WEE1 inhibition plus mitomycin C."
+  },
+  {
+   "hypothesis_id": "H10",
+   "drugs": [
+    "AZD1775",
+    "PACLITAXEL"
+   ],
+   "statement": "AZD1775 and PACLITAXEL will achieve a high joint score in TP53 missense-mutant cells such as VCAP because WEE1 inhibition forces G1-checkpoint-deficient cells into premature mitosis during paclitaxel-induced microtubule disruption.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations that should confer vulnerability to forced mitotic entry from AZD1775 plus paclitaxel."
+  },
+  {
+   "hypothesis_id": "H11",
+   "drugs": [
+    "MITOMYCINE",
+    "MK-2206"
+   ],
+   "statement": "MITOMYCINE and MK-2206 will score high in PTEN-mutant cell lines such as A2058 because AKT inhibition blocks hyperactive PI3K/AKT survival signaling during mitomycin C DNA damage.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line with a PTEN mutation (L108R), which activates PI3K/AKT survival signaling targeted by MK-2206 during mitomycin C DNA damage."
+  },
+  {
+   "hypothesis_id": "H12",
+   "drugs": [
+    "BORTEZOMIB",
+    "MITOMYCINE"
+   ],
+   "statement": "BORTEZOMIB and MITOMYCINE will achieve high joint scores in Non-Small Cell Lung Carcinoma cell lines because elevated NQO1 bioactivates mitomycin C while proteasome inhibition blocks NF-kB survival signaling and induces ROS-mediated apoptosis.",
+   "responder_feature": "Non-Small Cell Lung Carcinoma",
+   "status": "open",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 (Non-Small Cell Lung Carcinoma) and NCIH520 (Squamous Cell Lung Carcinoma, an NSCLC subtype) match the non-small cell lung cancer responder feature."
+  },
+  {
+   "hypothesis_id": "H13",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB and MITOMYCINE will score high in BRAF V600E and TP53-mutant cell lines because CDK1/2/5/9 inhibition blocks cell-cycle progression and survival transcription during mitomycin C-induced DNA cross-linking.",
+   "responder_feature": "BRAF V600E and TP53 mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 (BRAF V600E, TP53 R273H) and RPMI7951 (BRAF V600E, TP53 S166*) are the only untested lines with both BRAF V600E and a TP53 mutation."
+  },
+  {
+   "hypothesis_id": "H19",
+   "drugs": [
+    "MK-2206",
+    "PD325901"
+   ],
+   "statement": "MK-2206 and PD325901 will achieve a high joint score in A2058 and other cells with co-occurring MAPK and PI3K/AKT pathway alterations by simultaneously blocking both survival pathways.",
+   "responder_feature": "co-occurring MAPK and PI3K/AKT alterations",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "LOVO",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "HT29 (BRAF V600E, PIK3CA P449T), LOVO (KRAS G13D, PIK3CB E1051K), and UWB1289+BRCA1 (NF1 mutation, PIK3CA amplification) harbor co-occurring MAPK and PI3K/AKT pathway alterations."
+  },
+  {
+   "hypothesis_id": "H20",
+   "drugs": [
+    "BEZ-235",
+    "MK-2206"
+   ],
+   "statement": "BEZ-235 and MK-2206 will achieve a high joint score in PIK3CA- or PTEN-mutant cell lines such as A2058 by vertically inhibiting PI3K, AKT, and mTOR to prevent feedback pathway reactivation.",
+   "responder_feature": "PIK3CA or PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "ZR751"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), and ZR751 (PTEN L108R) are the untested lines carrying PIK3CA or PTEN mutations."
+  },
+  {
+   "hypothesis_id": "H24",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 and MITOMYCINE will achieve high joint scores across tumor cell lines regardless of PIK3CA mutation or amplification status because dual PI3K/mTOR inhibition blocks survival signaling that buffers cells against DNA cross-linking damage.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H25",
+   "drugs": [
+    "MITOMYCINE",
+    "ZOLINZA"
+   ],
+   "statement": "MITOMYCINE and ZOLINZA will achieve high joint scores across multiple lineages including non-small cell lung cancer, ovarian, and melanoma lines, potentially enhanced in NSCLC by NQO1-mediated mitomycin C bioactivation and HDAC-inhibitor suppression of lineage-specific cell-cycle and stress-response programs.",
+   "responder_feature": "non-small cell lung cancer",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 (Non-Small Cell Lung Carcinoma) and NCIH520 (Squamous Cell Lung Carcinoma, an NSCLC subtype) represent non-small cell lung cancer among the untested lines."
+  },
+  {
+   "hypothesis_id": "H26",
+   "drugs": [
+    "SORAFENIB",
+    "ZOLINZA"
+   ],
+   "statement": "SORAFENIB and ZOLINZA will score high in BRAF V600E-mutant ES2 cells by pairing RAF kinase inhibition with HDAC-inhibitor suppression of adaptive survival transcription.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry the BRAF V600E mutation targeted by sorafenib alongside HDAC inhibition by ZOLINZA."
+  },
+  {
+   "hypothesis_id": "H30",
+   "drugs": [
+    "AZD1775",
+    "ZOLINZA"
+   ],
+   "statement": "AZD1775 and ZOLINZA will achieve high joint scores in TP53 missense-mutant cell lines such as VCAP, A2058, and OVCAR3 because combined WEE1 and HDAC inhibition induces replication stress, impairs homologous recombination, and triggers S-phase apoptosis.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) have TP53 missense mutations that sensitize cells to combined WEE1 and HDAC inhibition."
+  },
+  {
+   "hypothesis_id": "H31",
+   "drugs": [
+    "BEZ-235",
+    "MK-8776"
+   ],
+   "statement": "BEZ-235 and MK-8776 will achieve a high joint score in ATM-mutant cell lines such as HT144 because dual PI3K/mTOR and CHK1 inhibition removes both survival signaling and checkpoint protection under defective DNA damage response.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics carry an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H42",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "statement": "BEZ-235 and L778123 will achieve high joint scores in BRAF V600E-mutant cell lines because dual PI3K/mTOR blockade and protein prenylation inhibition co-suppress survival signaling downstream of oncogenic BRAF.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the only untested lines harboring BRAF V600E, matching the responder feature for BEZ-235 plus L778123."
+  },
+  {
+   "hypothesis_id": "H47",
+   "drugs": [
+    "AZD1775",
+    "BEZ-235"
+   ],
+   "statement": "AZD1775 and BEZ-235 will achieve a high joint score in BRAF V600E-mutant lines including shortlisted ES2 because WEE1 inhibition forces premature mitosis while PI3K/mTOR blockade suppresses survival signaling.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E, matching the responder feature for combined WEE1 and PI3K/mTOR inhibition."
+  },
+  {
+   "hypothesis_id": "H48",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 and BORTEZOMIB will achieve high joint scores in BRAF V600E-mutant cell lines because dual PI3K/mTOR and 26S proteasome inhibition overwhelms survival signaling and proteostasis.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E, which matches the responder feature for BEZ-235 plus bortezomib."
+  },
+  {
+   "hypothesis_id": "H49",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 and BORTEZOMIB may achieve high joint scores in ovarian cancer cell lines such as ES2 due to general sensitivity to combined PI3K/mTOR and proteasome blockade, though ovarian-specific heightened sensitivity is not established.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the only ovarian carcinoma lines among the untested panel."
+  },
+  {
+   "hypothesis_id": "H52",
+   "drugs": [
+    "BEZ-235",
+    "L778123"
+   ],
+   "statement": "BEZ-235 and L778123 will achieve high joint scores across multiple cell lines, not restricted to PIK3CA H1047R mutants, by co-suppressing PI3K/mTOR signaling and prenylation-dependent small GTPases.",
+   "responder_feature": "PIK3CA H1047R",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines carry the specific PIK3CA H1047R mutation."
+  },
+  {
+   "hypothesis_id": "H54",
+   "drugs": [
+    "BEZ-235",
+    "VINBLASTINE"
+   ],
+   "statement": "BEZ-235 and VINBLASTINE will achieve high joint scores in BRAF V600E-mutant cell lines by combining PI3K/mTOR survival-pathway blockade with microtubule disruption to drive FOXO nuclear accumulation and apoptosis.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the untested lines with BRAF V600E, matching the responder feature for BEZ-235 plus vinblastine."
+  },
+  {
+   "hypothesis_id": "H61",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB and MITOMYCINE will achieve high joint scores in TP53 missense-mutant cell lines such as ES2 because CDK1/2/5/9 inhibition impairs cell-cycle progression and survival responses during mitomycin C-induced DNA cross-linking.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations that match the responder feature for dinaciclib plus mitomycin C."
+  },
+  {
+   "hypothesis_id": "H63",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 and DOXORUBICIN will achieve high joint scores in ovarian cancer cell lines such as ES2 because dual PI3K/mTOR inhibition suppresses survival signaling that buffers tumor cells against topoisomerase II-mediated DNA damage.",
+   "responder_feature": "ovarian tissue",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H64",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 and PD325901 will achieve high joint scores in BRAF V600E-mutant cell lines such as ES2 by simultaneously blocking oncogenic MAPK signaling and compensatory PI3K/mTOR survival pathways.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E, matching the responder feature for dual PI3K/mTOR and MEK1/2 inhibition."
+  },
+  {
+   "hypothesis_id": "H65",
+   "drugs": [
+    "AZD1775",
+    "BORTEZOMIB"
+   ],
+   "statement": "AZD1775 and BORTEZOMIB will achieve high joint scores in TP53 missense-mutant cell lines such as ES2 and VCAP because WEE1 inhibition abrogates the G2/M checkpoint and sensitizes p53-compromised cells to proteasome-inhibition-induced proteotoxic stress.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) carry TP53 missense mutations matching the responder feature for AZD1775 plus bortezomib."
+  },
+  {
+   "hypothesis_id": "H66",
+   "drugs": [
+    "BEZ-235",
+    "VINORELBINE"
+   ],
+   "statement": "BEZ-235 and VINORELBINE will achieve high joint scores in BRAF V600E-mutant cell lines because dual PI3K/mTOR blockade suppresses compensatory survival signaling during vinca alkaloid-induced microtubule disruption.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the untested lines harboring BRAF V600E for BEZ-235 plus vinorelbine."
+  },
+  {
+   "hypothesis_id": "H67",
+   "drugs": [
+    "AZD1775",
+    "SN-38"
+   ],
+   "statement": "AZD1775 and SN-38 will achieve a high joint score in TP53 missense-mutant cell lines such as VCAP because WEE1 inhibition abrogates the G2/M checkpoint to force lethal mitosis after topoisomerase I-induced DNA damage.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) have TP53 missense mutations matching the responder feature for AZD1775 plus SN-38."
+  },
+  {
+   "hypothesis_id": "H68",
+   "drugs": [
+    "AZD1775",
+    "VINBLASTINE"
+   ],
+   "statement": "AZD1775 and VINBLASTINE will achieve a high joint score in TP53 missense-mutant cell lines such as VCAP because WEE1 inhibition forces G1-checkpoint-deficient cells into premature mitosis during microtubule disruption.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) carry TP53 missense mutations matching the responder feature for AZD1775 plus vinblastine."
+  },
+  {
+   "hypothesis_id": "H72",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 and PD325901 will achieve high joint scores in BRAF V600E-mutant cell lines such as shortlisted HT144 because dual PI3K/mTOR and MEK1/2 blockade suppresses both survival and MAPK signaling.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E, matching the responder feature for BEZ-235 plus PD325901."
+  },
+  {
+   "hypothesis_id": "H75",
+   "drugs": [
+    "BORTEZOMIB",
+    "MITOMYCINE"
+   ],
+   "statement": "BORTEZOMIB and MITOMYCINE will achieve high joint scores in TP53 missense-mutant cell lines such as shortlisted A2058 because proteasome inhibition impairs survival and DNA-repair responses during mitomycin C-induced DNA cross-linking.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) harbor TP53 missense mutations matching the responder feature for bortezomib plus mitomycin C."
+  },
+  {
+   "hypothesis_id": "H77",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 and BORTEZOMIB will achieve high joint scores across MAPK-activated (KRAS-, BRAF-, or MAP2K1-mutant) cell lines such as SW-620 and ES2 because dual PI3K/mTOR blockade suppresses survival signaling during proteasome-inhibitor-induced proteotoxic stress.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested lines with KRAS mutations."
+  },
+  {
+   "hypothesis_id": "H78",
+   "drugs": [
+    "BEZ-235",
+    "ZOLINZA"
+   ],
+   "statement": "BEZ-235 and ZOLINZA will achieve high joint scores in KRAS- or BRAF-mutant cell lines such as shortlisted SW-620 because dual PI3K/mTOR and HDAC inhibition co-suppresses compensatory survival signaling.",
+   "responder_feature": "KRAS or BRAF mutation",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "LOVO",
+    "NCIH23",
+    "RPMI7951",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (BRAF V600E), LOVO (KRAS G13D), NCIH23 (KRAS G12C), RPMI7951 (BRAF V600E), and SKMEL30 (BRAF D287H, E275K) all carry KRAS or BRAF mutations."
+  },
+  {
+   "hypothesis_id": "H85",
+   "drugs": [
+    "MITOMYCINE",
+    "PD325901"
+   ],
+   "statement": "MITOMYCINE and PD325901 achieved a high joint score in HT144 (0.805), which carries both ATM W2845* and BRAF V600E, but its overall score across 12 tested lines is modest (0.463) and does not yet support broad sensitivity in BRAF-wild-type, ATM-mutant lines such as LNCAP and SK-OV-3.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H86",
+   "drugs": [
+    "BEZ-235",
+    "PD325901"
+   ],
+   "statement": "BEZ-235 and PD325901 may achieve high joint scores in PIK3R1-mutant cell lines such as LNCAP and MDAMB436 by general pharmacology, though the pair's top observed responder (HT144, joint 0.917) lacks a PIK3R1 mutation and instead harbors BRAF V600E.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics carry a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H91",
+   "drugs": [
+    "PD325901",
+    "VINORELBINE"
+   ],
+   "statement": "PD325901 and VINORELBINE will score high in BRAF V600E-mutant cell lines such as HT144 by combining MEK1/2 inhibition with mitotic spindle disruption.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E, matching the responder feature for PD325901 plus vinorelbine."
+  },
+  {
+   "hypothesis_id": "H103",
+   "drugs": [
+    "PD325901",
+    "VINBLASTINE"
+   ],
+   "statement": "PD325901 and VINBLASTINE may achieve high joint scores in BRAF V600E-mutant cell lines such as HT144 by pairing MEK1/2 blockade of constitutive MAPK signaling with mitotic spindle disruption.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E, matching the responder feature for PD325901 plus vinblastine."
+  },
+  {
+   "hypothesis_id": "H107",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 and SORAFENIB will achieve high joint scores in BRAF V600E-mutant cell lines by concurrently blocking RAF/MAPK and PI3K/mTOR survival signaling.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 are the untested lines with BRAF V600E, matching the responder feature for BEZ-235 plus sorafenib."
+  },
+  {
+   "hypothesis_id": "H108",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 and SORAFENIB may achieve high joint scores in cell lines with PIK3CA mutation or amplification by pairing PI3K/mTOR blockade with RAF inhibition, though PIK3CA-altered lines remain untested and the only responder so far (HT144) is PIK3CA-wild-type.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) harbor PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H110",
+   "drugs": [
+    "MK-2206",
+    "ZOLINZA"
+   ],
+   "statement": "MK-2206 and ZOLINZA may achieve high joint scores in PIK3R1-mutant cell lines (LNCAP, MDAMB436, OVCAR3) via AKT and HDAC inhibition, though PIK3R1-mutant lines remain untested and the top responder (VCAP) lacks PIK3R1 mutation.",
+   "responder_feature": "PIK3R1 mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics carry a PIK3R1 mutation."
+  },
+  {
+   "hypothesis_id": "H111",
+   "drugs": [
+    "ABT-888",
+    "BEZ-235"
+   ],
+   "statement": "ABT-888 and BEZ-235 may achieve high joint scores in ATM-mutant cell lines (HCT116, HT144, LNCAP, SK-OV-3) by combining PARP inhibition with PI3K/mTOR blockade, though this pair is untested and BEZ-235 was strongly antagonistic with MK-8776 and CYCLOPHOSPHAMIDE in HT144.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics harbor an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H114",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 and BORTEZOMIB may score high in PIK3CA-mutant or PIK3CA-amplified cell lines such as shortlisted RKO and HCT116 via dual PI3K/mTOR and proteasome blockade, though the top responder so far (ES2) lacks any PIK3CA alteration.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H118",
+   "drugs": [
+    "BEZ-235",
+    "GEMCITABINE"
+   ],
+   "statement": "BEZ-235 and GEMCITABINE may score high in PTEN-mutant cell lines such as shortlisted UACC62 and LNCAP, though PTEN-mutant lines remain untested and the sole tested responder so far (HT144) is PTEN wild-type.",
+   "responder_feature": "PTEN mutation",
+   "status": "open",
+   "predicted_responders": [
+    "ZR751"
+   ],
+   "reason": "ZR751 is the only untested cell line carrying a PTEN mutation (L108R)."
+  },
+  {
+   "hypothesis_id": "H121",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 and DOXORUBICIN may achieve high joint scores in HT144 cells, although BEZ-235 synergy with DNA-damaging agents is agent-dependent in HT144 and not restricted to ATM-mutant lines.",
+   "responder_feature": "ATM mutation",
+   "status": "supported",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics carry an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H123",
+   "drugs": [
+    "ETOPOSIDE",
+    "ZOLINZA"
+   ],
+   "statement": "ETOPOSIDE and ZOLINZA will achieve high joint scores in ovarian cancer cell lines such as shortlisted PA1 and SK-OV-3 because HDAC inhibition impairs DNA repair to sensitize ovarian cells to topoisomerase II-mediated DNA breaks.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H124",
+   "drugs": [
+    "BEZ-235",
+    "PACLITAXEL"
+   ],
+   "statement": "BEZ-235 and PACLITAXEL may achieve high joint scores in HT144 cells because BEZ-235 combined with the tubulin inhibitor VINORELBINE peaked in HT144, though the proposed PI3K/mTOR mitotic-survival mechanism does not specifically require BRAF V600E.",
+   "responder_feature": "BRAF V600E",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 carry BRAF V600E, matching the responder feature for BEZ-235 plus paclitaxel."
+  },
+  {
+   "hypothesis_id": "H125",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 and DOXORUBICIN will achieve high joint scores in BRAF V600E-mutant cell lines because dual PI3K/mTOR inhibition blocks survival signaling that protects cells from topoisomerase II-mediated DNA damage.",
+   "responder_feature": "BRAF V600E",
+   "status": "supported",
+   "predicted_responders": [
+    "HT29",
+    "RPMI7951"
+   ],
+   "reason": "HT29 and RPMI7951 harbor BRAF V600E, matching the responder feature for BEZ-235 plus doxorubicin."
+  },
+  {
+   "hypothesis_id": "H126",
+   "drugs": [
+    "BEZ-235",
+    "DOXORUBICIN"
+   ],
+   "statement": "BEZ-235 and DOXORUBICIN may achieve high joint scores in cell lines with PIK3CA mutation or amplification such as shortlisted SK-OV-3, HCT116, and T-47D, though the only high-scoring line so far (HT144) is PIK3CA-wild-type.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) have PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H131",
+   "drugs": [
+    "BEZ-235",
+    "SORAFENIB"
+   ],
+   "statement": "BEZ-235 and SORAFENIB may achieve high joint scores in PIK3CA-altered cell lines such as HCT116 and CAOV3 via dual PI3K/mTOR and RAF/RTK blockade, though PIK3CA-altered lines remain untested and the only high-scoring responder so far (HT144, joint 1.154) is PIK3CA-wild-type and BRAF V600E-mutant.",
+   "responder_feature": "PIK3CA mutation or amplification",
+   "status": "supported",
+   "predicted_responders": [
+    "A2780",
+    "HT29",
+    "NCIH520",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 (PIK3CA E365K), HT29 (PIK3CA P449T), NCIH520 (PIK3CA amplification), and UWB1289+BRCA1 (PIK3CA amplification) carry PIK3CA mutations or amplifications."
+  },
+  {
+   "hypothesis_id": "H133",
+   "drugs": [
+    "BEZ-235",
+    "MITOMYCINE"
+   ],
+   "statement": "BEZ-235 and MITOMYCINE may achieve high joint scores in non-small cell lung cancer lines such as NCIH1650 and SKMES1 via NQO1-mediated mitomycin C bioactivation and PI3K/mTOR blockade, though top responders so far are melanoma (HT144) and ovarian (PA1, ES2) lines and NQO1 levels in the NSCLC lines are unmeasured.",
+   "responder_feature": "non-small cell lung cancer",
+   "status": "supported",
+   "predicted_responders": [
+    "NCIH23",
+    "NCIH520"
+   ],
+   "reason": "NCIH23 (Non-Small Cell Lung Carcinoma) and NCIH520 (Squamous Cell Lung Carcinoma, an NSCLC subtype) represent non-small cell lung cancer among the untested lines."
+  },
+  {
+   "hypothesis_id": "H134",
+   "drugs": [
+    "BEZ-235",
+    "BORTEZOMIB"
+   ],
+   "statement": "BEZ-235 and BORTEZOMIB will achieve high joint scores in ovarian cancer cell lines such as shortlisted PA1 and SK-OV-3 because PI3K/mTOR inhibition blocks pro-survival signaling triggered by proteasome inhibition.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H136",
+   "drugs": [
+    "DINACICLIB",
+    "MITOMYCINE"
+   ],
+   "statement": "DINACICLIB and MITOMYCINE will achieve high joint scores in ATM-mutant cell lines such as shortlisted HT144 because CDK inhibition impairs compensatory DNA repair and survival transcription in cells already lacking ATM-mediated double-strand break repair.",
+   "responder_feature": "ATM mutation",
+   "status": "open",
+   "predicted_responders": [],
+   "reason": "None of the untested cell lines with known genetics carry an ATM mutation."
+  },
+  {
+   "hypothesis_id": "H137",
+   "drugs": [
+    "AZD1775",
+    "DOXORUBICIN"
+   ],
+   "statement": "AZD1775 and DOXORUBICIN will achieve high joint scores in TP53-missense-mutant cell lines such as shortlisted VCAP because WEE1 inhibition abrogates the G2/M checkpoint to force premature mitotic entry after doxorubicin-induced DNA damage.",
+   "responder_feature": "TP53 missense mutation",
+   "status": "open",
+   "predicted_responders": [
+    "HT29",
+    "NCIH23",
+    "SKMEL30"
+   ],
+   "reason": "HT29 (R273H), NCIH23 (M246I), and SKMEL30 (R273H) carry TP53 missense mutations matching the responder feature for AZD1775 plus doxorubicin."
+  },
+  {
+   "hypothesis_id": "H139",
+   "drugs": [
+    "DOXORUBICIN",
+    "ZOLINZA"
+   ],
+   "statement": "DOXORUBICIN and ZOLINZA will achieve high joint scores across ovarian cancer cell lines because HDAC inhibition impairs DNA damage repair to sensitize cells to topoisomerase II-mediated DNA double-strand breaks.",
+   "responder_feature": "ovarian tissue",
+   "status": "open",
+   "predicted_responders": [
+    "A2780",
+    "UWB1289+BRCA1"
+   ],
+   "reason": "A2780 and UWB1289+BRCA1 are the untested ovarian carcinoma cell lines."
+  },
+  {
+   "hypothesis_id": "H142",
+   "drugs": [
+    "BORTEZOMIB",
+    "SORAFENIB"
+   ],
+   "statement": "BORTEZOMIB and SORAFENIB may achieve high joint scores in KRAS-mutant cell lines such as shortlisted HCT116 by combining RAF/RTK inhibition with proteasome-inhibition-induced proteotoxic stress.",
+   "responder_feature": "KRAS mutation",
+   "status": "open",
+   "predicted_responders": [
+    "LOVO",
+    "NCIH23"
+   ],
+   "reason": "LOVO (KRAS G13D) and NCIH23 (KRAS G12C) are the untested lines carrying KRAS mutations."
+  }
+ ]
+}

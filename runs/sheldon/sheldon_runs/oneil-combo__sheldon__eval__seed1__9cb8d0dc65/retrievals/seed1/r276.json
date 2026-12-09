@@ -1,0 +1,18 @@
+{
+  "id": "r276",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E14399",
+      "E04064",
+      "E04142",
+      "E04171",
+      "E04150",
+      "E08939"
+    ],
+    "reason": "Directly test h18 by running L778123+MITOMYCINE (E14399), BEZ-235+L778123 (E04064), and DEXAMETHASONE+L778123 (E08939) in ES2 alongside BEZ-235+METFORMIN across ES2 (E04142), VCAP (E04171), and MSTO (E04150)."
+  },
+  "summary": "6 results (104 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nL778123,MITOMYCINE,ES2,-7.818,39.03\nBEZ-235,L778123,ES2,0.455,64.038\nBEZ-235,METFORMIN,ES2,-28.912,48.196\nBEZ-235,METFORMIN,VCAP,-39.189,35.234\nBEZ-235,METFORMIN,MSTO,-43.378,58.041\nDEXAMETHASONE,L778123,ES2,-28.893,7.07\n",
+  "ok": true,
+  "evidence": []
+}

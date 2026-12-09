@@ -1,0 +1,20 @@
+{
+  "id": "r500",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E09859",
+      "E09858",
+      "E09844",
+      "E09852",
+      "E09613",
+      "E02944",
+      "E11522",
+      "E11537"
+    ],
+    "reason": "Benchmark DINACICLIB partners (MITOMYCINE, GELDANAMYCIN) and PI3K-axis/WEE1 comparators (AZD1775+MK-2206, ERLOTINIB+MK-2206) across KRAS-mutant lines (NCIH2122, NCI-H460, SW837, SW-620) and KRAS-WT controls (SKMES1, MSTO, OVCAR3)."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

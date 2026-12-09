@@ -1,0 +1,11 @@
+{
+  "id": "r450",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "DINACICLIB",
+    "drug_b": "MK-2206"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### DINACICLIB + MK-2206: together\n\n[PMID:32738099] (2020) A Phase I Study of Dinaciclib in Combination With MK-2206 in Patients With Advanced Pancreatic Cancer.\n...No objectives responses were observed. Four patients (10%) had stable disease as their best response. At the recommended dose, median survival was 2.2\u00a0months. Survival rates at 6 and 12\u00a0months were 11% and 5%, respectively. There was a nonsignificant reduction in pAKT composite scores between pretreatment and post-treatment biopsies (mean 0.76 vs. 0.63; P\u00a0=\u00a00.635). The combination of dinaciclib and MK-2206 was a safe regimen in patients with metastatic pancreatic cancer, although without clinical benefit, possibly due to not attaining biologically effective doses. Given the strong preclinical evidence of Ral and AKT inhibition, further studies with better tolerated agents should be considered.\n\n[PMID:25931518] (2015) Combined Inhibition of Cyclin-Dependent Kinases (Dinaciclib) and AKT (MK-2206) Blocks Pancreatic Tumor Growth and Metastases in Patient-Derived Xenograft Models.\n...Remarkably, several complete responses were induced by the combination treatment of dinaciclib and MK-2206. The striking results obtained in these models demonstrate that the combination of dinaciclib with the pan-AKT inhibitor MK-2206 is promising for therapeutic evaluation in pancreatic cancer, and strongly suggest that blocking RAL in combination with other effector pathways downstream from KRAS may provide increased efficacy in pancreatic cancer. Based on these data, an NCI-CTEP-approved multicenter phase I clinical trial for pancreatic cancer of the combination of dinaciclib and MK-2206 (NCT01783171) has now been opened.",
+  "ok": true,
+  "evidence": []
+}

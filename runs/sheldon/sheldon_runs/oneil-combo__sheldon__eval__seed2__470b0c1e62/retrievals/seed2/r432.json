@@ -1,0 +1,16 @@
+{
+  "id": "r432",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03928",
+      "E03904",
+      "E03913",
+      "E04504"
+    ],
+    "reason": "Test remaining shortlist BEZ-235+ERLOTINIB lines (ERBB2-amp SK-OV-3 in h20, PIK3CA-amp CAOV3, PTEN/MSI LNCAP) and intraline BEZ-235+MRK-003 control in NCIH2122."
+  },
+  "summary": "not on the latest shortlist: ['E03904', 'E03913', 'E03928']. Call get_shortlist for the current one.",
+  "ok": false,
+  "evidence": []
+}

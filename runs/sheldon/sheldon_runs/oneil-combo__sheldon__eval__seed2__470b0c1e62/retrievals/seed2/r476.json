@@ -1,0 +1,20 @@
+{
+  "id": "r476",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03490",
+      "E03501",
+      "E03495",
+      "E03487",
+      "E03345",
+      "E03339",
+      "E03332",
+      "E03347"
+    ],
+    "reason": "Test AZD1775 + TOP1 poisons (TOPOTECAN and SN-38) in NCIH2122, matched ETOPOSIDE/MITOMYCINE lines (SKMES1, OVCAR3, MSTO), and KRAS-mutant lines (NCI-H460, SW837) to test whether h22's TOP1 collapse generalizes or is restricted to specific lines/compounds."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

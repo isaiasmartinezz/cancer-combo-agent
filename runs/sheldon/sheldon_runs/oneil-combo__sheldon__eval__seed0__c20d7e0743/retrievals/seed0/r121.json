@@ -1,0 +1,22 @@
+{
+  "id": "r121",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04357",
+      "E04353",
+      "E04361",
+      "E00921",
+      "E04442",
+      "E04435",
+      "E04411",
+      "E02290",
+      "E02286",
+      "E04669"
+    ],
+    "reason": "Directly test MK-4827+BEZ-235 in DDR-defective SK-OV-3 vs DDR-intact OVCAR3/SW837, compare MK-4827 vs ABT-888 in OVCAR3, and benchmark BEZ-235+MK-8669/AZD1775/SN-38 across ovarian DDR-defective (SK-OV-3, UWB1289) vs intact (OVCAR3, CAOV3) lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

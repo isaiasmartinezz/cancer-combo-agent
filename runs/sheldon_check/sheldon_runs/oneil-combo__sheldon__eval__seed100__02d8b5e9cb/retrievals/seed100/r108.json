@@ -1,0 +1,22 @@
+{
+  "id": "r108",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04624",
+      "E04630",
+      "E04620",
+      "E04633",
+      "E04635",
+      "E04626",
+      "E04634",
+      "E04000",
+      "E03996",
+      "E04009"
+    ],
+    "reason": "Test BEZ-235 + PD325901 and BEZ-235 + GELDANAMYCIN across all four h5 RTK-altered lines (OCUBM, SK-OV-3, NCIH1650, SW-620) versus matched non-RTK-amplified comparators (T-47D, OVCAR3, SW837) from the live shortlist."
+  },
+  "summary": "10 results (200 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,PD325901,OCUBM,-1.617,72.841\nBEZ-235,PD325901,SK-OV-3,7.097,60.507\nBEZ-235,PD325901,NCIH1650,1.528,36.61\nBEZ-235,PD325901,SW-620,5.764,74.492\nBEZ-235,PD325901,T-47D,9.933,53.485\nBEZ-235,PD325901,OVCAR3,5.652,65.112\nBEZ-235,PD325901,SW837,5.126,68.246\nBEZ-235,GELDANAMYCIN,OCUBM,-8.781,65.374\nBEZ-235,GELDANAMYCIN,NCIH1650,3.135,67.502\nBEZ-235,GELDANAMYCIN,SW-620,4.057,85.97\n",
+  "ok": true,
+  "evidence": []
+}

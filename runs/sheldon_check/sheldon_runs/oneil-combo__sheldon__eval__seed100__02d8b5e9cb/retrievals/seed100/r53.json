@@ -1,0 +1,22 @@
+{
+  "id": "r53",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E20384",
+      "E20501",
+      "E02444",
+      "E02483",
+      "E02795",
+      "E18863",
+      "E13347",
+      "E13369",
+      "E13366",
+      "E13362"
+    ],
+    "reason": "Test all 5 shortlisted AZD1775/MK-8776 non-genotoxic combinations in TP53-WT RKO (plus MK-4827+PACLITAXEL comparator) and top GELDANAMYCIN+PACLITAXEL shortlist entries across DDR/TP53-altered lines (HCT116, SW-620, SK-OV-3, OVCAR3) to evaluate h2's non-genotoxic/TP53-WT baseline and shift model exploration."
+  },
+  "summary": "call get_shortlist first; experiments come from the latest shortlist",
+  "ok": false,
+  "evidence": []
+}

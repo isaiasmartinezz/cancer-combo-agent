@@ -1,0 +1,22 @@
+{
+  "id": "r139",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04337",
+      "E04348",
+      "E16991",
+      "E16974",
+      "E16993",
+      "E17002",
+      "E16984",
+      "E16996",
+      "E16965",
+      "E01558"
+    ],
+    "reason": "Test MK-4827 with PI3K/mTOR inhibitor BEZ-235 in MSS lines and with MITOMYCINE across MSI/DDR-mutant (RKO, HCT116, SK-OV-3, VCAP) vs MSS lines, plus ABT-888 vs MK-4827 in VCAP."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

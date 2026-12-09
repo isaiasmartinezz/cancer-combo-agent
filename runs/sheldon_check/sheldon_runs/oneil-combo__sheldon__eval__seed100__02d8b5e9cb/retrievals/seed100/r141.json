@@ -1,0 +1,22 @@
+{
+  "id": "r141",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04430",
+      "E04274",
+      "E04742",
+      "E03767",
+      "E04664",
+      "E04196",
+      "E13208",
+      "E13182",
+      "E13184",
+      "E13195"
+    ],
+    "reason": "Test vertical PI3K/mTOR/AKT and non-MAPK kinase/cytotoxic comparators against BEZ-235+PD325901 in dual-mutant OV90, and stratify MK-8669+GELDANAMYCIN across dual-mutant (RKO, A2058) vs single-pathway-mutant (A375, LNCAP) lines."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

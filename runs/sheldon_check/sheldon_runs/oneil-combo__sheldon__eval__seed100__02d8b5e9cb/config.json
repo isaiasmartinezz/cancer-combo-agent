@@ -1,0 +1,44 @@
+{
+  "config": {
+    "benchmark": "oneil-combo",
+    "method": "sheldon",
+    "split": "eval",
+    "limit": null,
+    "tasks": "",
+    "seed": 100,
+    "engine": "toolloop",
+    "provider": "openai",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "max_tokens": 16000,
+    "thinking": true,
+    "max_rounds": 3,
+    "max_calls": null,
+    "max_usd": 1.5,
+    "max_seconds": null,
+    "params": {
+      "probes": [],
+      "mode": "staged",
+      "rounds": 3,
+      "benchmark_opts": {
+        "seeds": [
+          100
+        ],
+        "literature": true,
+        "target": "joint",
+        "log_dir": "runs/sheldon_check"
+      }
+    },
+    "concurrency": 1,
+    "call_concurrency": 0,
+    "cache": true,
+    "trace_prompts": true,
+    "resume": false,
+    "tag": "seed100",
+    "notes": ""
+  },
+  "git_sha": "7fbf027",
+  "git_dirty": false,
+  "n_tasks": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r365",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E10543",
+      "E20254",
+      "E22438",
+      "E22711",
+      "E03250",
+      "E18011",
+      "E18010",
+      "E03854",
+      "E21872",
+      "E04756"
+    ],
+    "reason": "Dissect ZOLINZA partner specificity across PI3K/AKT/mTOR (MK-8669, MK-2206), CDK (DINACICLIB), MEK (PD325901), multi-kinase (SUNITINIB), and vinca (VINORELBINE) in LNCAP, SW837, and SW-620, alongside AZD1775+PACLITAXEL in LNCAP and high-scoring BEZ-235+DINACICLIB (SW837) and BEZ-235+SUNITINIB (VCAP)."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r387",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03917",
+      "E03903",
+      "E03932",
+      "E03931",
+      "E03918",
+      "E03922",
+      "E03910",
+      "E03909",
+      "E03916",
+      "E04268"
+    ],
+    "reason": "Test BEZ-235 + ERLOTINIB across KRAS-mutant epithelial (NCI-H460, A427, SW837, SW-620), EGFR/ERBB2-altered (NCIH1650, OCUBM), and negative-control/selectivity lines (HT144, HCT116, MSTO), plus BEZ-235 + MK-2206 comparator in NCI-H460."
+  },
+  "summary": "10 results (39 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,ERLOTINIB,NCI-H460,7.2,65.327\nBEZ-235,ERLOTINIB,A427,8.699,63.629\nBEZ-235,ERLOTINIB,SW837,8.989,71.179\nBEZ-235,ERLOTINIB,SW-620,-7.177,68.52\nBEZ-235,ERLOTINIB,NCIH1650,8.879,56.758\nBEZ-235,ERLOTINIB,OCUBM,7.516,82.052\nBEZ-235,ERLOTINIB,HT144,2.719,60.618\nBEZ-235,ERLOTINIB,HCT116,4.44,61.869\nBEZ-235,ERLOTINIB,MSTO,19.753,93.678\nBEZ-235,MK-2206,NCI-H460,6.672,56.967\n",
+  "ok": true,
+  "evidence": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "r159",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E04634",
+      "E04283",
+      "E02723",
+      "E04049",
+      "E04673",
+      "E04361",
+      "E00929",
+      "E04166",
+      "E04946",
+      "E04010"
+    ],
+    "reason": "Head-to-head same-line comparison in SW837 testing competing predictions across h1 (PD325901/MK-2206), h3 (AZD1775+GEMCITABINE and BEZ-235+cytotoxics), h4 (MK-4827 vs ABT-888), h5 (METFORMIN/ZOLINZA), and h6 (vs GELDANAMYCIN)."
+  },
+  "summary": "10 results (180 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nBEZ-235,PD325901,SW837,5.126,68.246\nBEZ-235,MK-2206,SW837,-7.451,58.383\nAZD1775,GEMCITABINE,SW837,19.969,64.569\nBEZ-235,GEMCITABINE,SW837,7.47,64.651\nBEZ-235,SN-38,SW837,5.113,58.002\nBEZ-235,MK-4827,SW837,-4.581,58.829\nABT-888,BEZ-235,SW837,-35.193,58.21\nBEZ-235,METFORMIN,SW837,-59.722,56.696\nBEZ-235,ZOLINZA,SW837,3.974,78.921\nBEZ-235,GELDANAMYCIN,SW837,2.784,70.483\n",
+  "ok": true,
+  "evidence": []
+}

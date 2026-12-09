@@ -1,0 +1,17 @@
+{
+  "id": "r434",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E14032",
+      "E14035",
+      "E14017",
+      "E14029",
+      "E14004"
+    ],
+    "reason": "Test GEMCITABINE+MK-8776 across h23's key benchmark and AZD1775+MK-8776-failure/refractory lines (SW-620, UACC62, MSTO, SK-OV-3, A427) to evaluate generalizability of CHK1+antimetabolite vs dual WEE1+CHK1."
+  },
+  "summary": "evaluation budget for this hypothesis is spent (3 runs); submit what you have",
+  "ok": false,
+  "evidence": []
+}

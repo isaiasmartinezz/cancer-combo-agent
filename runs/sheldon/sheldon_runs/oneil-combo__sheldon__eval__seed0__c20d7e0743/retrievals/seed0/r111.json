@@ -1,0 +1,11 @@
+{
+  "id": "r111",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "MK-4827",
+    "drug_b": "CARBOPLATIN"
+  },
+  "summary": "no cached literature for this query",
+  "ok": true,
+  "evidence": []
+}

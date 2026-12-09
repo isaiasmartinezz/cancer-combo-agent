@@ -1,0 +1,11 @@
+{
+  "id": "r439",
+  "tool": "pair_literature",
+  "arguments": {
+    "drug_a": "GEMCITABINE",
+    "drug_b": "MK-8776"
+  },
+  "summary": "How to read the literature: how much has been published about a drug reflects how much it has been studied, not how well it combines. Research compounds with few papers are as likely to score high in this screen as famous drugs. Papers describe other cells and conditions; when this lab's results disagree with a paper, go with the results. Class evidence is about other members of a drug's class, not the compound itself.\n\n### GEMCITABINE + MK-8776: together\n\n[PMID:32135247] (2020) Developing effective combination therapy for pancreatic cancer: An overview.\n...Since the only therapeutic option for the over 80 percent of pancreatic cancer patients ineligible for surgical resection is chemotherapy with or without radiation, the last few decades have seen a significant effort to develop effective therapy for this disease. This review addresses preclinical and clinical efforts to identify agents that target molecular characteristics common to pancreatic tumors and to develop mechanism-based combination approaches to therapy. Some of the most promising combinations include agents that inhibit transcription dependent on BET proteins (BET bromodomain inhibitors) or that inhibit DNA repair mediated by PARP (PARP inhibitors).\n\n[PMID:25605849] (2015) Phase I dose-escalation trial of checkpoint kinase 1 inhibitor MK-8776 as monotherapy and in combination with gemcitabine in patients with advanced solid tumors.\n...Combination therapy demonstrated a higher frequency of adverse effects, predominantly fatigue (63%), nausea (44%), decreased appetite (37%), thrombocytopenia (32%), and neutropenia (24%), as well as dose-related, transient QTc prolongation (17%). The median number of doses of MK-8776 administered was five doses, with relative dose-intensity of 0.96. Bioactivity was assessed by \u03b3-H2AX ex vivo assay. Of 30 patients evaluable for response, two showed partial response, and 13 exhibited stable disease. MK-8776 was well tolerated as monotherapy and in combination with gemcitabine. Early evidence of clinical efficacy was observed. The recommended phase II dose is MK-8776 200 mg plus gemcitabine 1,000 mg/m(2) on days 1 and 8 of a 21-day cycle.",
+  "ok": true,
+  "evidence": []
+}

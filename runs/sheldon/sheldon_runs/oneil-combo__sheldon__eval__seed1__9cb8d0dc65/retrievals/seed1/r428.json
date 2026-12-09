@@ -1,0 +1,22 @@
+{
+  "id": "r428",
+  "tool": "run_experiments",
+  "arguments": {
+    "exp_ids": [
+      "E03122",
+      "E03154",
+      "E03138",
+      "E03142",
+      "E20746",
+      "E14259",
+      "E14025",
+      "E14038",
+      "E14016",
+      "E11178"
+    ],
+    "reason": "Test remaining AZD1775+MK-8776 lines (A375, UACC62, NCIH1650, OCUBM) and benchmark MK-8776+ZOLINZA, GEMCITABINE+ZOLINZA, GEMCITABINE+MK-8776, and DOXORUBICIN+ZOLINZA in OVCAR3, VCAP, and MDAMB436 to test h23 claims and counter-evidence."
+  },
+  "summary": "10 results (5 experiments left):\ndrug_a,drug_b,cell_line,synergy,inhibition\nAZD1775,MK-8776,A375,25.113,76.436\nAZD1775,MK-8776,UACC62,18.541,53.554\nAZD1775,MK-8776,NCIH1650,11.84,66.758\nAZD1775,MK-8776,OCUBM,23.405,70.886\nMK-8776,ZOLINZA,VCAP,2.843,52.439\nGEMCITABINE,ZOLINZA,OVCAR3,-1.335,68.074\nGEMCITABINE,MK-8776,OVCAR3,27.813,90.472\nGEMCITABINE,MK-8776,VCAP,20.185,77.406\nGEMCITABINE,MK-8776,MDAMB436,18.951,73.982\nDOXORUBICIN,ZOLINZA,OVCAR3,-4.1,82.258\n",
+  "ok": true,
+  "evidence": []
+}

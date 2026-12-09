@@ -1,0 +1,15 @@
+{
+  "id": "r294",
+  "tool": "cell_line_info",
+  "arguments": {
+    "cell_lines": [
+      "HT144",
+      "DLD1",
+      "A2058",
+      "UACC62"
+    ]
+  },
+  "summary": "HT144: Melanoma; MSI: MSS; driver mutations: ATM W2845*, BRAF V600E; amplified drug targets: TOP1\nDLD1: Colorectal Carcinoma; MSI: unknown; driver mutations: unknown; amplified drug targets: unknown\nA2058: Melanoma; MSI: MSS; driver mutations: PTEN L112Q, MAP2K1 P124S, TP53 V274F, BRAF V600E, PTEN V175fs*3; amplified drug targets: none\nUACC62: Melanoma; MSI: MSS; driver mutations: TRRAP S722F, BRAF V600E, PTEN P248fs*5; amplified drug targets: none",
+  "ok": true,
+  "evidence": []
+}

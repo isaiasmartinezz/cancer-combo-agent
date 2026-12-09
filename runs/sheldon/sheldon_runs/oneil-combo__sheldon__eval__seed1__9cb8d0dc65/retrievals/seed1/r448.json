@@ -1,0 +1,17 @@
+{
+  "id": "r448",
+  "tool": "drug_info",
+  "arguments": {
+    "drugs": [
+      "GEMCITABINE",
+      "MK-8776",
+      "AZD1775",
+      "BEZ-235",
+      "MITOMYCINE",
+      "ZOLINZA"
+    ]
+  },
+  "summary": "GEMCITABINE: pyrimidine analogue; ribonucleotide reductase inhibitor; targets: Ribonucleoside-diphosphate reductase RR1; DNA polymerase (alpha/delta/epsilon)\nMK-8776: CHK1 inhibitor; targets: Serine/threonine-protein kinase Chk1\nAZD1775: WEE1 kinase inhibitor; targets: Wee1-like protein kinase\nBEZ-235: dual PI3K / mTOR inhibitor; targets: Serine/threonine-protein kinase mTOR; PI3-kinase class I\nMITOMYCINE: cytotoxic antibiotic; acts on DNA; targets: DNA\nZOLINZA: HDAC inhibitor; targets: Histone deacetylase 1; Histone deacetylase 3; Protein deacetylase HDAC6; Histone deacetylase 2",
+  "ok": true,
+  "evidence": []
+}
