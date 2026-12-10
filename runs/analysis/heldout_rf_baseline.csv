@@ -1,0 +1,10 @@
+arm,seed,mean_llm_gap,mean_rf_gap,share_llm_beats_rf,n_tested
+with literature,0,-0.011,0.0079,0.455,33
+with literature,1,0.0466,0.0393,0.609,46
+with literature,2,0.0104,-0.0621,0.63,27
+without literature,0,0.0037,0.0169,0.326,46
+without literature,1,0.0712,0.0284,0.535,71
+without literature,2,0.026,0.0259,0.442,52
+SHELDON,0,0.0965,0.0895,0.3,10
+SHELDON,1,0.1765,0.124,0.3,10
+SHELDON,2,0.0391,0.0258,0.375,8

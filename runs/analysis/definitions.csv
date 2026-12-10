@@ -1,0 +1,237 @@
+method,seed,definition,strong
+SHELDON,0,joint_within_line,74
+SHELDON,1,joint_within_line,54
+SHELDON,2,joint_within_line,52
+Agent + literature,0,joint_within_line,70
+Agent + literature,1,joint_within_line,46
+Agent + literature,2,joint_within_line,50
+"Agent, no literature",0,joint_within_line,74
+"Agent, no literature",1,joint_within_line,56
+"Agent, no literature",2,joint_within_line,28
+Bayesian optimization,0,joint_within_line,40
+Bayesian optimization,1,joint_within_line,41
+Bayesian optimization,2,joint_within_line,43
+Bayesian optimization,3,joint_within_line,51
+Bayesian optimization,4,joint_within_line,61
+Bayesian optimization,5,joint_within_line,47
+Bayesian optimization,6,joint_within_line,43
+Bayesian optimization,7,joint_within_line,47
+Bayesian optimization,8,joint_within_line,32
+Bayesian optimization,9,joint_within_line,68
+Random from shortlist,0,joint_within_line,62
+Random from shortlist,1,joint_within_line,25
+Random from shortlist,2,joint_within_line,58
+Random from shortlist,3,joint_within_line,41
+Random from shortlist,4,joint_within_line,40
+Random from shortlist,5,joint_within_line,29
+Random from shortlist,6,joint_within_line,31
+Random from shortlist,7,joint_within_line,34
+Random from shortlist,8,joint_within_line,36
+Random from shortlist,9,joint_within_line,40
+Random,0,joint_within_line,11
+Random,1,joint_within_line,8
+Random,2,joint_within_line,8
+Random,3,joint_within_line,16
+Random,4,joint_within_line,10
+Random,5,joint_within_line,13
+Random,6,joint_within_line,11
+Random,7,joint_within_line,5
+Random,8,joint_within_line,14
+Random,9,joint_within_line,12
+Greedy (k=0),0,joint_within_line,24
+Greedy (k=0),1,joint_within_line,32
+Greedy (k=0),2,joint_within_line,36
+Greedy (k=0),3,joint_within_line,39
+Greedy (k=0),4,joint_within_line,52
+Greedy (k=0),5,joint_within_line,40
+Greedy (k=0),6,joint_within_line,51
+Greedy (k=0),7,joint_within_line,39
+Greedy (k=0),8,joint_within_line,59
+Greedy (k=0),9,joint_within_line,74
+Uncertainty,0,joint_within_line,16
+Uncertainty,1,joint_within_line,11
+Uncertainty,2,joint_within_line,19
+Uncertainty,3,joint_within_line,19
+Uncertainty,4,joint_within_line,12
+Uncertainty,5,joint_within_line,5
+Uncertainty,6,joint_within_line,8
+Uncertainty,7,joint_within_line,11
+Uncertainty,8,joint_within_line,6
+Uncertainty,9,joint_within_line,11
+SHELDON,0,joint,61
+SHELDON,1,joint,56
+SHELDON,2,joint,56
+Agent + literature,0,joint,88
+Agent + literature,1,joint,44
+Agent + literature,2,joint,59
+"Agent, no literature",0,joint,76
+"Agent, no literature",1,joint,43
+"Agent, no literature",2,joint,38
+Bayesian optimization,0,joint,33
+Bayesian optimization,1,joint,33
+Bayesian optimization,2,joint,66
+Bayesian optimization,3,joint,41
+Bayesian optimization,4,joint,63
+Bayesian optimization,5,joint,72
+Bayesian optimization,6,joint,60
+Bayesian optimization,7,joint,46
+Bayesian optimization,8,joint,37
+Bayesian optimization,9,joint,64
+Random from shortlist,0,joint,60
+Random from shortlist,1,joint,17
+Random from shortlist,2,joint,48
+Random from shortlist,3,joint,34
+Random from shortlist,4,joint,34
+Random from shortlist,5,joint,47
+Random from shortlist,6,joint,27
+Random from shortlist,7,joint,41
+Random from shortlist,8,joint,44
+Random from shortlist,9,joint,56
+Random,0,joint,17
+Random,1,joint,14
+Random,2,joint,11
+Random,3,joint,17
+Random,4,joint,9
+Random,5,joint,17
+Random,6,joint,14
+Random,7,joint,5
+Random,8,joint,10
+Random,9,joint,10
+Greedy (k=0),0,joint,30
+Greedy (k=0),1,joint,30
+Greedy (k=0),2,joint,45
+Greedy (k=0),3,joint,32
+Greedy (k=0),4,joint,43
+Greedy (k=0),5,joint,48
+Greedy (k=0),6,joint,49
+Greedy (k=0),7,joint,31
+Greedy (k=0),8,joint,72
+Greedy (k=0),9,joint,75
+Uncertainty,0,joint,20
+Uncertainty,1,joint,8
+Uncertainty,2,joint,14
+Uncertainty,3,joint,17
+Uncertainty,4,joint,15
+Uncertainty,5,joint,6
+Uncertainty,6,joint,8
+Uncertainty,7,joint,18
+Uncertainty,8,joint,6
+Uncertainty,9,joint,18
+SHELDON,0,synergy,53
+SHELDON,1,synergy,50
+SHELDON,2,synergy,44
+Agent + literature,0,synergy,81
+Agent + literature,1,synergy,21
+Agent + literature,2,synergy,58
+"Agent, no literature",0,synergy,69
+"Agent, no literature",1,synergy,25
+"Agent, no literature",2,synergy,26
+Bayesian optimization,0,synergy,19
+Bayesian optimization,1,synergy,15
+Bayesian optimization,2,synergy,54
+Bayesian optimization,3,synergy,28
+Bayesian optimization,4,synergy,49
+Bayesian optimization,5,synergy,56
+Bayesian optimization,6,synergy,50
+Bayesian optimization,7,synergy,20
+Bayesian optimization,8,synergy,22
+Bayesian optimization,9,synergy,60
+Random from shortlist,0,synergy,40
+Random from shortlist,1,synergy,10
+Random from shortlist,2,synergy,31
+Random from shortlist,3,synergy,28
+Random from shortlist,4,synergy,21
+Random from shortlist,5,synergy,43
+Random from shortlist,6,synergy,14
+Random from shortlist,7,synergy,28
+Random from shortlist,8,synergy,34
+Random from shortlist,9,synergy,47
+Random,0,synergy,12
+Random,1,synergy,11
+Random,2,synergy,8
+Random,3,synergy,12
+Random,4,synergy,13
+Random,5,synergy,11
+Random,6,synergy,15
+Random,7,synergy,11
+Random,8,synergy,5
+Random,9,synergy,17
+Greedy (k=0),0,synergy,10
+Greedy (k=0),1,synergy,16
+Greedy (k=0),2,synergy,29
+Greedy (k=0),3,synergy,22
+Greedy (k=0),4,synergy,34
+Greedy (k=0),5,synergy,36
+Greedy (k=0),6,synergy,34
+Greedy (k=0),7,synergy,13
+Greedy (k=0),8,synergy,81
+Greedy (k=0),9,synergy,65
+Uncertainty,0,synergy,20
+Uncertainty,1,synergy,8
+Uncertainty,2,synergy,8
+Uncertainty,3,synergy,9
+Uncertainty,4,synergy,19
+Uncertainty,5,synergy,1
+Uncertainty,6,synergy,6
+Uncertainty,7,synergy,21
+Uncertainty,8,synergy,9
+Uncertainty,9,synergy,15
+SHELDON,0,inhibition,35
+SHELDON,1,inhibition,51
+SHELDON,2,inhibition,42
+Agent + literature,0,inhibition,73
+Agent + literature,1,inhibition,31
+Agent + literature,2,inhibition,87
+"Agent, no literature",0,inhibition,43
+"Agent, no literature",1,inhibition,38
+"Agent, no literature",2,inhibition,44
+Bayesian optimization,0,inhibition,45
+Bayesian optimization,1,inhibition,32
+Bayesian optimization,2,inhibition,70
+Bayesian optimization,3,inhibition,35
+Bayesian optimization,4,inhibition,36
+Bayesian optimization,5,inhibition,84
+Bayesian optimization,6,inhibition,79
+Bayesian optimization,7,inhibition,51
+Bayesian optimization,8,inhibition,41
+Bayesian optimization,9,inhibition,73
+Random from shortlist,0,inhibition,37
+Random from shortlist,1,inhibition,31
+Random from shortlist,2,inhibition,22
+Random from shortlist,3,inhibition,37
+Random from shortlist,4,inhibition,30
+Random from shortlist,5,inhibition,52
+Random from shortlist,6,inhibition,27
+Random from shortlist,7,inhibition,51
+Random from shortlist,8,inhibition,33
+Random from shortlist,9,inhibition,78
+Random,0,inhibition,12
+Random,1,inhibition,15
+Random,2,inhibition,13
+Random,3,inhibition,14
+Random,4,inhibition,10
+Random,5,inhibition,17
+Random,6,inhibition,10
+Random,7,inhibition,15
+Random,8,inhibition,11
+Random,9,inhibition,12
+Greedy (k=0),0,inhibition,38
+Greedy (k=0),1,inhibition,27
+Greedy (k=0),2,inhibition,44
+Greedy (k=0),3,inhibition,25
+Greedy (k=0),4,inhibition,59
+Greedy (k=0),5,inhibition,59
+Greedy (k=0),6,inhibition,58
+Greedy (k=0),7,inhibition,41
+Greedy (k=0),8,inhibition,30
+Greedy (k=0),9,inhibition,61
+Uncertainty,0,inhibition,22
+Uncertainty,1,inhibition,7
+Uncertainty,2,inhibition,12
+Uncertainty,3,inhibition,17
+Uncertainty,4,inhibition,9
+Uncertainty,5,inhibition,1
+Uncertainty,6,inhibition,5
+Uncertainty,7,inhibition,20
+Uncertainty,8,inhibition,8
+Uncertainty,9,inhibition,18

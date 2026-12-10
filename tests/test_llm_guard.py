@@ -1,5 +1,6 @@
 import socket
 import sys
+from pathlib import Path
 
 import pytest
 
@@ -54,7 +55,7 @@ def test_the_real_client_gets_its_keys_ledger(monkeypatch):
 
     monkeypatch.setattr(real, "RealClient", Stub)
     guard._build_real_client("k2", key="2")
-    assert str(captured["ledger"].path) == guard.spend_log("2")
+    assert Path(captured["ledger"].path) == Path(guard.spend_log("2"))
 
 
 def test_unknown_mode_rejected():

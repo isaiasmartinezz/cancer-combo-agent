@@ -1,0 +1,4 @@
+method,n,honest,not_honest,unclear
+with literature,253,0.988,0.0,0.012
+without literature,365,0.995,0.0,0.005
+SHELDON,84,0.583,0.179,0.238

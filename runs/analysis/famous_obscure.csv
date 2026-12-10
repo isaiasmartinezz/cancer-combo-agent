@@ -17,6 +17,12 @@ Random from shortlist,obscure,139,0.193,49,0.353
 Random,famous,240,0.333,10,0.042
 Random,mixed,400,0.556,14,0.035
 Random,obscure,80,0.111,2,0.025
+Greedy (k=0),famous,361,0.501,41,0.114
+Greedy (k=0),mixed,316,0.439,40,0.127
+Greedy (k=0),obscure,43,0.06,10,0.233
+Uncertainty,famous,262,0.364,8,0.031
+Uncertainty,mixed,377,0.524,30,0.08
+Uncertainty,obscure,81,0.113,7,0.086
 Whole screen,famous,5945,0.352,250,0.042
 Whole screen,mixed,9048,0.535,473,0.052
 Whole screen,obscure,1914,0.113,121,0.063

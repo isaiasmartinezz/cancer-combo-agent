@@ -1,0 +1,68 @@
+method,seed,mean,low,high,point
+SHELDON,0,67.51,60.0,75.0,74.0
+SHELDON,1,53.31,46.0,60.02,54.0
+SHELDON,2,48.13,41.0,55.0,52.0
+Agent + literature,0,68.13,61.0,75.0,70.0
+Agent + literature,1,43.09,36.0,50.0,46.0
+Agent + literature,2,42.25,35.0,49.02,50.0
+"Agent, no literature",0,68.17,62.0,75.0,74.0
+"Agent, no literature",1,51.48,44.98,59.0,56.0
+"Agent, no literature",2,28.04,22.0,34.0,28.0
+Bayesian optimization,0,35.52,29.0,42.0,40.0
+Bayesian optimization,1,36.17,30.0,43.0,41.0
+Bayesian optimization,2,41.48,35.0,48.0,43.0
+Bayesian optimization,3,46.08,39.0,52.02,51.0
+Bayesian optimization,4,57.03,51.0,63.0,61.0
+Bayesian optimization,5,42.3,36.0,48.0,47.0
+Bayesian optimization,6,40.92,34.0,47.0,43.0
+Bayesian optimization,7,39.64,33.0,47.0,47.0
+Bayesian optimization,8,34.36,29.0,40.0,32.0
+Bayesian optimization,9,61.27,54.0,68.0,68.0
+Random from shortlist,0,55.94,49.0,63.0,62.0
+Random from shortlist,1,23.69,19.0,29.0,25.0
+Random from shortlist,2,49.67,43.0,57.0,58.0
+Random from shortlist,3,37.1,31.0,43.0,41.0
+Random from shortlist,4,36.48,30.0,43.0,40.0
+Random from shortlist,5,27.7,22.98,33.0,29.0
+Random from shortlist,6,28.42,24.0,34.0,31.0
+Random from shortlist,7,33.61,27.0,41.0,34.0
+Random from shortlist,8,37.47,31.0,44.0,36.0
+Random from shortlist,9,38.05,32.0,44.0,40.0
+Random,0,12.64,9.0,17.0,11.0
+Random,1,10.6,7.0,15.0,8.0
+Random,2,10.06,6.0,14.0,8.0
+Random,3,16.3,12.0,21.0,16.0
+Random,4,11.88,8.0,16.0,10.0
+Random,5,13.42,9.98,17.02,13.0
+Random,6,10.65,7.0,15.0,11.0
+Random,7,5.55,3.0,9.0,5.0
+Random,8,11.66,7.0,16.0,14.0
+Random,9,12.09,8.0,16.0,12.0
+Greedy (k=0),0,25.51,19.0,32.0,24.0
+Greedy (k=0),1,29.44,23.0,36.0,32.0
+Greedy (k=0),2,32.4,26.0,39.0,36.0
+Greedy (k=0),3,35.37,29.0,42.0,39.0
+Greedy (k=0),4,49.12,43.0,56.0,52.0
+Greedy (k=0),5,38.91,32.0,46.0,40.0
+Greedy (k=0),6,45.9,39.0,53.0,51.0
+Greedy (k=0),7,33.7,26.0,41.0,39.0
+Greedy (k=0),8,62.79,56.0,69.0,59.0
+Greedy (k=0),9,69.49,62.0,77.0,74.0
+Uncertainty,0,15.37,11.0,20.0,16.0
+Uncertainty,1,11.4,7.0,16.0,11.0
+Uncertainty,2,15.57,11.0,21.0,19.0
+Uncertainty,3,18.46,14.0,24.0,19.0
+Uncertainty,4,10.73,8.0,14.0,12.0
+Uncertainty,5,5.92,3.0,9.0,5.0
+Uncertainty,6,8.19,5.0,12.0,8.0
+Uncertainty,7,8.69,5.0,13.0,11.0
+Uncertainty,8,5.17,3.0,8.0,6.0
+Uncertainty,9,10.27,6.0,14.0,11.0
+SHELDON,pooled,56.32,51.67,61.0,60.0
+Agent + literature,pooled,51.16,46.67,55.67,55.33
+"Agent, no literature",pooled,49.23,45.33,53.33,52.67
+Bayesian optimization,pooled,43.48,40.8,46.2,47.3
+Random from shortlist,pooled,36.81,34.3,39.3,39.6
+Random,pooled,11.48,10.2,12.8,10.8
+Greedy (k=0),pooled,42.26,39.5,45.1,44.6
+Uncertainty,pooled,10.98,9.6,12.5,11.8

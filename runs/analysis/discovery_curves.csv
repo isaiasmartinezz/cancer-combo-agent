@@ -9749,3 +9749,5003 @@ Random,9,247,11
 Random,9,248,11
 Random,9,249,12
 Random,9,250,12
+Greedy (k=0),0,1,0
+Greedy (k=0),0,2,0
+Greedy (k=0),0,3,0
+Greedy (k=0),0,4,0
+Greedy (k=0),0,5,0
+Greedy (k=0),0,6,0
+Greedy (k=0),0,7,0
+Greedy (k=0),0,8,0
+Greedy (k=0),0,9,0
+Greedy (k=0),0,10,0
+Greedy (k=0),0,11,0
+Greedy (k=0),0,12,0
+Greedy (k=0),0,13,0
+Greedy (k=0),0,14,0
+Greedy (k=0),0,15,0
+Greedy (k=0),0,16,0
+Greedy (k=0),0,17,0
+Greedy (k=0),0,18,0
+Greedy (k=0),0,19,1
+Greedy (k=0),0,20,1
+Greedy (k=0),0,21,2
+Greedy (k=0),0,22,2
+Greedy (k=0),0,23,2
+Greedy (k=0),0,24,2
+Greedy (k=0),0,25,3
+Greedy (k=0),0,26,3
+Greedy (k=0),0,27,3
+Greedy (k=0),0,28,3
+Greedy (k=0),0,29,3
+Greedy (k=0),0,30,3
+Greedy (k=0),0,31,3
+Greedy (k=0),0,32,3
+Greedy (k=0),0,33,3
+Greedy (k=0),0,34,3
+Greedy (k=0),0,35,3
+Greedy (k=0),0,36,3
+Greedy (k=0),0,37,3
+Greedy (k=0),0,38,3
+Greedy (k=0),0,39,3
+Greedy (k=0),0,40,3
+Greedy (k=0),0,41,3
+Greedy (k=0),0,42,3
+Greedy (k=0),0,43,3
+Greedy (k=0),0,44,3
+Greedy (k=0),0,45,3
+Greedy (k=0),0,46,3
+Greedy (k=0),0,47,4
+Greedy (k=0),0,48,4
+Greedy (k=0),0,49,4
+Greedy (k=0),0,50,5
+Greedy (k=0),0,51,5
+Greedy (k=0),0,52,5
+Greedy (k=0),0,53,5
+Greedy (k=0),0,54,5
+Greedy (k=0),0,55,5
+Greedy (k=0),0,56,5
+Greedy (k=0),0,57,5
+Greedy (k=0),0,58,5
+Greedy (k=0),0,59,5
+Greedy (k=0),0,60,5
+Greedy (k=0),0,61,6
+Greedy (k=0),0,62,6
+Greedy (k=0),0,63,6
+Greedy (k=0),0,64,6
+Greedy (k=0),0,65,6
+Greedy (k=0),0,66,7
+Greedy (k=0),0,67,7
+Greedy (k=0),0,68,7
+Greedy (k=0),0,69,7
+Greedy (k=0),0,70,8
+Greedy (k=0),0,71,8
+Greedy (k=0),0,72,8
+Greedy (k=0),0,73,8
+Greedy (k=0),0,74,8
+Greedy (k=0),0,75,8
+Greedy (k=0),0,76,8
+Greedy (k=0),0,77,8
+Greedy (k=0),0,78,8
+Greedy (k=0),0,79,8
+Greedy (k=0),0,80,8
+Greedy (k=0),0,81,8
+Greedy (k=0),0,82,8
+Greedy (k=0),0,83,8
+Greedy (k=0),0,84,8
+Greedy (k=0),0,85,8
+Greedy (k=0),0,86,8
+Greedy (k=0),0,87,8
+Greedy (k=0),0,88,8
+Greedy (k=0),0,89,8
+Greedy (k=0),0,90,8
+Greedy (k=0),0,91,8
+Greedy (k=0),0,92,8
+Greedy (k=0),0,93,8
+Greedy (k=0),0,94,9
+Greedy (k=0),0,95,9
+Greedy (k=0),0,96,9
+Greedy (k=0),0,97,9
+Greedy (k=0),0,98,9
+Greedy (k=0),0,99,9
+Greedy (k=0),0,100,9
+Greedy (k=0),0,101,9
+Greedy (k=0),0,102,9
+Greedy (k=0),0,103,9
+Greedy (k=0),0,104,9
+Greedy (k=0),0,105,10
+Greedy (k=0),0,106,10
+Greedy (k=0),0,107,10
+Greedy (k=0),0,108,10
+Greedy (k=0),0,109,10
+Greedy (k=0),0,110,10
+Greedy (k=0),0,111,10
+Greedy (k=0),0,112,10
+Greedy (k=0),0,113,10
+Greedy (k=0),0,114,10
+Greedy (k=0),0,115,10
+Greedy (k=0),0,116,10
+Greedy (k=0),0,117,10
+Greedy (k=0),0,118,10
+Greedy (k=0),0,119,11
+Greedy (k=0),0,120,11
+Greedy (k=0),0,121,11
+Greedy (k=0),0,122,11
+Greedy (k=0),0,123,11
+Greedy (k=0),0,124,11
+Greedy (k=0),0,125,11
+Greedy (k=0),0,126,11
+Greedy (k=0),0,127,11
+Greedy (k=0),0,128,11
+Greedy (k=0),0,129,11
+Greedy (k=0),0,130,11
+Greedy (k=0),0,131,12
+Greedy (k=0),0,132,12
+Greedy (k=0),0,133,12
+Greedy (k=0),0,134,12
+Greedy (k=0),0,135,12
+Greedy (k=0),0,136,12
+Greedy (k=0),0,137,12
+Greedy (k=0),0,138,12
+Greedy (k=0),0,139,12
+Greedy (k=0),0,140,12
+Greedy (k=0),0,141,12
+Greedy (k=0),0,142,12
+Greedy (k=0),0,143,13
+Greedy (k=0),0,144,13
+Greedy (k=0),0,145,13
+Greedy (k=0),0,146,13
+Greedy (k=0),0,147,14
+Greedy (k=0),0,148,14
+Greedy (k=0),0,149,14
+Greedy (k=0),0,150,14
+Greedy (k=0),0,151,14
+Greedy (k=0),0,152,14
+Greedy (k=0),0,153,14
+Greedy (k=0),0,154,14
+Greedy (k=0),0,155,14
+Greedy (k=0),0,156,14
+Greedy (k=0),0,157,14
+Greedy (k=0),0,158,14
+Greedy (k=0),0,159,14
+Greedy (k=0),0,160,14
+Greedy (k=0),0,161,14
+Greedy (k=0),0,162,14
+Greedy (k=0),0,163,14
+Greedy (k=0),0,164,15
+Greedy (k=0),0,165,16
+Greedy (k=0),0,166,16
+Greedy (k=0),0,167,16
+Greedy (k=0),0,168,16
+Greedy (k=0),0,169,16
+Greedy (k=0),0,170,16
+Greedy (k=0),0,171,16
+Greedy (k=0),0,172,16
+Greedy (k=0),0,173,16
+Greedy (k=0),0,174,17
+Greedy (k=0),0,175,17
+Greedy (k=0),0,176,17
+Greedy (k=0),0,177,17
+Greedy (k=0),0,178,17
+Greedy (k=0),0,179,17
+Greedy (k=0),0,180,17
+Greedy (k=0),0,181,18
+Greedy (k=0),0,182,18
+Greedy (k=0),0,183,18
+Greedy (k=0),0,184,18
+Greedy (k=0),0,185,18
+Greedy (k=0),0,186,18
+Greedy (k=0),0,187,18
+Greedy (k=0),0,188,18
+Greedy (k=0),0,189,18
+Greedy (k=0),0,190,18
+Greedy (k=0),0,191,18
+Greedy (k=0),0,192,18
+Greedy (k=0),0,193,18
+Greedy (k=0),0,194,18
+Greedy (k=0),0,195,18
+Greedy (k=0),0,196,18
+Greedy (k=0),0,197,18
+Greedy (k=0),0,198,18
+Greedy (k=0),0,199,18
+Greedy (k=0),0,200,18
+Greedy (k=0),0,201,18
+Greedy (k=0),0,202,19
+Greedy (k=0),0,203,19
+Greedy (k=0),0,204,19
+Greedy (k=0),0,205,19
+Greedy (k=0),0,206,19
+Greedy (k=0),0,207,19
+Greedy (k=0),0,208,19
+Greedy (k=0),0,209,19
+Greedy (k=0),0,210,19
+Greedy (k=0),0,211,19
+Greedy (k=0),0,212,19
+Greedy (k=0),0,213,19
+Greedy (k=0),0,214,19
+Greedy (k=0),0,215,19
+Greedy (k=0),0,216,19
+Greedy (k=0),0,217,19
+Greedy (k=0),0,218,19
+Greedy (k=0),0,219,19
+Greedy (k=0),0,220,19
+Greedy (k=0),0,221,19
+Greedy (k=0),0,222,19
+Greedy (k=0),0,223,19
+Greedy (k=0),0,224,19
+Greedy (k=0),0,225,19
+Greedy (k=0),0,226,19
+Greedy (k=0),0,227,19
+Greedy (k=0),0,228,19
+Greedy (k=0),0,229,19
+Greedy (k=0),0,230,19
+Greedy (k=0),0,231,19
+Greedy (k=0),0,232,19
+Greedy (k=0),0,233,19
+Greedy (k=0),0,234,19
+Greedy (k=0),0,235,19
+Greedy (k=0),0,236,19
+Greedy (k=0),0,237,19
+Greedy (k=0),0,238,19
+Greedy (k=0),0,239,19
+Greedy (k=0),0,240,19
+Greedy (k=0),0,241,20
+Greedy (k=0),0,242,21
+Greedy (k=0),0,243,22
+Greedy (k=0),0,244,23
+Greedy (k=0),0,245,23
+Greedy (k=0),0,246,24
+Greedy (k=0),0,247,24
+Greedy (k=0),0,248,24
+Greedy (k=0),0,249,24
+Greedy (k=0),0,250,24
+Greedy (k=0),1,1,0
+Greedy (k=0),1,2,0
+Greedy (k=0),1,3,0
+Greedy (k=0),1,4,0
+Greedy (k=0),1,5,0
+Greedy (k=0),1,6,0
+Greedy (k=0),1,7,0
+Greedy (k=0),1,8,0
+Greedy (k=0),1,9,0
+Greedy (k=0),1,10,0
+Greedy (k=0),1,11,0
+Greedy (k=0),1,12,0
+Greedy (k=0),1,13,0
+Greedy (k=0),1,14,0
+Greedy (k=0),1,15,0
+Greedy (k=0),1,16,0
+Greedy (k=0),1,17,0
+Greedy (k=0),1,18,0
+Greedy (k=0),1,19,0
+Greedy (k=0),1,20,0
+Greedy (k=0),1,21,1
+Greedy (k=0),1,22,2
+Greedy (k=0),1,23,2
+Greedy (k=0),1,24,2
+Greedy (k=0),1,25,2
+Greedy (k=0),1,26,2
+Greedy (k=0),1,27,2
+Greedy (k=0),1,28,2
+Greedy (k=0),1,29,2
+Greedy (k=0),1,30,2
+Greedy (k=0),1,31,3
+Greedy (k=0),1,32,4
+Greedy (k=0),1,33,5
+Greedy (k=0),1,34,6
+Greedy (k=0),1,35,6
+Greedy (k=0),1,36,6
+Greedy (k=0),1,37,6
+Greedy (k=0),1,38,6
+Greedy (k=0),1,39,6
+Greedy (k=0),1,40,6
+Greedy (k=0),1,41,6
+Greedy (k=0),1,42,6
+Greedy (k=0),1,43,6
+Greedy (k=0),1,44,6
+Greedy (k=0),1,45,6
+Greedy (k=0),1,46,6
+Greedy (k=0),1,47,6
+Greedy (k=0),1,48,6
+Greedy (k=0),1,49,6
+Greedy (k=0),1,50,6
+Greedy (k=0),1,51,6
+Greedy (k=0),1,52,7
+Greedy (k=0),1,53,7
+Greedy (k=0),1,54,7
+Greedy (k=0),1,55,8
+Greedy (k=0),1,56,8
+Greedy (k=0),1,57,8
+Greedy (k=0),1,58,9
+Greedy (k=0),1,59,9
+Greedy (k=0),1,60,9
+Greedy (k=0),1,61,10
+Greedy (k=0),1,62,10
+Greedy (k=0),1,63,10
+Greedy (k=0),1,64,11
+Greedy (k=0),1,65,11
+Greedy (k=0),1,66,12
+Greedy (k=0),1,67,12
+Greedy (k=0),1,68,12
+Greedy (k=0),1,69,12
+Greedy (k=0),1,70,13
+Greedy (k=0),1,71,13
+Greedy (k=0),1,72,14
+Greedy (k=0),1,73,14
+Greedy (k=0),1,74,14
+Greedy (k=0),1,75,14
+Greedy (k=0),1,76,14
+Greedy (k=0),1,77,14
+Greedy (k=0),1,78,14
+Greedy (k=0),1,79,15
+Greedy (k=0),1,80,16
+Greedy (k=0),1,81,17
+Greedy (k=0),1,82,17
+Greedy (k=0),1,83,18
+Greedy (k=0),1,84,19
+Greedy (k=0),1,85,19
+Greedy (k=0),1,86,19
+Greedy (k=0),1,87,19
+Greedy (k=0),1,88,19
+Greedy (k=0),1,89,19
+Greedy (k=0),1,90,19
+Greedy (k=0),1,91,19
+Greedy (k=0),1,92,19
+Greedy (k=0),1,93,19
+Greedy (k=0),1,94,19
+Greedy (k=0),1,95,19
+Greedy (k=0),1,96,19
+Greedy (k=0),1,97,20
+Greedy (k=0),1,98,20
+Greedy (k=0),1,99,20
+Greedy (k=0),1,100,20
+Greedy (k=0),1,101,20
+Greedy (k=0),1,102,20
+Greedy (k=0),1,103,21
+Greedy (k=0),1,104,21
+Greedy (k=0),1,105,21
+Greedy (k=0),1,106,21
+Greedy (k=0),1,107,21
+Greedy (k=0),1,108,21
+Greedy (k=0),1,109,21
+Greedy (k=0),1,110,21
+Greedy (k=0),1,111,21
+Greedy (k=0),1,112,21
+Greedy (k=0),1,113,21
+Greedy (k=0),1,114,21
+Greedy (k=0),1,115,21
+Greedy (k=0),1,116,21
+Greedy (k=0),1,117,21
+Greedy (k=0),1,118,21
+Greedy (k=0),1,119,21
+Greedy (k=0),1,120,21
+Greedy (k=0),1,121,21
+Greedy (k=0),1,122,21
+Greedy (k=0),1,123,21
+Greedy (k=0),1,124,21
+Greedy (k=0),1,125,21
+Greedy (k=0),1,126,21
+Greedy (k=0),1,127,21
+Greedy (k=0),1,128,21
+Greedy (k=0),1,129,21
+Greedy (k=0),1,130,21
+Greedy (k=0),1,131,21
+Greedy (k=0),1,132,21
+Greedy (k=0),1,133,21
+Greedy (k=0),1,134,21
+Greedy (k=0),1,135,21
+Greedy (k=0),1,136,21
+Greedy (k=0),1,137,21
+Greedy (k=0),1,138,21
+Greedy (k=0),1,139,21
+Greedy (k=0),1,140,21
+Greedy (k=0),1,141,21
+Greedy (k=0),1,142,21
+Greedy (k=0),1,143,21
+Greedy (k=0),1,144,21
+Greedy (k=0),1,145,21
+Greedy (k=0),1,146,21
+Greedy (k=0),1,147,21
+Greedy (k=0),1,148,21
+Greedy (k=0),1,149,21
+Greedy (k=0),1,150,21
+Greedy (k=0),1,151,21
+Greedy (k=0),1,152,21
+Greedy (k=0),1,153,21
+Greedy (k=0),1,154,21
+Greedy (k=0),1,155,21
+Greedy (k=0),1,156,21
+Greedy (k=0),1,157,21
+Greedy (k=0),1,158,21
+Greedy (k=0),1,159,21
+Greedy (k=0),1,160,21
+Greedy (k=0),1,161,21
+Greedy (k=0),1,162,21
+Greedy (k=0),1,163,21
+Greedy (k=0),1,164,21
+Greedy (k=0),1,165,21
+Greedy (k=0),1,166,21
+Greedy (k=0),1,167,21
+Greedy (k=0),1,168,21
+Greedy (k=0),1,169,21
+Greedy (k=0),1,170,21
+Greedy (k=0),1,171,21
+Greedy (k=0),1,172,22
+Greedy (k=0),1,173,22
+Greedy (k=0),1,174,22
+Greedy (k=0),1,175,22
+Greedy (k=0),1,176,22
+Greedy (k=0),1,177,22
+Greedy (k=0),1,178,22
+Greedy (k=0),1,179,22
+Greedy (k=0),1,180,22
+Greedy (k=0),1,181,22
+Greedy (k=0),1,182,23
+Greedy (k=0),1,183,23
+Greedy (k=0),1,184,23
+Greedy (k=0),1,185,23
+Greedy (k=0),1,186,23
+Greedy (k=0),1,187,23
+Greedy (k=0),1,188,23
+Greedy (k=0),1,189,23
+Greedy (k=0),1,190,23
+Greedy (k=0),1,191,23
+Greedy (k=0),1,192,23
+Greedy (k=0),1,193,23
+Greedy (k=0),1,194,23
+Greedy (k=0),1,195,23
+Greedy (k=0),1,196,23
+Greedy (k=0),1,197,23
+Greedy (k=0),1,198,23
+Greedy (k=0),1,199,23
+Greedy (k=0),1,200,23
+Greedy (k=0),1,201,23
+Greedy (k=0),1,202,23
+Greedy (k=0),1,203,23
+Greedy (k=0),1,204,23
+Greedy (k=0),1,205,24
+Greedy (k=0),1,206,24
+Greedy (k=0),1,207,24
+Greedy (k=0),1,208,24
+Greedy (k=0),1,209,24
+Greedy (k=0),1,210,24
+Greedy (k=0),1,211,25
+Greedy (k=0),1,212,25
+Greedy (k=0),1,213,25
+Greedy (k=0),1,214,25
+Greedy (k=0),1,215,25
+Greedy (k=0),1,216,25
+Greedy (k=0),1,217,25
+Greedy (k=0),1,218,25
+Greedy (k=0),1,219,25
+Greedy (k=0),1,220,25
+Greedy (k=0),1,221,26
+Greedy (k=0),1,222,26
+Greedy (k=0),1,223,27
+Greedy (k=0),1,224,27
+Greedy (k=0),1,225,27
+Greedy (k=0),1,226,27
+Greedy (k=0),1,227,27
+Greedy (k=0),1,228,27
+Greedy (k=0),1,229,27
+Greedy (k=0),1,230,27
+Greedy (k=0),1,231,28
+Greedy (k=0),1,232,28
+Greedy (k=0),1,233,28
+Greedy (k=0),1,234,28
+Greedy (k=0),1,235,29
+Greedy (k=0),1,236,29
+Greedy (k=0),1,237,29
+Greedy (k=0),1,238,30
+Greedy (k=0),1,239,30
+Greedy (k=0),1,240,31
+Greedy (k=0),1,241,32
+Greedy (k=0),1,242,32
+Greedy (k=0),1,243,32
+Greedy (k=0),1,244,32
+Greedy (k=0),1,245,32
+Greedy (k=0),1,246,32
+Greedy (k=0),1,247,32
+Greedy (k=0),1,248,32
+Greedy (k=0),1,249,32
+Greedy (k=0),1,250,32
+Greedy (k=0),2,1,0
+Greedy (k=0),2,2,0
+Greedy (k=0),2,3,0
+Greedy (k=0),2,4,0
+Greedy (k=0),2,5,1
+Greedy (k=0),2,6,1
+Greedy (k=0),2,7,1
+Greedy (k=0),2,8,1
+Greedy (k=0),2,9,1
+Greedy (k=0),2,10,1
+Greedy (k=0),2,11,1
+Greedy (k=0),2,12,2
+Greedy (k=0),2,13,2
+Greedy (k=0),2,14,2
+Greedy (k=0),2,15,2
+Greedy (k=0),2,16,2
+Greedy (k=0),2,17,2
+Greedy (k=0),2,18,2
+Greedy (k=0),2,19,2
+Greedy (k=0),2,20,2
+Greedy (k=0),2,21,2
+Greedy (k=0),2,22,2
+Greedy (k=0),2,23,2
+Greedy (k=0),2,24,2
+Greedy (k=0),2,25,2
+Greedy (k=0),2,26,2
+Greedy (k=0),2,27,2
+Greedy (k=0),2,28,2
+Greedy (k=0),2,29,2
+Greedy (k=0),2,30,2
+Greedy (k=0),2,31,2
+Greedy (k=0),2,32,2
+Greedy (k=0),2,33,2
+Greedy (k=0),2,34,2
+Greedy (k=0),2,35,2
+Greedy (k=0),2,36,2
+Greedy (k=0),2,37,2
+Greedy (k=0),2,38,2
+Greedy (k=0),2,39,2
+Greedy (k=0),2,40,2
+Greedy (k=0),2,41,2
+Greedy (k=0),2,42,2
+Greedy (k=0),2,43,3
+Greedy (k=0),2,44,3
+Greedy (k=0),2,45,3
+Greedy (k=0),2,46,3
+Greedy (k=0),2,47,3
+Greedy (k=0),2,48,3
+Greedy (k=0),2,49,3
+Greedy (k=0),2,50,3
+Greedy (k=0),2,51,3
+Greedy (k=0),2,52,3
+Greedy (k=0),2,53,3
+Greedy (k=0),2,54,4
+Greedy (k=0),2,55,4
+Greedy (k=0),2,56,4
+Greedy (k=0),2,57,4
+Greedy (k=0),2,58,4
+Greedy (k=0),2,59,4
+Greedy (k=0),2,60,4
+Greedy (k=0),2,61,4
+Greedy (k=0),2,62,4
+Greedy (k=0),2,63,4
+Greedy (k=0),2,64,4
+Greedy (k=0),2,65,4
+Greedy (k=0),2,66,4
+Greedy (k=0),2,67,4
+Greedy (k=0),2,68,4
+Greedy (k=0),2,69,4
+Greedy (k=0),2,70,4
+Greedy (k=0),2,71,4
+Greedy (k=0),2,72,4
+Greedy (k=0),2,73,5
+Greedy (k=0),2,74,5
+Greedy (k=0),2,75,5
+Greedy (k=0),2,76,5
+Greedy (k=0),2,77,5
+Greedy (k=0),2,78,6
+Greedy (k=0),2,79,6
+Greedy (k=0),2,80,6
+Greedy (k=0),2,81,6
+Greedy (k=0),2,82,6
+Greedy (k=0),2,83,6
+Greedy (k=0),2,84,6
+Greedy (k=0),2,85,6
+Greedy (k=0),2,86,6
+Greedy (k=0),2,87,6
+Greedy (k=0),2,88,6
+Greedy (k=0),2,89,6
+Greedy (k=0),2,90,6
+Greedy (k=0),2,91,6
+Greedy (k=0),2,92,6
+Greedy (k=0),2,93,6
+Greedy (k=0),2,94,7
+Greedy (k=0),2,95,7
+Greedy (k=0),2,96,7
+Greedy (k=0),2,97,8
+Greedy (k=0),2,98,8
+Greedy (k=0),2,99,8
+Greedy (k=0),2,100,8
+Greedy (k=0),2,101,9
+Greedy (k=0),2,102,10
+Greedy (k=0),2,103,10
+Greedy (k=0),2,104,10
+Greedy (k=0),2,105,10
+Greedy (k=0),2,106,10
+Greedy (k=0),2,107,10
+Greedy (k=0),2,108,10
+Greedy (k=0),2,109,10
+Greedy (k=0),2,110,10
+Greedy (k=0),2,111,11
+Greedy (k=0),2,112,11
+Greedy (k=0),2,113,11
+Greedy (k=0),2,114,11
+Greedy (k=0),2,115,12
+Greedy (k=0),2,116,12
+Greedy (k=0),2,117,12
+Greedy (k=0),2,118,12
+Greedy (k=0),2,119,12
+Greedy (k=0),2,120,12
+Greedy (k=0),2,121,12
+Greedy (k=0),2,122,12
+Greedy (k=0),2,123,12
+Greedy (k=0),2,124,12
+Greedy (k=0),2,125,12
+Greedy (k=0),2,126,12
+Greedy (k=0),2,127,12
+Greedy (k=0),2,128,12
+Greedy (k=0),2,129,12
+Greedy (k=0),2,130,12
+Greedy (k=0),2,131,12
+Greedy (k=0),2,132,12
+Greedy (k=0),2,133,12
+Greedy (k=0),2,134,12
+Greedy (k=0),2,135,12
+Greedy (k=0),2,136,12
+Greedy (k=0),2,137,12
+Greedy (k=0),2,138,12
+Greedy (k=0),2,139,12
+Greedy (k=0),2,140,13
+Greedy (k=0),2,141,13
+Greedy (k=0),2,142,13
+Greedy (k=0),2,143,14
+Greedy (k=0),2,144,14
+Greedy (k=0),2,145,14
+Greedy (k=0),2,146,14
+Greedy (k=0),2,147,14
+Greedy (k=0),2,148,14
+Greedy (k=0),2,149,14
+Greedy (k=0),2,150,14
+Greedy (k=0),2,151,14
+Greedy (k=0),2,152,15
+Greedy (k=0),2,153,15
+Greedy (k=0),2,154,15
+Greedy (k=0),2,155,15
+Greedy (k=0),2,156,15
+Greedy (k=0),2,157,16
+Greedy (k=0),2,158,16
+Greedy (k=0),2,159,16
+Greedy (k=0),2,160,17
+Greedy (k=0),2,161,17
+Greedy (k=0),2,162,17
+Greedy (k=0),2,163,18
+Greedy (k=0),2,164,18
+Greedy (k=0),2,165,18
+Greedy (k=0),2,166,18
+Greedy (k=0),2,167,18
+Greedy (k=0),2,168,19
+Greedy (k=0),2,169,19
+Greedy (k=0),2,170,20
+Greedy (k=0),2,171,21
+Greedy (k=0),2,172,22
+Greedy (k=0),2,173,23
+Greedy (k=0),2,174,23
+Greedy (k=0),2,175,23
+Greedy (k=0),2,176,23
+Greedy (k=0),2,177,23
+Greedy (k=0),2,178,23
+Greedy (k=0),2,179,23
+Greedy (k=0),2,180,23
+Greedy (k=0),2,181,23
+Greedy (k=0),2,182,23
+Greedy (k=0),2,183,24
+Greedy (k=0),2,184,24
+Greedy (k=0),2,185,24
+Greedy (k=0),2,186,24
+Greedy (k=0),2,187,25
+Greedy (k=0),2,188,26
+Greedy (k=0),2,189,26
+Greedy (k=0),2,190,26
+Greedy (k=0),2,191,26
+Greedy (k=0),2,192,26
+Greedy (k=0),2,193,26
+Greedy (k=0),2,194,26
+Greedy (k=0),2,195,26
+Greedy (k=0),2,196,26
+Greedy (k=0),2,197,26
+Greedy (k=0),2,198,27
+Greedy (k=0),2,199,27
+Greedy (k=0),2,200,27
+Greedy (k=0),2,201,27
+Greedy (k=0),2,202,27
+Greedy (k=0),2,203,28
+Greedy (k=0),2,204,28
+Greedy (k=0),2,205,28
+Greedy (k=0),2,206,29
+Greedy (k=0),2,207,29
+Greedy (k=0),2,208,29
+Greedy (k=0),2,209,29
+Greedy (k=0),2,210,29
+Greedy (k=0),2,211,29
+Greedy (k=0),2,212,29
+Greedy (k=0),2,213,29
+Greedy (k=0),2,214,29
+Greedy (k=0),2,215,29
+Greedy (k=0),2,216,29
+Greedy (k=0),2,217,29
+Greedy (k=0),2,218,30
+Greedy (k=0),2,219,30
+Greedy (k=0),2,220,30
+Greedy (k=0),2,221,30
+Greedy (k=0),2,222,30
+Greedy (k=0),2,223,30
+Greedy (k=0),2,224,30
+Greedy (k=0),2,225,30
+Greedy (k=0),2,226,30
+Greedy (k=0),2,227,30
+Greedy (k=0),2,228,30
+Greedy (k=0),2,229,30
+Greedy (k=0),2,230,30
+Greedy (k=0),2,231,30
+Greedy (k=0),2,232,30
+Greedy (k=0),2,233,30
+Greedy (k=0),2,234,30
+Greedy (k=0),2,235,31
+Greedy (k=0),2,236,31
+Greedy (k=0),2,237,31
+Greedy (k=0),2,238,31
+Greedy (k=0),2,239,32
+Greedy (k=0),2,240,32
+Greedy (k=0),2,241,32
+Greedy (k=0),2,242,33
+Greedy (k=0),2,243,34
+Greedy (k=0),2,244,34
+Greedy (k=0),2,245,34
+Greedy (k=0),2,246,35
+Greedy (k=0),2,247,36
+Greedy (k=0),2,248,36
+Greedy (k=0),2,249,36
+Greedy (k=0),2,250,36
+Greedy (k=0),3,1,0
+Greedy (k=0),3,2,0
+Greedy (k=0),3,3,0
+Greedy (k=0),3,4,0
+Greedy (k=0),3,5,0
+Greedy (k=0),3,6,0
+Greedy (k=0),3,7,0
+Greedy (k=0),3,8,0
+Greedy (k=0),3,9,0
+Greedy (k=0),3,10,0
+Greedy (k=0),3,11,0
+Greedy (k=0),3,12,0
+Greedy (k=0),3,13,0
+Greedy (k=0),3,14,0
+Greedy (k=0),3,15,0
+Greedy (k=0),3,16,0
+Greedy (k=0),3,17,0
+Greedy (k=0),3,18,0
+Greedy (k=0),3,19,0
+Greedy (k=0),3,20,0
+Greedy (k=0),3,21,0
+Greedy (k=0),3,22,0
+Greedy (k=0),3,23,0
+Greedy (k=0),3,24,0
+Greedy (k=0),3,25,0
+Greedy (k=0),3,26,0
+Greedy (k=0),3,27,0
+Greedy (k=0),3,28,0
+Greedy (k=0),3,29,1
+Greedy (k=0),3,30,1
+Greedy (k=0),3,31,1
+Greedy (k=0),3,32,1
+Greedy (k=0),3,33,1
+Greedy (k=0),3,34,1
+Greedy (k=0),3,35,1
+Greedy (k=0),3,36,1
+Greedy (k=0),3,37,1
+Greedy (k=0),3,38,1
+Greedy (k=0),3,39,1
+Greedy (k=0),3,40,1
+Greedy (k=0),3,41,1
+Greedy (k=0),3,42,1
+Greedy (k=0),3,43,1
+Greedy (k=0),3,44,1
+Greedy (k=0),3,45,1
+Greedy (k=0),3,46,1
+Greedy (k=0),3,47,1
+Greedy (k=0),3,48,1
+Greedy (k=0),3,49,1
+Greedy (k=0),3,50,1
+Greedy (k=0),3,51,1
+Greedy (k=0),3,52,1
+Greedy (k=0),3,53,1
+Greedy (k=0),3,54,1
+Greedy (k=0),3,55,1
+Greedy (k=0),3,56,1
+Greedy (k=0),3,57,1
+Greedy (k=0),3,58,1
+Greedy (k=0),3,59,1
+Greedy (k=0),3,60,1
+Greedy (k=0),3,61,1
+Greedy (k=0),3,62,1
+Greedy (k=0),3,63,1
+Greedy (k=0),3,64,1
+Greedy (k=0),3,65,1
+Greedy (k=0),3,66,1
+Greedy (k=0),3,67,1
+Greedy (k=0),3,68,1
+Greedy (k=0),3,69,1
+Greedy (k=0),3,70,2
+Greedy (k=0),3,71,2
+Greedy (k=0),3,72,2
+Greedy (k=0),3,73,3
+Greedy (k=0),3,74,3
+Greedy (k=0),3,75,3
+Greedy (k=0),3,76,3
+Greedy (k=0),3,77,3
+Greedy (k=0),3,78,3
+Greedy (k=0),3,79,3
+Greedy (k=0),3,80,3
+Greedy (k=0),3,81,3
+Greedy (k=0),3,82,3
+Greedy (k=0),3,83,3
+Greedy (k=0),3,84,3
+Greedy (k=0),3,85,3
+Greedy (k=0),3,86,3
+Greedy (k=0),3,87,4
+Greedy (k=0),3,88,5
+Greedy (k=0),3,89,5
+Greedy (k=0),3,90,5
+Greedy (k=0),3,91,5
+Greedy (k=0),3,92,5
+Greedy (k=0),3,93,5
+Greedy (k=0),3,94,6
+Greedy (k=0),3,95,7
+Greedy (k=0),3,96,7
+Greedy (k=0),3,97,7
+Greedy (k=0),3,98,7
+Greedy (k=0),3,99,7
+Greedy (k=0),3,100,7
+Greedy (k=0),3,101,7
+Greedy (k=0),3,102,7
+Greedy (k=0),3,103,7
+Greedy (k=0),3,104,8
+Greedy (k=0),3,105,8
+Greedy (k=0),3,106,8
+Greedy (k=0),3,107,8
+Greedy (k=0),3,108,8
+Greedy (k=0),3,109,8
+Greedy (k=0),3,110,8
+Greedy (k=0),3,111,8
+Greedy (k=0),3,112,8
+Greedy (k=0),3,113,8
+Greedy (k=0),3,114,8
+Greedy (k=0),3,115,8
+Greedy (k=0),3,116,8
+Greedy (k=0),3,117,8
+Greedy (k=0),3,118,8
+Greedy (k=0),3,119,8
+Greedy (k=0),3,120,8
+Greedy (k=0),3,121,8
+Greedy (k=0),3,122,9
+Greedy (k=0),3,123,9
+Greedy (k=0),3,124,9
+Greedy (k=0),3,125,10
+Greedy (k=0),3,126,10
+Greedy (k=0),3,127,10
+Greedy (k=0),3,128,10
+Greedy (k=0),3,129,10
+Greedy (k=0),3,130,10
+Greedy (k=0),3,131,10
+Greedy (k=0),3,132,10
+Greedy (k=0),3,133,10
+Greedy (k=0),3,134,11
+Greedy (k=0),3,135,11
+Greedy (k=0),3,136,11
+Greedy (k=0),3,137,11
+Greedy (k=0),3,138,11
+Greedy (k=0),3,139,11
+Greedy (k=0),3,140,11
+Greedy (k=0),3,141,11
+Greedy (k=0),3,142,11
+Greedy (k=0),3,143,11
+Greedy (k=0),3,144,12
+Greedy (k=0),3,145,12
+Greedy (k=0),3,146,12
+Greedy (k=0),3,147,13
+Greedy (k=0),3,148,13
+Greedy (k=0),3,149,13
+Greedy (k=0),3,150,13
+Greedy (k=0),3,151,14
+Greedy (k=0),3,152,15
+Greedy (k=0),3,153,15
+Greedy (k=0),3,154,15
+Greedy (k=0),3,155,15
+Greedy (k=0),3,156,15
+Greedy (k=0),3,157,15
+Greedy (k=0),3,158,15
+Greedy (k=0),3,159,15
+Greedy (k=0),3,160,15
+Greedy (k=0),3,161,15
+Greedy (k=0),3,162,15
+Greedy (k=0),3,163,15
+Greedy (k=0),3,164,15
+Greedy (k=0),3,165,15
+Greedy (k=0),3,166,15
+Greedy (k=0),3,167,15
+Greedy (k=0),3,168,15
+Greedy (k=0),3,169,15
+Greedy (k=0),3,170,15
+Greedy (k=0),3,171,15
+Greedy (k=0),3,172,15
+Greedy (k=0),3,173,15
+Greedy (k=0),3,174,15
+Greedy (k=0),3,175,15
+Greedy (k=0),3,176,15
+Greedy (k=0),3,177,15
+Greedy (k=0),3,178,16
+Greedy (k=0),3,179,16
+Greedy (k=0),3,180,16
+Greedy (k=0),3,181,16
+Greedy (k=0),3,182,16
+Greedy (k=0),3,183,16
+Greedy (k=0),3,184,16
+Greedy (k=0),3,185,17
+Greedy (k=0),3,186,17
+Greedy (k=0),3,187,17
+Greedy (k=0),3,188,17
+Greedy (k=0),3,189,18
+Greedy (k=0),3,190,18
+Greedy (k=0),3,191,19
+Greedy (k=0),3,192,19
+Greedy (k=0),3,193,19
+Greedy (k=0),3,194,20
+Greedy (k=0),3,195,20
+Greedy (k=0),3,196,21
+Greedy (k=0),3,197,21
+Greedy (k=0),3,198,21
+Greedy (k=0),3,199,22
+Greedy (k=0),3,200,22
+Greedy (k=0),3,201,22
+Greedy (k=0),3,202,23
+Greedy (k=0),3,203,24
+Greedy (k=0),3,204,25
+Greedy (k=0),3,205,26
+Greedy (k=0),3,206,27
+Greedy (k=0),3,207,28
+Greedy (k=0),3,208,28
+Greedy (k=0),3,209,28
+Greedy (k=0),3,210,28
+Greedy (k=0),3,211,28
+Greedy (k=0),3,212,28
+Greedy (k=0),3,213,28
+Greedy (k=0),3,214,29
+Greedy (k=0),3,215,30
+Greedy (k=0),3,216,31
+Greedy (k=0),3,217,31
+Greedy (k=0),3,218,32
+Greedy (k=0),3,219,32
+Greedy (k=0),3,220,33
+Greedy (k=0),3,221,33
+Greedy (k=0),3,222,34
+Greedy (k=0),3,223,34
+Greedy (k=0),3,224,35
+Greedy (k=0),3,225,36
+Greedy (k=0),3,226,36
+Greedy (k=0),3,227,36
+Greedy (k=0),3,228,37
+Greedy (k=0),3,229,38
+Greedy (k=0),3,230,38
+Greedy (k=0),3,231,38
+Greedy (k=0),3,232,38
+Greedy (k=0),3,233,38
+Greedy (k=0),3,234,38
+Greedy (k=0),3,235,38
+Greedy (k=0),3,236,38
+Greedy (k=0),3,237,38
+Greedy (k=0),3,238,38
+Greedy (k=0),3,239,38
+Greedy (k=0),3,240,38
+Greedy (k=0),3,241,38
+Greedy (k=0),3,242,39
+Greedy (k=0),3,243,39
+Greedy (k=0),3,244,39
+Greedy (k=0),3,245,39
+Greedy (k=0),3,246,39
+Greedy (k=0),3,247,39
+Greedy (k=0),3,248,39
+Greedy (k=0),3,249,39
+Greedy (k=0),3,250,39
+Greedy (k=0),4,1,0
+Greedy (k=0),4,2,0
+Greedy (k=0),4,3,0
+Greedy (k=0),4,4,0
+Greedy (k=0),4,5,0
+Greedy (k=0),4,6,0
+Greedy (k=0),4,7,0
+Greedy (k=0),4,8,0
+Greedy (k=0),4,9,0
+Greedy (k=0),4,10,0
+Greedy (k=0),4,11,0
+Greedy (k=0),4,12,0
+Greedy (k=0),4,13,0
+Greedy (k=0),4,14,0
+Greedy (k=0),4,15,1
+Greedy (k=0),4,16,1
+Greedy (k=0),4,17,2
+Greedy (k=0),4,18,2
+Greedy (k=0),4,19,2
+Greedy (k=0),4,20,2
+Greedy (k=0),4,21,2
+Greedy (k=0),4,22,3
+Greedy (k=0),4,23,3
+Greedy (k=0),4,24,3
+Greedy (k=0),4,25,3
+Greedy (k=0),4,26,3
+Greedy (k=0),4,27,3
+Greedy (k=0),4,28,3
+Greedy (k=0),4,29,3
+Greedy (k=0),4,30,3
+Greedy (k=0),4,31,3
+Greedy (k=0),4,32,3
+Greedy (k=0),4,33,3
+Greedy (k=0),4,34,3
+Greedy (k=0),4,35,3
+Greedy (k=0),4,36,3
+Greedy (k=0),4,37,3
+Greedy (k=0),4,38,3
+Greedy (k=0),4,39,3
+Greedy (k=0),4,40,3
+Greedy (k=0),4,41,3
+Greedy (k=0),4,42,3
+Greedy (k=0),4,43,3
+Greedy (k=0),4,44,3
+Greedy (k=0),4,45,3
+Greedy (k=0),4,46,3
+Greedy (k=0),4,47,3
+Greedy (k=0),4,48,3
+Greedy (k=0),4,49,3
+Greedy (k=0),4,50,4
+Greedy (k=0),4,51,5
+Greedy (k=0),4,52,5
+Greedy (k=0),4,53,6
+Greedy (k=0),4,54,7
+Greedy (k=0),4,55,7
+Greedy (k=0),4,56,7
+Greedy (k=0),4,57,7
+Greedy (k=0),4,58,8
+Greedy (k=0),4,59,9
+Greedy (k=0),4,60,9
+Greedy (k=0),4,61,10
+Greedy (k=0),4,62,10
+Greedy (k=0),4,63,11
+Greedy (k=0),4,64,11
+Greedy (k=0),4,65,12
+Greedy (k=0),4,66,12
+Greedy (k=0),4,67,13
+Greedy (k=0),4,68,14
+Greedy (k=0),4,69,14
+Greedy (k=0),4,70,14
+Greedy (k=0),4,71,14
+Greedy (k=0),4,72,14
+Greedy (k=0),4,73,15
+Greedy (k=0),4,74,16
+Greedy (k=0),4,75,16
+Greedy (k=0),4,76,16
+Greedy (k=0),4,77,17
+Greedy (k=0),4,78,18
+Greedy (k=0),4,79,18
+Greedy (k=0),4,80,18
+Greedy (k=0),4,81,19
+Greedy (k=0),4,82,19
+Greedy (k=0),4,83,19
+Greedy (k=0),4,84,19
+Greedy (k=0),4,85,19
+Greedy (k=0),4,86,19
+Greedy (k=0),4,87,20
+Greedy (k=0),4,88,20
+Greedy (k=0),4,89,20
+Greedy (k=0),4,90,20
+Greedy (k=0),4,91,20
+Greedy (k=0),4,92,20
+Greedy (k=0),4,93,20
+Greedy (k=0),4,94,20
+Greedy (k=0),4,95,20
+Greedy (k=0),4,96,20
+Greedy (k=0),4,97,20
+Greedy (k=0),4,98,20
+Greedy (k=0),4,99,20
+Greedy (k=0),4,100,20
+Greedy (k=0),4,101,21
+Greedy (k=0),4,102,21
+Greedy (k=0),4,103,21
+Greedy (k=0),4,104,21
+Greedy (k=0),4,105,21
+Greedy (k=0),4,106,21
+Greedy (k=0),4,107,21
+Greedy (k=0),4,108,21
+Greedy (k=0),4,109,22
+Greedy (k=0),4,110,22
+Greedy (k=0),4,111,23
+Greedy (k=0),4,112,24
+Greedy (k=0),4,113,24
+Greedy (k=0),4,114,24
+Greedy (k=0),4,115,24
+Greedy (k=0),4,116,25
+Greedy (k=0),4,117,25
+Greedy (k=0),4,118,25
+Greedy (k=0),4,119,25
+Greedy (k=0),4,120,25
+Greedy (k=0),4,121,26
+Greedy (k=0),4,122,26
+Greedy (k=0),4,123,26
+Greedy (k=0),4,124,26
+Greedy (k=0),4,125,26
+Greedy (k=0),4,126,26
+Greedy (k=0),4,127,26
+Greedy (k=0),4,128,27
+Greedy (k=0),4,129,27
+Greedy (k=0),4,130,27
+Greedy (k=0),4,131,28
+Greedy (k=0),4,132,28
+Greedy (k=0),4,133,28
+Greedy (k=0),4,134,28
+Greedy (k=0),4,135,28
+Greedy (k=0),4,136,28
+Greedy (k=0),4,137,29
+Greedy (k=0),4,138,29
+Greedy (k=0),4,139,29
+Greedy (k=0),4,140,29
+Greedy (k=0),4,141,30
+Greedy (k=0),4,142,30
+Greedy (k=0),4,143,30
+Greedy (k=0),4,144,30
+Greedy (k=0),4,145,30
+Greedy (k=0),4,146,30
+Greedy (k=0),4,147,30
+Greedy (k=0),4,148,30
+Greedy (k=0),4,149,30
+Greedy (k=0),4,150,30
+Greedy (k=0),4,151,30
+Greedy (k=0),4,152,30
+Greedy (k=0),4,153,30
+Greedy (k=0),4,154,30
+Greedy (k=0),4,155,30
+Greedy (k=0),4,156,30
+Greedy (k=0),4,157,31
+Greedy (k=0),4,158,31
+Greedy (k=0),4,159,31
+Greedy (k=0),4,160,31
+Greedy (k=0),4,161,32
+Greedy (k=0),4,162,33
+Greedy (k=0),4,163,33
+Greedy (k=0),4,164,33
+Greedy (k=0),4,165,34
+Greedy (k=0),4,166,34
+Greedy (k=0),4,167,35
+Greedy (k=0),4,168,35
+Greedy (k=0),4,169,35
+Greedy (k=0),4,170,35
+Greedy (k=0),4,171,36
+Greedy (k=0),4,172,37
+Greedy (k=0),4,173,37
+Greedy (k=0),4,174,38
+Greedy (k=0),4,175,38
+Greedy (k=0),4,176,38
+Greedy (k=0),4,177,39
+Greedy (k=0),4,178,39
+Greedy (k=0),4,179,39
+Greedy (k=0),4,180,39
+Greedy (k=0),4,181,39
+Greedy (k=0),4,182,39
+Greedy (k=0),4,183,39
+Greedy (k=0),4,184,40
+Greedy (k=0),4,185,41
+Greedy (k=0),4,186,41
+Greedy (k=0),4,187,41
+Greedy (k=0),4,188,41
+Greedy (k=0),4,189,41
+Greedy (k=0),4,190,42
+Greedy (k=0),4,191,42
+Greedy (k=0),4,192,42
+Greedy (k=0),4,193,42
+Greedy (k=0),4,194,42
+Greedy (k=0),4,195,43
+Greedy (k=0),4,196,43
+Greedy (k=0),4,197,43
+Greedy (k=0),4,198,43
+Greedy (k=0),4,199,43
+Greedy (k=0),4,200,43
+Greedy (k=0),4,201,43
+Greedy (k=0),4,202,43
+Greedy (k=0),4,203,43
+Greedy (k=0),4,204,43
+Greedy (k=0),4,205,43
+Greedy (k=0),4,206,43
+Greedy (k=0),4,207,43
+Greedy (k=0),4,208,43
+Greedy (k=0),4,209,43
+Greedy (k=0),4,210,43
+Greedy (k=0),4,211,43
+Greedy (k=0),4,212,43
+Greedy (k=0),4,213,43
+Greedy (k=0),4,214,43
+Greedy (k=0),4,215,43
+Greedy (k=0),4,216,43
+Greedy (k=0),4,217,43
+Greedy (k=0),4,218,43
+Greedy (k=0),4,219,43
+Greedy (k=0),4,220,43
+Greedy (k=0),4,221,44
+Greedy (k=0),4,222,45
+Greedy (k=0),4,223,45
+Greedy (k=0),4,224,45
+Greedy (k=0),4,225,45
+Greedy (k=0),4,226,45
+Greedy (k=0),4,227,46
+Greedy (k=0),4,228,46
+Greedy (k=0),4,229,47
+Greedy (k=0),4,230,47
+Greedy (k=0),4,231,47
+Greedy (k=0),4,232,47
+Greedy (k=0),4,233,47
+Greedy (k=0),4,234,48
+Greedy (k=0),4,235,48
+Greedy (k=0),4,236,49
+Greedy (k=0),4,237,50
+Greedy (k=0),4,238,50
+Greedy (k=0),4,239,50
+Greedy (k=0),4,240,50
+Greedy (k=0),4,241,50
+Greedy (k=0),4,242,50
+Greedy (k=0),4,243,50
+Greedy (k=0),4,244,50
+Greedy (k=0),4,245,50
+Greedy (k=0),4,246,50
+Greedy (k=0),4,247,50
+Greedy (k=0),4,248,50
+Greedy (k=0),4,249,51
+Greedy (k=0),4,250,52
+Greedy (k=0),5,1,0
+Greedy (k=0),5,2,0
+Greedy (k=0),5,3,0
+Greedy (k=0),5,4,0
+Greedy (k=0),5,5,0
+Greedy (k=0),5,6,0
+Greedy (k=0),5,7,0
+Greedy (k=0),5,8,0
+Greedy (k=0),5,9,0
+Greedy (k=0),5,10,0
+Greedy (k=0),5,11,0
+Greedy (k=0),5,12,0
+Greedy (k=0),5,13,0
+Greedy (k=0),5,14,0
+Greedy (k=0),5,15,0
+Greedy (k=0),5,16,0
+Greedy (k=0),5,17,0
+Greedy (k=0),5,18,0
+Greedy (k=0),5,19,0
+Greedy (k=0),5,20,0
+Greedy (k=0),5,21,0
+Greedy (k=0),5,22,0
+Greedy (k=0),5,23,0
+Greedy (k=0),5,24,0
+Greedy (k=0),5,25,0
+Greedy (k=0),5,26,0
+Greedy (k=0),5,27,0
+Greedy (k=0),5,28,0
+Greedy (k=0),5,29,0
+Greedy (k=0),5,30,0
+Greedy (k=0),5,31,0
+Greedy (k=0),5,32,0
+Greedy (k=0),5,33,0
+Greedy (k=0),5,34,0
+Greedy (k=0),5,35,0
+Greedy (k=0),5,36,0
+Greedy (k=0),5,37,0
+Greedy (k=0),5,38,1
+Greedy (k=0),5,39,1
+Greedy (k=0),5,40,1
+Greedy (k=0),5,41,1
+Greedy (k=0),5,42,2
+Greedy (k=0),5,43,3
+Greedy (k=0),5,44,3
+Greedy (k=0),5,45,4
+Greedy (k=0),5,46,4
+Greedy (k=0),5,47,4
+Greedy (k=0),5,48,5
+Greedy (k=0),5,49,5
+Greedy (k=0),5,50,5
+Greedy (k=0),5,51,5
+Greedy (k=0),5,52,5
+Greedy (k=0),5,53,5
+Greedy (k=0),5,54,5
+Greedy (k=0),5,55,5
+Greedy (k=0),5,56,5
+Greedy (k=0),5,57,5
+Greedy (k=0),5,58,5
+Greedy (k=0),5,59,5
+Greedy (k=0),5,60,5
+Greedy (k=0),5,61,5
+Greedy (k=0),5,62,5
+Greedy (k=0),5,63,6
+Greedy (k=0),5,64,6
+Greedy (k=0),5,65,6
+Greedy (k=0),5,66,6
+Greedy (k=0),5,67,6
+Greedy (k=0),5,68,6
+Greedy (k=0),5,69,6
+Greedy (k=0),5,70,6
+Greedy (k=0),5,71,6
+Greedy (k=0),5,72,6
+Greedy (k=0),5,73,6
+Greedy (k=0),5,74,6
+Greedy (k=0),5,75,7
+Greedy (k=0),5,76,7
+Greedy (k=0),5,77,8
+Greedy (k=0),5,78,8
+Greedy (k=0),5,79,8
+Greedy (k=0),5,80,8
+Greedy (k=0),5,81,8
+Greedy (k=0),5,82,9
+Greedy (k=0),5,83,9
+Greedy (k=0),5,84,9
+Greedy (k=0),5,85,9
+Greedy (k=0),5,86,9
+Greedy (k=0),5,87,9
+Greedy (k=0),5,88,9
+Greedy (k=0),5,89,9
+Greedy (k=0),5,90,9
+Greedy (k=0),5,91,9
+Greedy (k=0),5,92,10
+Greedy (k=0),5,93,10
+Greedy (k=0),5,94,11
+Greedy (k=0),5,95,11
+Greedy (k=0),5,96,11
+Greedy (k=0),5,97,11
+Greedy (k=0),5,98,11
+Greedy (k=0),5,99,11
+Greedy (k=0),5,100,11
+Greedy (k=0),5,101,12
+Greedy (k=0),5,102,12
+Greedy (k=0),5,103,12
+Greedy (k=0),5,104,12
+Greedy (k=0),5,105,12
+Greedy (k=0),5,106,12
+Greedy (k=0),5,107,12
+Greedy (k=0),5,108,12
+Greedy (k=0),5,109,12
+Greedy (k=0),5,110,12
+Greedy (k=0),5,111,13
+Greedy (k=0),5,112,14
+Greedy (k=0),5,113,14
+Greedy (k=0),5,114,15
+Greedy (k=0),5,115,15
+Greedy (k=0),5,116,15
+Greedy (k=0),5,117,15
+Greedy (k=0),5,118,16
+Greedy (k=0),5,119,16
+Greedy (k=0),5,120,16
+Greedy (k=0),5,121,16
+Greedy (k=0),5,122,16
+Greedy (k=0),5,123,16
+Greedy (k=0),5,124,16
+Greedy (k=0),5,125,16
+Greedy (k=0),5,126,16
+Greedy (k=0),5,127,16
+Greedy (k=0),5,128,16
+Greedy (k=0),5,129,17
+Greedy (k=0),5,130,17
+Greedy (k=0),5,131,17
+Greedy (k=0),5,132,18
+Greedy (k=0),5,133,18
+Greedy (k=0),5,134,19
+Greedy (k=0),5,135,19
+Greedy (k=0),5,136,19
+Greedy (k=0),5,137,19
+Greedy (k=0),5,138,19
+Greedy (k=0),5,139,19
+Greedy (k=0),5,140,19
+Greedy (k=0),5,141,20
+Greedy (k=0),5,142,20
+Greedy (k=0),5,143,21
+Greedy (k=0),5,144,21
+Greedy (k=0),5,145,21
+Greedy (k=0),5,146,21
+Greedy (k=0),5,147,21
+Greedy (k=0),5,148,21
+Greedy (k=0),5,149,22
+Greedy (k=0),5,150,22
+Greedy (k=0),5,151,22
+Greedy (k=0),5,152,23
+Greedy (k=0),5,153,23
+Greedy (k=0),5,154,23
+Greedy (k=0),5,155,23
+Greedy (k=0),5,156,23
+Greedy (k=0),5,157,23
+Greedy (k=0),5,158,23
+Greedy (k=0),5,159,24
+Greedy (k=0),5,160,25
+Greedy (k=0),5,161,25
+Greedy (k=0),5,162,25
+Greedy (k=0),5,163,25
+Greedy (k=0),5,164,25
+Greedy (k=0),5,165,26
+Greedy (k=0),5,166,27
+Greedy (k=0),5,167,27
+Greedy (k=0),5,168,27
+Greedy (k=0),5,169,28
+Greedy (k=0),5,170,29
+Greedy (k=0),5,171,29
+Greedy (k=0),5,172,29
+Greedy (k=0),5,173,29
+Greedy (k=0),5,174,29
+Greedy (k=0),5,175,29
+Greedy (k=0),5,176,29
+Greedy (k=0),5,177,29
+Greedy (k=0),5,178,29
+Greedy (k=0),5,179,29
+Greedy (k=0),5,180,29
+Greedy (k=0),5,181,29
+Greedy (k=0),5,182,29
+Greedy (k=0),5,183,29
+Greedy (k=0),5,184,29
+Greedy (k=0),5,185,30
+Greedy (k=0),5,186,30
+Greedy (k=0),5,187,30
+Greedy (k=0),5,188,31
+Greedy (k=0),5,189,31
+Greedy (k=0),5,190,31
+Greedy (k=0),5,191,31
+Greedy (k=0),5,192,32
+Greedy (k=0),5,193,32
+Greedy (k=0),5,194,32
+Greedy (k=0),5,195,32
+Greedy (k=0),5,196,32
+Greedy (k=0),5,197,32
+Greedy (k=0),5,198,33
+Greedy (k=0),5,199,33
+Greedy (k=0),5,200,33
+Greedy (k=0),5,201,33
+Greedy (k=0),5,202,34
+Greedy (k=0),5,203,34
+Greedy (k=0),5,204,34
+Greedy (k=0),5,205,34
+Greedy (k=0),5,206,35
+Greedy (k=0),5,207,35
+Greedy (k=0),5,208,35
+Greedy (k=0),5,209,35
+Greedy (k=0),5,210,35
+Greedy (k=0),5,211,36
+Greedy (k=0),5,212,36
+Greedy (k=0),5,213,37
+Greedy (k=0),5,214,37
+Greedy (k=0),5,215,37
+Greedy (k=0),5,216,37
+Greedy (k=0),5,217,37
+Greedy (k=0),5,218,37
+Greedy (k=0),5,219,37
+Greedy (k=0),5,220,37
+Greedy (k=0),5,221,37
+Greedy (k=0),5,222,37
+Greedy (k=0),5,223,37
+Greedy (k=0),5,224,37
+Greedy (k=0),5,225,37
+Greedy (k=0),5,226,37
+Greedy (k=0),5,227,37
+Greedy (k=0),5,228,37
+Greedy (k=0),5,229,37
+Greedy (k=0),5,230,37
+Greedy (k=0),5,231,37
+Greedy (k=0),5,232,38
+Greedy (k=0),5,233,38
+Greedy (k=0),5,234,38
+Greedy (k=0),5,235,38
+Greedy (k=0),5,236,38
+Greedy (k=0),5,237,38
+Greedy (k=0),5,238,38
+Greedy (k=0),5,239,39
+Greedy (k=0),5,240,40
+Greedy (k=0),5,241,40
+Greedy (k=0),5,242,40
+Greedy (k=0),5,243,40
+Greedy (k=0),5,244,40
+Greedy (k=0),5,245,40
+Greedy (k=0),5,246,40
+Greedy (k=0),5,247,40
+Greedy (k=0),5,248,40
+Greedy (k=0),5,249,40
+Greedy (k=0),5,250,40
+Greedy (k=0),6,1,0
+Greedy (k=0),6,2,0
+Greedy (k=0),6,3,0
+Greedy (k=0),6,4,0
+Greedy (k=0),6,5,0
+Greedy (k=0),6,6,0
+Greedy (k=0),6,7,0
+Greedy (k=0),6,8,0
+Greedy (k=0),6,9,0
+Greedy (k=0),6,10,0
+Greedy (k=0),6,11,0
+Greedy (k=0),6,12,0
+Greedy (k=0),6,13,0
+Greedy (k=0),6,14,0
+Greedy (k=0),6,15,0
+Greedy (k=0),6,16,0
+Greedy (k=0),6,17,0
+Greedy (k=0),6,18,0
+Greedy (k=0),6,19,0
+Greedy (k=0),6,20,0
+Greedy (k=0),6,21,0
+Greedy (k=0),6,22,0
+Greedy (k=0),6,23,0
+Greedy (k=0),6,24,0
+Greedy (k=0),6,25,0
+Greedy (k=0),6,26,0
+Greedy (k=0),6,27,0
+Greedy (k=0),6,28,0
+Greedy (k=0),6,29,0
+Greedy (k=0),6,30,0
+Greedy (k=0),6,31,0
+Greedy (k=0),6,32,1
+Greedy (k=0),6,33,1
+Greedy (k=0),6,34,1
+Greedy (k=0),6,35,1
+Greedy (k=0),6,36,1
+Greedy (k=0),6,37,2
+Greedy (k=0),6,38,2
+Greedy (k=0),6,39,2
+Greedy (k=0),6,40,2
+Greedy (k=0),6,41,2
+Greedy (k=0),6,42,2
+Greedy (k=0),6,43,3
+Greedy (k=0),6,44,3
+Greedy (k=0),6,45,4
+Greedy (k=0),6,46,4
+Greedy (k=0),6,47,4
+Greedy (k=0),6,48,4
+Greedy (k=0),6,49,4
+Greedy (k=0),6,50,4
+Greedy (k=0),6,51,4
+Greedy (k=0),6,52,5
+Greedy (k=0),6,53,6
+Greedy (k=0),6,54,6
+Greedy (k=0),6,55,7
+Greedy (k=0),6,56,8
+Greedy (k=0),6,57,8
+Greedy (k=0),6,58,8
+Greedy (k=0),6,59,8
+Greedy (k=0),6,60,8
+Greedy (k=0),6,61,8
+Greedy (k=0),6,62,8
+Greedy (k=0),6,63,8
+Greedy (k=0),6,64,8
+Greedy (k=0),6,65,8
+Greedy (k=0),6,66,8
+Greedy (k=0),6,67,8
+Greedy (k=0),6,68,9
+Greedy (k=0),6,69,9
+Greedy (k=0),6,70,9
+Greedy (k=0),6,71,9
+Greedy (k=0),6,72,9
+Greedy (k=0),6,73,9
+Greedy (k=0),6,74,9
+Greedy (k=0),6,75,10
+Greedy (k=0),6,76,10
+Greedy (k=0),6,77,10
+Greedy (k=0),6,78,10
+Greedy (k=0),6,79,10
+Greedy (k=0),6,80,10
+Greedy (k=0),6,81,10
+Greedy (k=0),6,82,11
+Greedy (k=0),6,83,11
+Greedy (k=0),6,84,11
+Greedy (k=0),6,85,11
+Greedy (k=0),6,86,11
+Greedy (k=0),6,87,11
+Greedy (k=0),6,88,11
+Greedy (k=0),6,89,12
+Greedy (k=0),6,90,12
+Greedy (k=0),6,91,12
+Greedy (k=0),6,92,12
+Greedy (k=0),6,93,12
+Greedy (k=0),6,94,12
+Greedy (k=0),6,95,12
+Greedy (k=0),6,96,12
+Greedy (k=0),6,97,12
+Greedy (k=0),6,98,12
+Greedy (k=0),6,99,13
+Greedy (k=0),6,100,13
+Greedy (k=0),6,101,13
+Greedy (k=0),6,102,14
+Greedy (k=0),6,103,14
+Greedy (k=0),6,104,14
+Greedy (k=0),6,105,15
+Greedy (k=0),6,106,15
+Greedy (k=0),6,107,15
+Greedy (k=0),6,108,15
+Greedy (k=0),6,109,15
+Greedy (k=0),6,110,15
+Greedy (k=0),6,111,15
+Greedy (k=0),6,112,15
+Greedy (k=0),6,113,16
+Greedy (k=0),6,114,16
+Greedy (k=0),6,115,17
+Greedy (k=0),6,116,17
+Greedy (k=0),6,117,17
+Greedy (k=0),6,118,17
+Greedy (k=0),6,119,18
+Greedy (k=0),6,120,18
+Greedy (k=0),6,121,19
+Greedy (k=0),6,122,19
+Greedy (k=0),6,123,19
+Greedy (k=0),6,124,19
+Greedy (k=0),6,125,19
+Greedy (k=0),6,126,19
+Greedy (k=0),6,127,19
+Greedy (k=0),6,128,19
+Greedy (k=0),6,129,19
+Greedy (k=0),6,130,19
+Greedy (k=0),6,131,19
+Greedy (k=0),6,132,20
+Greedy (k=0),6,133,21
+Greedy (k=0),6,134,22
+Greedy (k=0),6,135,23
+Greedy (k=0),6,136,23
+Greedy (k=0),6,137,23
+Greedy (k=0),6,138,23
+Greedy (k=0),6,139,23
+Greedy (k=0),6,140,24
+Greedy (k=0),6,141,25
+Greedy (k=0),6,142,26
+Greedy (k=0),6,143,27
+Greedy (k=0),6,144,28
+Greedy (k=0),6,145,28
+Greedy (k=0),6,146,28
+Greedy (k=0),6,147,29
+Greedy (k=0),6,148,29
+Greedy (k=0),6,149,29
+Greedy (k=0),6,150,29
+Greedy (k=0),6,151,29
+Greedy (k=0),6,152,30
+Greedy (k=0),6,153,31
+Greedy (k=0),6,154,31
+Greedy (k=0),6,155,31
+Greedy (k=0),6,156,31
+Greedy (k=0),6,157,31
+Greedy (k=0),6,158,31
+Greedy (k=0),6,159,32
+Greedy (k=0),6,160,32
+Greedy (k=0),6,161,32
+Greedy (k=0),6,162,32
+Greedy (k=0),6,163,32
+Greedy (k=0),6,164,32
+Greedy (k=0),6,165,32
+Greedy (k=0),6,166,32
+Greedy (k=0),6,167,32
+Greedy (k=0),6,168,32
+Greedy (k=0),6,169,32
+Greedy (k=0),6,170,32
+Greedy (k=0),6,171,32
+Greedy (k=0),6,172,32
+Greedy (k=0),6,173,32
+Greedy (k=0),6,174,32
+Greedy (k=0),6,175,32
+Greedy (k=0),6,176,32
+Greedy (k=0),6,177,32
+Greedy (k=0),6,178,32
+Greedy (k=0),6,179,33
+Greedy (k=0),6,180,33
+Greedy (k=0),6,181,33
+Greedy (k=0),6,182,33
+Greedy (k=0),6,183,34
+Greedy (k=0),6,184,34
+Greedy (k=0),6,185,34
+Greedy (k=0),6,186,34
+Greedy (k=0),6,187,34
+Greedy (k=0),6,188,34
+Greedy (k=0),6,189,34
+Greedy (k=0),6,190,35
+Greedy (k=0),6,191,35
+Greedy (k=0),6,192,36
+Greedy (k=0),6,193,36
+Greedy (k=0),6,194,36
+Greedy (k=0),6,195,36
+Greedy (k=0),6,196,37
+Greedy (k=0),6,197,37
+Greedy (k=0),6,198,37
+Greedy (k=0),6,199,37
+Greedy (k=0),6,200,37
+Greedy (k=0),6,201,37
+Greedy (k=0),6,202,37
+Greedy (k=0),6,203,38
+Greedy (k=0),6,204,38
+Greedy (k=0),6,205,38
+Greedy (k=0),6,206,38
+Greedy (k=0),6,207,38
+Greedy (k=0),6,208,39
+Greedy (k=0),6,209,39
+Greedy (k=0),6,210,40
+Greedy (k=0),6,211,41
+Greedy (k=0),6,212,41
+Greedy (k=0),6,213,41
+Greedy (k=0),6,214,41
+Greedy (k=0),6,215,42
+Greedy (k=0),6,216,43
+Greedy (k=0),6,217,44
+Greedy (k=0),6,218,44
+Greedy (k=0),6,219,44
+Greedy (k=0),6,220,45
+Greedy (k=0),6,221,46
+Greedy (k=0),6,222,46
+Greedy (k=0),6,223,47
+Greedy (k=0),6,224,47
+Greedy (k=0),6,225,48
+Greedy (k=0),6,226,49
+Greedy (k=0),6,227,49
+Greedy (k=0),6,228,49
+Greedy (k=0),6,229,49
+Greedy (k=0),6,230,49
+Greedy (k=0),6,231,50
+Greedy (k=0),6,232,50
+Greedy (k=0),6,233,50
+Greedy (k=0),6,234,50
+Greedy (k=0),6,235,50
+Greedy (k=0),6,236,50
+Greedy (k=0),6,237,50
+Greedy (k=0),6,238,50
+Greedy (k=0),6,239,50
+Greedy (k=0),6,240,50
+Greedy (k=0),6,241,50
+Greedy (k=0),6,242,50
+Greedy (k=0),6,243,50
+Greedy (k=0),6,244,50
+Greedy (k=0),6,245,50
+Greedy (k=0),6,246,50
+Greedy (k=0),6,247,50
+Greedy (k=0),6,248,51
+Greedy (k=0),6,249,51
+Greedy (k=0),6,250,51
+Greedy (k=0),7,1,0
+Greedy (k=0),7,2,0
+Greedy (k=0),7,3,0
+Greedy (k=0),7,4,0
+Greedy (k=0),7,5,0
+Greedy (k=0),7,6,0
+Greedy (k=0),7,7,0
+Greedy (k=0),7,8,0
+Greedy (k=0),7,9,0
+Greedy (k=0),7,10,0
+Greedy (k=0),7,11,0
+Greedy (k=0),7,12,0
+Greedy (k=0),7,13,0
+Greedy (k=0),7,14,0
+Greedy (k=0),7,15,1
+Greedy (k=0),7,16,1
+Greedy (k=0),7,17,1
+Greedy (k=0),7,18,1
+Greedy (k=0),7,19,1
+Greedy (k=0),7,20,1
+Greedy (k=0),7,21,1
+Greedy (k=0),7,22,1
+Greedy (k=0),7,23,1
+Greedy (k=0),7,24,1
+Greedy (k=0),7,25,1
+Greedy (k=0),7,26,1
+Greedy (k=0),7,27,1
+Greedy (k=0),7,28,1
+Greedy (k=0),7,29,1
+Greedy (k=0),7,30,1
+Greedy (k=0),7,31,2
+Greedy (k=0),7,32,2
+Greedy (k=0),7,33,2
+Greedy (k=0),7,34,2
+Greedy (k=0),7,35,2
+Greedy (k=0),7,36,3
+Greedy (k=0),7,37,3
+Greedy (k=0),7,38,3
+Greedy (k=0),7,39,3
+Greedy (k=0),7,40,3
+Greedy (k=0),7,41,3
+Greedy (k=0),7,42,3
+Greedy (k=0),7,43,3
+Greedy (k=0),7,44,3
+Greedy (k=0),7,45,3
+Greedy (k=0),7,46,3
+Greedy (k=0),7,47,3
+Greedy (k=0),7,48,3
+Greedy (k=0),7,49,3
+Greedy (k=0),7,50,3
+Greedy (k=0),7,51,3
+Greedy (k=0),7,52,3
+Greedy (k=0),7,53,3
+Greedy (k=0),7,54,3
+Greedy (k=0),7,55,3
+Greedy (k=0),7,56,3
+Greedy (k=0),7,57,4
+Greedy (k=0),7,58,4
+Greedy (k=0),7,59,5
+Greedy (k=0),7,60,5
+Greedy (k=0),7,61,6
+Greedy (k=0),7,62,6
+Greedy (k=0),7,63,6
+Greedy (k=0),7,64,7
+Greedy (k=0),7,65,7
+Greedy (k=0),7,66,7
+Greedy (k=0),7,67,7
+Greedy (k=0),7,68,7
+Greedy (k=0),7,69,7
+Greedy (k=0),7,70,7
+Greedy (k=0),7,71,8
+Greedy (k=0),7,72,8
+Greedy (k=0),7,73,8
+Greedy (k=0),7,74,8
+Greedy (k=0),7,75,8
+Greedy (k=0),7,76,8
+Greedy (k=0),7,77,9
+Greedy (k=0),7,78,9
+Greedy (k=0),7,79,9
+Greedy (k=0),7,80,9
+Greedy (k=0),7,81,9
+Greedy (k=0),7,82,10
+Greedy (k=0),7,83,10
+Greedy (k=0),7,84,10
+Greedy (k=0),7,85,10
+Greedy (k=0),7,86,10
+Greedy (k=0),7,87,11
+Greedy (k=0),7,88,11
+Greedy (k=0),7,89,12
+Greedy (k=0),7,90,12
+Greedy (k=0),7,91,13
+Greedy (k=0),7,92,13
+Greedy (k=0),7,93,14
+Greedy (k=0),7,94,14
+Greedy (k=0),7,95,15
+Greedy (k=0),7,96,16
+Greedy (k=0),7,97,16
+Greedy (k=0),7,98,16
+Greedy (k=0),7,99,17
+Greedy (k=0),7,100,17
+Greedy (k=0),7,101,17
+Greedy (k=0),7,102,17
+Greedy (k=0),7,103,17
+Greedy (k=0),7,104,17
+Greedy (k=0),7,105,17
+Greedy (k=0),7,106,17
+Greedy (k=0),7,107,17
+Greedy (k=0),7,108,17
+Greedy (k=0),7,109,17
+Greedy (k=0),7,110,17
+Greedy (k=0),7,111,18
+Greedy (k=0),7,112,19
+Greedy (k=0),7,113,19
+Greedy (k=0),7,114,19
+Greedy (k=0),7,115,19
+Greedy (k=0),7,116,19
+Greedy (k=0),7,117,19
+Greedy (k=0),7,118,19
+Greedy (k=0),7,119,19
+Greedy (k=0),7,120,20
+Greedy (k=0),7,121,20
+Greedy (k=0),7,122,21
+Greedy (k=0),7,123,21
+Greedy (k=0),7,124,21
+Greedy (k=0),7,125,22
+Greedy (k=0),7,126,22
+Greedy (k=0),7,127,22
+Greedy (k=0),7,128,22
+Greedy (k=0),7,129,23
+Greedy (k=0),7,130,23
+Greedy (k=0),7,131,23
+Greedy (k=0),7,132,24
+Greedy (k=0),7,133,24
+Greedy (k=0),7,134,24
+Greedy (k=0),7,135,24
+Greedy (k=0),7,136,25
+Greedy (k=0),7,137,25
+Greedy (k=0),7,138,25
+Greedy (k=0),7,139,26
+Greedy (k=0),7,140,26
+Greedy (k=0),7,141,26
+Greedy (k=0),7,142,26
+Greedy (k=0),7,143,26
+Greedy (k=0),7,144,26
+Greedy (k=0),7,145,26
+Greedy (k=0),7,146,26
+Greedy (k=0),7,147,26
+Greedy (k=0),7,148,26
+Greedy (k=0),7,149,26
+Greedy (k=0),7,150,26
+Greedy (k=0),7,151,27
+Greedy (k=0),7,152,27
+Greedy (k=0),7,153,27
+Greedy (k=0),7,154,27
+Greedy (k=0),7,155,27
+Greedy (k=0),7,156,27
+Greedy (k=0),7,157,27
+Greedy (k=0),7,158,27
+Greedy (k=0),7,159,28
+Greedy (k=0),7,160,28
+Greedy (k=0),7,161,29
+Greedy (k=0),7,162,29
+Greedy (k=0),7,163,29
+Greedy (k=0),7,164,29
+Greedy (k=0),7,165,29
+Greedy (k=0),7,166,29
+Greedy (k=0),7,167,29
+Greedy (k=0),7,168,29
+Greedy (k=0),7,169,29
+Greedy (k=0),7,170,29
+Greedy (k=0),7,171,29
+Greedy (k=0),7,172,29
+Greedy (k=0),7,173,29
+Greedy (k=0),7,174,29
+Greedy (k=0),7,175,29
+Greedy (k=0),7,176,29
+Greedy (k=0),7,177,29
+Greedy (k=0),7,178,30
+Greedy (k=0),7,179,30
+Greedy (k=0),7,180,30
+Greedy (k=0),7,181,30
+Greedy (k=0),7,182,30
+Greedy (k=0),7,183,30
+Greedy (k=0),7,184,30
+Greedy (k=0),7,185,30
+Greedy (k=0),7,186,30
+Greedy (k=0),7,187,30
+Greedy (k=0),7,188,31
+Greedy (k=0),7,189,31
+Greedy (k=0),7,190,31
+Greedy (k=0),7,191,31
+Greedy (k=0),7,192,31
+Greedy (k=0),7,193,31
+Greedy (k=0),7,194,31
+Greedy (k=0),7,195,31
+Greedy (k=0),7,196,31
+Greedy (k=0),7,197,31
+Greedy (k=0),7,198,31
+Greedy (k=0),7,199,31
+Greedy (k=0),7,200,32
+Greedy (k=0),7,201,32
+Greedy (k=0),7,202,32
+Greedy (k=0),7,203,32
+Greedy (k=0),7,204,32
+Greedy (k=0),7,205,32
+Greedy (k=0),7,206,32
+Greedy (k=0),7,207,32
+Greedy (k=0),7,208,33
+Greedy (k=0),7,209,33
+Greedy (k=0),7,210,33
+Greedy (k=0),7,211,33
+Greedy (k=0),7,212,33
+Greedy (k=0),7,213,33
+Greedy (k=0),7,214,33
+Greedy (k=0),7,215,33
+Greedy (k=0),7,216,33
+Greedy (k=0),7,217,33
+Greedy (k=0),7,218,33
+Greedy (k=0),7,219,33
+Greedy (k=0),7,220,33
+Greedy (k=0),7,221,33
+Greedy (k=0),7,222,33
+Greedy (k=0),7,223,33
+Greedy (k=0),7,224,33
+Greedy (k=0),7,225,33
+Greedy (k=0),7,226,33
+Greedy (k=0),7,227,34
+Greedy (k=0),7,228,35
+Greedy (k=0),7,229,36
+Greedy (k=0),7,230,36
+Greedy (k=0),7,231,36
+Greedy (k=0),7,232,36
+Greedy (k=0),7,233,36
+Greedy (k=0),7,234,36
+Greedy (k=0),7,235,36
+Greedy (k=0),7,236,36
+Greedy (k=0),7,237,36
+Greedy (k=0),7,238,36
+Greedy (k=0),7,239,37
+Greedy (k=0),7,240,37
+Greedy (k=0),7,241,37
+Greedy (k=0),7,242,37
+Greedy (k=0),7,243,37
+Greedy (k=0),7,244,37
+Greedy (k=0),7,245,38
+Greedy (k=0),7,246,38
+Greedy (k=0),7,247,38
+Greedy (k=0),7,248,38
+Greedy (k=0),7,249,39
+Greedy (k=0),7,250,39
+Greedy (k=0),8,1,0
+Greedy (k=0),8,2,0
+Greedy (k=0),8,3,0
+Greedy (k=0),8,4,0
+Greedy (k=0),8,5,0
+Greedy (k=0),8,6,0
+Greedy (k=0),8,7,0
+Greedy (k=0),8,8,1
+Greedy (k=0),8,9,1
+Greedy (k=0),8,10,1
+Greedy (k=0),8,11,1
+Greedy (k=0),8,12,1
+Greedy (k=0),8,13,1
+Greedy (k=0),8,14,1
+Greedy (k=0),8,15,1
+Greedy (k=0),8,16,1
+Greedy (k=0),8,17,1
+Greedy (k=0),8,18,1
+Greedy (k=0),8,19,1
+Greedy (k=0),8,20,1
+Greedy (k=0),8,21,1
+Greedy (k=0),8,22,2
+Greedy (k=0),8,23,2
+Greedy (k=0),8,24,3
+Greedy (k=0),8,25,3
+Greedy (k=0),8,26,3
+Greedy (k=0),8,27,3
+Greedy (k=0),8,28,3
+Greedy (k=0),8,29,3
+Greedy (k=0),8,30,3
+Greedy (k=0),8,31,4
+Greedy (k=0),8,32,5
+Greedy (k=0),8,33,6
+Greedy (k=0),8,34,7
+Greedy (k=0),8,35,8
+Greedy (k=0),8,36,9
+Greedy (k=0),8,37,10
+Greedy (k=0),8,38,11
+Greedy (k=0),8,39,11
+Greedy (k=0),8,40,12
+Greedy (k=0),8,41,12
+Greedy (k=0),8,42,12
+Greedy (k=0),8,43,13
+Greedy (k=0),8,44,14
+Greedy (k=0),8,45,15
+Greedy (k=0),8,46,15
+Greedy (k=0),8,47,16
+Greedy (k=0),8,48,16
+Greedy (k=0),8,49,17
+Greedy (k=0),8,50,17
+Greedy (k=0),8,51,17
+Greedy (k=0),8,52,18
+Greedy (k=0),8,53,19
+Greedy (k=0),8,54,20
+Greedy (k=0),8,55,21
+Greedy (k=0),8,56,21
+Greedy (k=0),8,57,22
+Greedy (k=0),8,58,23
+Greedy (k=0),8,59,23
+Greedy (k=0),8,60,23
+Greedy (k=0),8,61,23
+Greedy (k=0),8,62,23
+Greedy (k=0),8,63,23
+Greedy (k=0),8,64,23
+Greedy (k=0),8,65,23
+Greedy (k=0),8,66,23
+Greedy (k=0),8,67,23
+Greedy (k=0),8,68,23
+Greedy (k=0),8,69,23
+Greedy (k=0),8,70,23
+Greedy (k=0),8,71,23
+Greedy (k=0),8,72,23
+Greedy (k=0),8,73,23
+Greedy (k=0),8,74,23
+Greedy (k=0),8,75,23
+Greedy (k=0),8,76,23
+Greedy (k=0),8,77,23
+Greedy (k=0),8,78,23
+Greedy (k=0),8,79,23
+Greedy (k=0),8,80,23
+Greedy (k=0),8,81,23
+Greedy (k=0),8,82,23
+Greedy (k=0),8,83,23
+Greedy (k=0),8,84,23
+Greedy (k=0),8,85,23
+Greedy (k=0),8,86,23
+Greedy (k=0),8,87,23
+Greedy (k=0),8,88,23
+Greedy (k=0),8,89,23
+Greedy (k=0),8,90,23
+Greedy (k=0),8,91,23
+Greedy (k=0),8,92,23
+Greedy (k=0),8,93,23
+Greedy (k=0),8,94,24
+Greedy (k=0),8,95,24
+Greedy (k=0),8,96,24
+Greedy (k=0),8,97,24
+Greedy (k=0),8,98,24
+Greedy (k=0),8,99,24
+Greedy (k=0),8,100,24
+Greedy (k=0),8,101,24
+Greedy (k=0),8,102,24
+Greedy (k=0),8,103,24
+Greedy (k=0),8,104,24
+Greedy (k=0),8,105,24
+Greedy (k=0),8,106,24
+Greedy (k=0),8,107,24
+Greedy (k=0),8,108,24
+Greedy (k=0),8,109,24
+Greedy (k=0),8,110,24
+Greedy (k=0),8,111,24
+Greedy (k=0),8,112,24
+Greedy (k=0),8,113,24
+Greedy (k=0),8,114,24
+Greedy (k=0),8,115,24
+Greedy (k=0),8,116,24
+Greedy (k=0),8,117,24
+Greedy (k=0),8,118,24
+Greedy (k=0),8,119,25
+Greedy (k=0),8,120,25
+Greedy (k=0),8,121,26
+Greedy (k=0),8,122,26
+Greedy (k=0),8,123,26
+Greedy (k=0),8,124,26
+Greedy (k=0),8,125,26
+Greedy (k=0),8,126,26
+Greedy (k=0),8,127,26
+Greedy (k=0),8,128,26
+Greedy (k=0),8,129,26
+Greedy (k=0),8,130,26
+Greedy (k=0),8,131,26
+Greedy (k=0),8,132,26
+Greedy (k=0),8,133,27
+Greedy (k=0),8,134,27
+Greedy (k=0),8,135,28
+Greedy (k=0),8,136,28
+Greedy (k=0),8,137,28
+Greedy (k=0),8,138,28
+Greedy (k=0),8,139,28
+Greedy (k=0),8,140,28
+Greedy (k=0),8,141,28
+Greedy (k=0),8,142,28
+Greedy (k=0),8,143,28
+Greedy (k=0),8,144,28
+Greedy (k=0),8,145,28
+Greedy (k=0),8,146,29
+Greedy (k=0),8,147,29
+Greedy (k=0),8,148,29
+Greedy (k=0),8,149,30
+Greedy (k=0),8,150,30
+Greedy (k=0),8,151,31
+Greedy (k=0),8,152,31
+Greedy (k=0),8,153,31
+Greedy (k=0),8,154,32
+Greedy (k=0),8,155,33
+Greedy (k=0),8,156,33
+Greedy (k=0),8,157,34
+Greedy (k=0),8,158,35
+Greedy (k=0),8,159,36
+Greedy (k=0),8,160,36
+Greedy (k=0),8,161,37
+Greedy (k=0),8,162,38
+Greedy (k=0),8,163,38
+Greedy (k=0),8,164,38
+Greedy (k=0),8,165,39
+Greedy (k=0),8,166,39
+Greedy (k=0),8,167,39
+Greedy (k=0),8,168,39
+Greedy (k=0),8,169,39
+Greedy (k=0),8,170,39
+Greedy (k=0),8,171,39
+Greedy (k=0),8,172,39
+Greedy (k=0),8,173,39
+Greedy (k=0),8,174,39
+Greedy (k=0),8,175,39
+Greedy (k=0),8,176,40
+Greedy (k=0),8,177,41
+Greedy (k=0),8,178,42
+Greedy (k=0),8,179,42
+Greedy (k=0),8,180,43
+Greedy (k=0),8,181,44
+Greedy (k=0),8,182,44
+Greedy (k=0),8,183,44
+Greedy (k=0),8,184,44
+Greedy (k=0),8,185,44
+Greedy (k=0),8,186,44
+Greedy (k=0),8,187,44
+Greedy (k=0),8,188,44
+Greedy (k=0),8,189,44
+Greedy (k=0),8,190,44
+Greedy (k=0),8,191,44
+Greedy (k=0),8,192,44
+Greedy (k=0),8,193,44
+Greedy (k=0),8,194,44
+Greedy (k=0),8,195,45
+Greedy (k=0),8,196,45
+Greedy (k=0),8,197,45
+Greedy (k=0),8,198,46
+Greedy (k=0),8,199,47
+Greedy (k=0),8,200,47
+Greedy (k=0),8,201,47
+Greedy (k=0),8,202,47
+Greedy (k=0),8,203,47
+Greedy (k=0),8,204,47
+Greedy (k=0),8,205,47
+Greedy (k=0),8,206,47
+Greedy (k=0),8,207,47
+Greedy (k=0),8,208,47
+Greedy (k=0),8,209,47
+Greedy (k=0),8,210,47
+Greedy (k=0),8,211,47
+Greedy (k=0),8,212,48
+Greedy (k=0),8,213,48
+Greedy (k=0),8,214,49
+Greedy (k=0),8,215,49
+Greedy (k=0),8,216,49
+Greedy (k=0),8,217,49
+Greedy (k=0),8,218,49
+Greedy (k=0),8,219,49
+Greedy (k=0),8,220,49
+Greedy (k=0),8,221,49
+Greedy (k=0),8,222,49
+Greedy (k=0),8,223,49
+Greedy (k=0),8,224,50
+Greedy (k=0),8,225,50
+Greedy (k=0),8,226,50
+Greedy (k=0),8,227,50
+Greedy (k=0),8,228,51
+Greedy (k=0),8,229,52
+Greedy (k=0),8,230,52
+Greedy (k=0),8,231,52
+Greedy (k=0),8,232,53
+Greedy (k=0),8,233,53
+Greedy (k=0),8,234,54
+Greedy (k=0),8,235,55
+Greedy (k=0),8,236,56
+Greedy (k=0),8,237,57
+Greedy (k=0),8,238,57
+Greedy (k=0),8,239,57
+Greedy (k=0),8,240,57
+Greedy (k=0),8,241,57
+Greedy (k=0),8,242,57
+Greedy (k=0),8,243,57
+Greedy (k=0),8,244,58
+Greedy (k=0),8,245,59
+Greedy (k=0),8,246,59
+Greedy (k=0),8,247,59
+Greedy (k=0),8,248,59
+Greedy (k=0),8,249,59
+Greedy (k=0),8,250,59
+Greedy (k=0),9,1,0
+Greedy (k=0),9,2,0
+Greedy (k=0),9,3,0
+Greedy (k=0),9,4,0
+Greedy (k=0),9,5,0
+Greedy (k=0),9,6,0
+Greedy (k=0),9,7,0
+Greedy (k=0),9,8,0
+Greedy (k=0),9,9,0
+Greedy (k=0),9,10,0
+Greedy (k=0),9,11,1
+Greedy (k=0),9,12,1
+Greedy (k=0),9,13,1
+Greedy (k=0),9,14,1
+Greedy (k=0),9,15,1
+Greedy (k=0),9,16,1
+Greedy (k=0),9,17,1
+Greedy (k=0),9,18,1
+Greedy (k=0),9,19,1
+Greedy (k=0),9,20,1
+Greedy (k=0),9,21,1
+Greedy (k=0),9,22,2
+Greedy (k=0),9,23,2
+Greedy (k=0),9,24,3
+Greedy (k=0),9,25,4
+Greedy (k=0),9,26,4
+Greedy (k=0),9,27,5
+Greedy (k=0),9,28,5
+Greedy (k=0),9,29,5
+Greedy (k=0),9,30,5
+Greedy (k=0),9,31,5
+Greedy (k=0),9,32,5
+Greedy (k=0),9,33,6
+Greedy (k=0),9,34,6
+Greedy (k=0),9,35,6
+Greedy (k=0),9,36,6
+Greedy (k=0),9,37,7
+Greedy (k=0),9,38,7
+Greedy (k=0),9,39,7
+Greedy (k=0),9,40,7
+Greedy (k=0),9,41,8
+Greedy (k=0),9,42,9
+Greedy (k=0),9,43,9
+Greedy (k=0),9,44,10
+Greedy (k=0),9,45,11
+Greedy (k=0),9,46,11
+Greedy (k=0),9,47,12
+Greedy (k=0),9,48,13
+Greedy (k=0),9,49,14
+Greedy (k=0),9,50,15
+Greedy (k=0),9,51,16
+Greedy (k=0),9,52,17
+Greedy (k=0),9,53,18
+Greedy (k=0),9,54,18
+Greedy (k=0),9,55,19
+Greedy (k=0),9,56,19
+Greedy (k=0),9,57,19
+Greedy (k=0),9,58,19
+Greedy (k=0),9,59,20
+Greedy (k=0),9,60,20
+Greedy (k=0),9,61,20
+Greedy (k=0),9,62,20
+Greedy (k=0),9,63,20
+Greedy (k=0),9,64,20
+Greedy (k=0),9,65,20
+Greedy (k=0),9,66,20
+Greedy (k=0),9,67,20
+Greedy (k=0),9,68,20
+Greedy (k=0),9,69,20
+Greedy (k=0),9,70,21
+Greedy (k=0),9,71,21
+Greedy (k=0),9,72,21
+Greedy (k=0),9,73,21
+Greedy (k=0),9,74,21
+Greedy (k=0),9,75,22
+Greedy (k=0),9,76,22
+Greedy (k=0),9,77,22
+Greedy (k=0),9,78,23
+Greedy (k=0),9,79,23
+Greedy (k=0),9,80,23
+Greedy (k=0),9,81,23
+Greedy (k=0),9,82,23
+Greedy (k=0),9,83,23
+Greedy (k=0),9,84,23
+Greedy (k=0),9,85,23
+Greedy (k=0),9,86,23
+Greedy (k=0),9,87,24
+Greedy (k=0),9,88,24
+Greedy (k=0),9,89,24
+Greedy (k=0),9,90,24
+Greedy (k=0),9,91,24
+Greedy (k=0),9,92,24
+Greedy (k=0),9,93,24
+Greedy (k=0),9,94,24
+Greedy (k=0),9,95,24
+Greedy (k=0),9,96,24
+Greedy (k=0),9,97,24
+Greedy (k=0),9,98,24
+Greedy (k=0),9,99,24
+Greedy (k=0),9,100,24
+Greedy (k=0),9,101,24
+Greedy (k=0),9,102,24
+Greedy (k=0),9,103,25
+Greedy (k=0),9,104,25
+Greedy (k=0),9,105,25
+Greedy (k=0),9,106,25
+Greedy (k=0),9,107,26
+Greedy (k=0),9,108,26
+Greedy (k=0),9,109,26
+Greedy (k=0),9,110,26
+Greedy (k=0),9,111,27
+Greedy (k=0),9,112,27
+Greedy (k=0),9,113,28
+Greedy (k=0),9,114,28
+Greedy (k=0),9,115,29
+Greedy (k=0),9,116,29
+Greedy (k=0),9,117,29
+Greedy (k=0),9,118,30
+Greedy (k=0),9,119,30
+Greedy (k=0),9,120,30
+Greedy (k=0),9,121,30
+Greedy (k=0),9,122,30
+Greedy (k=0),9,123,31
+Greedy (k=0),9,124,31
+Greedy (k=0),9,125,31
+Greedy (k=0),9,126,31
+Greedy (k=0),9,127,31
+Greedy (k=0),9,128,31
+Greedy (k=0),9,129,31
+Greedy (k=0),9,130,31
+Greedy (k=0),9,131,31
+Greedy (k=0),9,132,31
+Greedy (k=0),9,133,31
+Greedy (k=0),9,134,31
+Greedy (k=0),9,135,31
+Greedy (k=0),9,136,31
+Greedy (k=0),9,137,31
+Greedy (k=0),9,138,32
+Greedy (k=0),9,139,33
+Greedy (k=0),9,140,34
+Greedy (k=0),9,141,35
+Greedy (k=0),9,142,35
+Greedy (k=0),9,143,35
+Greedy (k=0),9,144,36
+Greedy (k=0),9,145,36
+Greedy (k=0),9,146,37
+Greedy (k=0),9,147,37
+Greedy (k=0),9,148,37
+Greedy (k=0),9,149,37
+Greedy (k=0),9,150,37
+Greedy (k=0),9,151,38
+Greedy (k=0),9,152,38
+Greedy (k=0),9,153,38
+Greedy (k=0),9,154,39
+Greedy (k=0),9,155,39
+Greedy (k=0),9,156,39
+Greedy (k=0),9,157,39
+Greedy (k=0),9,158,39
+Greedy (k=0),9,159,39
+Greedy (k=0),9,160,39
+Greedy (k=0),9,161,39
+Greedy (k=0),9,162,40
+Greedy (k=0),9,163,41
+Greedy (k=0),9,164,41
+Greedy (k=0),9,165,42
+Greedy (k=0),9,166,42
+Greedy (k=0),9,167,43
+Greedy (k=0),9,168,44
+Greedy (k=0),9,169,45
+Greedy (k=0),9,170,46
+Greedy (k=0),9,171,47
+Greedy (k=0),9,172,48
+Greedy (k=0),9,173,49
+Greedy (k=0),9,174,50
+Greedy (k=0),9,175,50
+Greedy (k=0),9,176,51
+Greedy (k=0),9,177,51
+Greedy (k=0),9,178,52
+Greedy (k=0),9,179,52
+Greedy (k=0),9,180,53
+Greedy (k=0),9,181,53
+Greedy (k=0),9,182,54
+Greedy (k=0),9,183,55
+Greedy (k=0),9,184,55
+Greedy (k=0),9,185,55
+Greedy (k=0),9,186,55
+Greedy (k=0),9,187,56
+Greedy (k=0),9,188,57
+Greedy (k=0),9,189,58
+Greedy (k=0),9,190,58
+Greedy (k=0),9,191,58
+Greedy (k=0),9,192,58
+Greedy (k=0),9,193,58
+Greedy (k=0),9,194,58
+Greedy (k=0),9,195,58
+Greedy (k=0),9,196,58
+Greedy (k=0),9,197,58
+Greedy (k=0),9,198,59
+Greedy (k=0),9,199,59
+Greedy (k=0),9,200,59
+Greedy (k=0),9,201,59
+Greedy (k=0),9,202,59
+Greedy (k=0),9,203,60
+Greedy (k=0),9,204,60
+Greedy (k=0),9,205,60
+Greedy (k=0),9,206,60
+Greedy (k=0),9,207,60
+Greedy (k=0),9,208,61
+Greedy (k=0),9,209,61
+Greedy (k=0),9,210,61
+Greedy (k=0),9,211,62
+Greedy (k=0),9,212,62
+Greedy (k=0),9,213,63
+Greedy (k=0),9,214,63
+Greedy (k=0),9,215,63
+Greedy (k=0),9,216,64
+Greedy (k=0),9,217,64
+Greedy (k=0),9,218,64
+Greedy (k=0),9,219,64
+Greedy (k=0),9,220,64
+Greedy (k=0),9,221,64
+Greedy (k=0),9,222,64
+Greedy (k=0),9,223,64
+Greedy (k=0),9,224,64
+Greedy (k=0),9,225,64
+Greedy (k=0),9,226,64
+Greedy (k=0),9,227,64
+Greedy (k=0),9,228,65
+Greedy (k=0),9,229,65
+Greedy (k=0),9,230,65
+Greedy (k=0),9,231,66
+Greedy (k=0),9,232,66
+Greedy (k=0),9,233,67
+Greedy (k=0),9,234,67
+Greedy (k=0),9,235,67
+Greedy (k=0),9,236,68
+Greedy (k=0),9,237,68
+Greedy (k=0),9,238,68
+Greedy (k=0),9,239,69
+Greedy (k=0),9,240,70
+Greedy (k=0),9,241,71
+Greedy (k=0),9,242,71
+Greedy (k=0),9,243,71
+Greedy (k=0),9,244,71
+Greedy (k=0),9,245,71
+Greedy (k=0),9,246,71
+Greedy (k=0),9,247,72
+Greedy (k=0),9,248,73
+Greedy (k=0),9,249,73
+Greedy (k=0),9,250,74
+Uncertainty,0,1,0
+Uncertainty,0,2,0
+Uncertainty,0,3,0
+Uncertainty,0,4,0
+Uncertainty,0,5,0
+Uncertainty,0,6,0
+Uncertainty,0,7,0
+Uncertainty,0,8,0
+Uncertainty,0,9,0
+Uncertainty,0,10,0
+Uncertainty,0,11,0
+Uncertainty,0,12,1
+Uncertainty,0,13,1
+Uncertainty,0,14,1
+Uncertainty,0,15,1
+Uncertainty,0,16,1
+Uncertainty,0,17,1
+Uncertainty,0,18,1
+Uncertainty,0,19,1
+Uncertainty,0,20,1
+Uncertainty,0,21,1
+Uncertainty,0,22,1
+Uncertainty,0,23,1
+Uncertainty,0,24,1
+Uncertainty,0,25,1
+Uncertainty,0,26,1
+Uncertainty,0,27,1
+Uncertainty,0,28,1
+Uncertainty,0,29,1
+Uncertainty,0,30,1
+Uncertainty,0,31,1
+Uncertainty,0,32,1
+Uncertainty,0,33,1
+Uncertainty,0,34,1
+Uncertainty,0,35,1
+Uncertainty,0,36,1
+Uncertainty,0,37,1
+Uncertainty,0,38,1
+Uncertainty,0,39,1
+Uncertainty,0,40,1
+Uncertainty,0,41,1
+Uncertainty,0,42,1
+Uncertainty,0,43,1
+Uncertainty,0,44,1
+Uncertainty,0,45,1
+Uncertainty,0,46,1
+Uncertainty,0,47,1
+Uncertainty,0,48,1
+Uncertainty,0,49,1
+Uncertainty,0,50,1
+Uncertainty,0,51,1
+Uncertainty,0,52,1
+Uncertainty,0,53,2
+Uncertainty,0,54,2
+Uncertainty,0,55,2
+Uncertainty,0,56,3
+Uncertainty,0,57,3
+Uncertainty,0,58,3
+Uncertainty,0,59,3
+Uncertainty,0,60,3
+Uncertainty,0,61,3
+Uncertainty,0,62,3
+Uncertainty,0,63,3
+Uncertainty,0,64,3
+Uncertainty,0,65,3
+Uncertainty,0,66,3
+Uncertainty,0,67,4
+Uncertainty,0,68,4
+Uncertainty,0,69,4
+Uncertainty,0,70,4
+Uncertainty,0,71,4
+Uncertainty,0,72,4
+Uncertainty,0,73,4
+Uncertainty,0,74,4
+Uncertainty,0,75,4
+Uncertainty,0,76,4
+Uncertainty,0,77,4
+Uncertainty,0,78,4
+Uncertainty,0,79,4
+Uncertainty,0,80,4
+Uncertainty,0,81,4
+Uncertainty,0,82,4
+Uncertainty,0,83,4
+Uncertainty,0,84,4
+Uncertainty,0,85,4
+Uncertainty,0,86,4
+Uncertainty,0,87,4
+Uncertainty,0,88,4
+Uncertainty,0,89,4
+Uncertainty,0,90,4
+Uncertainty,0,91,4
+Uncertainty,0,92,4
+Uncertainty,0,93,4
+Uncertainty,0,94,4
+Uncertainty,0,95,4
+Uncertainty,0,96,4
+Uncertainty,0,97,4
+Uncertainty,0,98,4
+Uncertainty,0,99,4
+Uncertainty,0,100,4
+Uncertainty,0,101,4
+Uncertainty,0,102,4
+Uncertainty,0,103,4
+Uncertainty,0,104,4
+Uncertainty,0,105,4
+Uncertainty,0,106,4
+Uncertainty,0,107,4
+Uncertainty,0,108,4
+Uncertainty,0,109,4
+Uncertainty,0,110,4
+Uncertainty,0,111,4
+Uncertainty,0,112,4
+Uncertainty,0,113,4
+Uncertainty,0,114,4
+Uncertainty,0,115,4
+Uncertainty,0,116,4
+Uncertainty,0,117,4
+Uncertainty,0,118,4
+Uncertainty,0,119,4
+Uncertainty,0,120,4
+Uncertainty,0,121,4
+Uncertainty,0,122,4
+Uncertainty,0,123,4
+Uncertainty,0,124,4
+Uncertainty,0,125,4
+Uncertainty,0,126,4
+Uncertainty,0,127,4
+Uncertainty,0,128,4
+Uncertainty,0,129,4
+Uncertainty,0,130,4
+Uncertainty,0,131,4
+Uncertainty,0,132,4
+Uncertainty,0,133,4
+Uncertainty,0,134,4
+Uncertainty,0,135,4
+Uncertainty,0,136,4
+Uncertainty,0,137,4
+Uncertainty,0,138,4
+Uncertainty,0,139,5
+Uncertainty,0,140,5
+Uncertainty,0,141,5
+Uncertainty,0,142,5
+Uncertainty,0,143,5
+Uncertainty,0,144,6
+Uncertainty,0,145,6
+Uncertainty,0,146,6
+Uncertainty,0,147,6
+Uncertainty,0,148,6
+Uncertainty,0,149,6
+Uncertainty,0,150,6
+Uncertainty,0,151,6
+Uncertainty,0,152,6
+Uncertainty,0,153,6
+Uncertainty,0,154,6
+Uncertainty,0,155,6
+Uncertainty,0,156,6
+Uncertainty,0,157,6
+Uncertainty,0,158,6
+Uncertainty,0,159,6
+Uncertainty,0,160,6
+Uncertainty,0,161,7
+Uncertainty,0,162,7
+Uncertainty,0,163,8
+Uncertainty,0,164,8
+Uncertainty,0,165,8
+Uncertainty,0,166,8
+Uncertainty,0,167,8
+Uncertainty,0,168,8
+Uncertainty,0,169,8
+Uncertainty,0,170,8
+Uncertainty,0,171,8
+Uncertainty,0,172,8
+Uncertainty,0,173,9
+Uncertainty,0,174,9
+Uncertainty,0,175,9
+Uncertainty,0,176,9
+Uncertainty,0,177,9
+Uncertainty,0,178,9
+Uncertainty,0,179,9
+Uncertainty,0,180,9
+Uncertainty,0,181,9
+Uncertainty,0,182,10
+Uncertainty,0,183,11
+Uncertainty,0,184,11
+Uncertainty,0,185,12
+Uncertainty,0,186,12
+Uncertainty,0,187,12
+Uncertainty,0,188,12
+Uncertainty,0,189,12
+Uncertainty,0,190,13
+Uncertainty,0,191,13
+Uncertainty,0,192,13
+Uncertainty,0,193,13
+Uncertainty,0,194,13
+Uncertainty,0,195,13
+Uncertainty,0,196,13
+Uncertainty,0,197,13
+Uncertainty,0,198,13
+Uncertainty,0,199,13
+Uncertainty,0,200,13
+Uncertainty,0,201,13
+Uncertainty,0,202,13
+Uncertainty,0,203,13
+Uncertainty,0,204,13
+Uncertainty,0,205,13
+Uncertainty,0,206,13
+Uncertainty,0,207,13
+Uncertainty,0,208,13
+Uncertainty,0,209,13
+Uncertainty,0,210,13
+Uncertainty,0,211,13
+Uncertainty,0,212,13
+Uncertainty,0,213,14
+Uncertainty,0,214,14
+Uncertainty,0,215,14
+Uncertainty,0,216,15
+Uncertainty,0,217,15
+Uncertainty,0,218,15
+Uncertainty,0,219,15
+Uncertainty,0,220,15
+Uncertainty,0,221,15
+Uncertainty,0,222,15
+Uncertainty,0,223,15
+Uncertainty,0,224,15
+Uncertainty,0,225,15
+Uncertainty,0,226,15
+Uncertainty,0,227,15
+Uncertainty,0,228,15
+Uncertainty,0,229,15
+Uncertainty,0,230,15
+Uncertainty,0,231,15
+Uncertainty,0,232,15
+Uncertainty,0,233,15
+Uncertainty,0,234,15
+Uncertainty,0,235,15
+Uncertainty,0,236,15
+Uncertainty,0,237,16
+Uncertainty,0,238,16
+Uncertainty,0,239,16
+Uncertainty,0,240,16
+Uncertainty,0,241,16
+Uncertainty,0,242,16
+Uncertainty,0,243,16
+Uncertainty,0,244,16
+Uncertainty,0,245,16
+Uncertainty,0,246,16
+Uncertainty,0,247,16
+Uncertainty,0,248,16
+Uncertainty,0,249,16
+Uncertainty,0,250,16
+Uncertainty,1,1,0
+Uncertainty,1,2,0
+Uncertainty,1,3,0
+Uncertainty,1,4,0
+Uncertainty,1,5,0
+Uncertainty,1,6,0
+Uncertainty,1,7,0
+Uncertainty,1,8,0
+Uncertainty,1,9,0
+Uncertainty,1,10,0
+Uncertainty,1,11,0
+Uncertainty,1,12,0
+Uncertainty,1,13,0
+Uncertainty,1,14,0
+Uncertainty,1,15,0
+Uncertainty,1,16,0
+Uncertainty,1,17,0
+Uncertainty,1,18,0
+Uncertainty,1,19,0
+Uncertainty,1,20,0
+Uncertainty,1,21,0
+Uncertainty,1,22,0
+Uncertainty,1,23,0
+Uncertainty,1,24,0
+Uncertainty,1,25,1
+Uncertainty,1,26,1
+Uncertainty,1,27,1
+Uncertainty,1,28,1
+Uncertainty,1,29,1
+Uncertainty,1,30,1
+Uncertainty,1,31,1
+Uncertainty,1,32,1
+Uncertainty,1,33,1
+Uncertainty,1,34,1
+Uncertainty,1,35,1
+Uncertainty,1,36,1
+Uncertainty,1,37,1
+Uncertainty,1,38,1
+Uncertainty,1,39,1
+Uncertainty,1,40,1
+Uncertainty,1,41,1
+Uncertainty,1,42,1
+Uncertainty,1,43,1
+Uncertainty,1,44,1
+Uncertainty,1,45,1
+Uncertainty,1,46,1
+Uncertainty,1,47,1
+Uncertainty,1,48,1
+Uncertainty,1,49,1
+Uncertainty,1,50,1
+Uncertainty,1,51,2
+Uncertainty,1,52,2
+Uncertainty,1,53,2
+Uncertainty,1,54,2
+Uncertainty,1,55,2
+Uncertainty,1,56,2
+Uncertainty,1,57,2
+Uncertainty,1,58,2
+Uncertainty,1,59,2
+Uncertainty,1,60,2
+Uncertainty,1,61,2
+Uncertainty,1,62,2
+Uncertainty,1,63,2
+Uncertainty,1,64,2
+Uncertainty,1,65,2
+Uncertainty,1,66,2
+Uncertainty,1,67,2
+Uncertainty,1,68,2
+Uncertainty,1,69,2
+Uncertainty,1,70,2
+Uncertainty,1,71,2
+Uncertainty,1,72,2
+Uncertainty,1,73,2
+Uncertainty,1,74,2
+Uncertainty,1,75,2
+Uncertainty,1,76,2
+Uncertainty,1,77,2
+Uncertainty,1,78,2
+Uncertainty,1,79,2
+Uncertainty,1,80,2
+Uncertainty,1,81,2
+Uncertainty,1,82,2
+Uncertainty,1,83,2
+Uncertainty,1,84,2
+Uncertainty,1,85,2
+Uncertainty,1,86,2
+Uncertainty,1,87,2
+Uncertainty,1,88,2
+Uncertainty,1,89,2
+Uncertainty,1,90,2
+Uncertainty,1,91,2
+Uncertainty,1,92,2
+Uncertainty,1,93,2
+Uncertainty,1,94,2
+Uncertainty,1,95,2
+Uncertainty,1,96,2
+Uncertainty,1,97,2
+Uncertainty,1,98,2
+Uncertainty,1,99,2
+Uncertainty,1,100,2
+Uncertainty,1,101,2
+Uncertainty,1,102,2
+Uncertainty,1,103,2
+Uncertainty,1,104,2
+Uncertainty,1,105,2
+Uncertainty,1,106,2
+Uncertainty,1,107,2
+Uncertainty,1,108,2
+Uncertainty,1,109,2
+Uncertainty,1,110,2
+Uncertainty,1,111,2
+Uncertainty,1,112,2
+Uncertainty,1,113,2
+Uncertainty,1,114,2
+Uncertainty,1,115,2
+Uncertainty,1,116,2
+Uncertainty,1,117,2
+Uncertainty,1,118,2
+Uncertainty,1,119,2
+Uncertainty,1,120,2
+Uncertainty,1,121,2
+Uncertainty,1,122,2
+Uncertainty,1,123,2
+Uncertainty,1,124,2
+Uncertainty,1,125,2
+Uncertainty,1,126,2
+Uncertainty,1,127,2
+Uncertainty,1,128,2
+Uncertainty,1,129,2
+Uncertainty,1,130,2
+Uncertainty,1,131,2
+Uncertainty,1,132,2
+Uncertainty,1,133,2
+Uncertainty,1,134,2
+Uncertainty,1,135,3
+Uncertainty,1,136,3
+Uncertainty,1,137,3
+Uncertainty,1,138,3
+Uncertainty,1,139,3
+Uncertainty,1,140,3
+Uncertainty,1,141,3
+Uncertainty,1,142,3
+Uncertainty,1,143,3
+Uncertainty,1,144,3
+Uncertainty,1,145,3
+Uncertainty,1,146,3
+Uncertainty,1,147,3
+Uncertainty,1,148,3
+Uncertainty,1,149,3
+Uncertainty,1,150,3
+Uncertainty,1,151,3
+Uncertainty,1,152,3
+Uncertainty,1,153,3
+Uncertainty,1,154,3
+Uncertainty,1,155,3
+Uncertainty,1,156,3
+Uncertainty,1,157,3
+Uncertainty,1,158,3
+Uncertainty,1,159,3
+Uncertainty,1,160,3
+Uncertainty,1,161,3
+Uncertainty,1,162,3
+Uncertainty,1,163,3
+Uncertainty,1,164,3
+Uncertainty,1,165,3
+Uncertainty,1,166,3
+Uncertainty,1,167,3
+Uncertainty,1,168,3
+Uncertainty,1,169,3
+Uncertainty,1,170,3
+Uncertainty,1,171,3
+Uncertainty,1,172,4
+Uncertainty,1,173,4
+Uncertainty,1,174,4
+Uncertainty,1,175,4
+Uncertainty,1,176,4
+Uncertainty,1,177,4
+Uncertainty,1,178,4
+Uncertainty,1,179,4
+Uncertainty,1,180,4
+Uncertainty,1,181,4
+Uncertainty,1,182,4
+Uncertainty,1,183,4
+Uncertainty,1,184,4
+Uncertainty,1,185,4
+Uncertainty,1,186,4
+Uncertainty,1,187,4
+Uncertainty,1,188,4
+Uncertainty,1,189,4
+Uncertainty,1,190,4
+Uncertainty,1,191,4
+Uncertainty,1,192,4
+Uncertainty,1,193,4
+Uncertainty,1,194,4
+Uncertainty,1,195,4
+Uncertainty,1,196,4
+Uncertainty,1,197,4
+Uncertainty,1,198,4
+Uncertainty,1,199,4
+Uncertainty,1,200,4
+Uncertainty,1,201,4
+Uncertainty,1,202,4
+Uncertainty,1,203,4
+Uncertainty,1,204,4
+Uncertainty,1,205,4
+Uncertainty,1,206,4
+Uncertainty,1,207,5
+Uncertainty,1,208,5
+Uncertainty,1,209,5
+Uncertainty,1,210,5
+Uncertainty,1,211,5
+Uncertainty,1,212,5
+Uncertainty,1,213,5
+Uncertainty,1,214,5
+Uncertainty,1,215,5
+Uncertainty,1,216,5
+Uncertainty,1,217,5
+Uncertainty,1,218,5
+Uncertainty,1,219,5
+Uncertainty,1,220,5
+Uncertainty,1,221,6
+Uncertainty,1,222,6
+Uncertainty,1,223,6
+Uncertainty,1,224,6
+Uncertainty,1,225,6
+Uncertainty,1,226,6
+Uncertainty,1,227,6
+Uncertainty,1,228,6
+Uncertainty,1,229,6
+Uncertainty,1,230,6
+Uncertainty,1,231,7
+Uncertainty,1,232,7
+Uncertainty,1,233,7
+Uncertainty,1,234,7
+Uncertainty,1,235,7
+Uncertainty,1,236,8
+Uncertainty,1,237,8
+Uncertainty,1,238,8
+Uncertainty,1,239,8
+Uncertainty,1,240,9
+Uncertainty,1,241,9
+Uncertainty,1,242,10
+Uncertainty,1,243,10
+Uncertainty,1,244,10
+Uncertainty,1,245,11
+Uncertainty,1,246,11
+Uncertainty,1,247,11
+Uncertainty,1,248,11
+Uncertainty,1,249,11
+Uncertainty,1,250,11
+Uncertainty,2,1,0
+Uncertainty,2,2,0
+Uncertainty,2,3,0
+Uncertainty,2,4,0
+Uncertainty,2,5,1
+Uncertainty,2,6,1
+Uncertainty,2,7,1
+Uncertainty,2,8,1
+Uncertainty,2,9,1
+Uncertainty,2,10,1
+Uncertainty,2,11,1
+Uncertainty,2,12,1
+Uncertainty,2,13,1
+Uncertainty,2,14,1
+Uncertainty,2,15,1
+Uncertainty,2,16,1
+Uncertainty,2,17,1
+Uncertainty,2,18,1
+Uncertainty,2,19,1
+Uncertainty,2,20,1
+Uncertainty,2,21,1
+Uncertainty,2,22,1
+Uncertainty,2,23,1
+Uncertainty,2,24,1
+Uncertainty,2,25,1
+Uncertainty,2,26,2
+Uncertainty,2,27,2
+Uncertainty,2,28,2
+Uncertainty,2,29,2
+Uncertainty,2,30,3
+Uncertainty,2,31,3
+Uncertainty,2,32,3
+Uncertainty,2,33,3
+Uncertainty,2,34,3
+Uncertainty,2,35,3
+Uncertainty,2,36,3
+Uncertainty,2,37,3
+Uncertainty,2,38,3
+Uncertainty,2,39,3
+Uncertainty,2,40,3
+Uncertainty,2,41,3
+Uncertainty,2,42,4
+Uncertainty,2,43,4
+Uncertainty,2,44,4
+Uncertainty,2,45,4
+Uncertainty,2,46,4
+Uncertainty,2,47,4
+Uncertainty,2,48,4
+Uncertainty,2,49,5
+Uncertainty,2,50,5
+Uncertainty,2,51,5
+Uncertainty,2,52,5
+Uncertainty,2,53,5
+Uncertainty,2,54,5
+Uncertainty,2,55,5
+Uncertainty,2,56,5
+Uncertainty,2,57,5
+Uncertainty,2,58,5
+Uncertainty,2,59,5
+Uncertainty,2,60,5
+Uncertainty,2,61,5
+Uncertainty,2,62,5
+Uncertainty,2,63,5
+Uncertainty,2,64,5
+Uncertainty,2,65,5
+Uncertainty,2,66,5
+Uncertainty,2,67,5
+Uncertainty,2,68,5
+Uncertainty,2,69,5
+Uncertainty,2,70,5
+Uncertainty,2,71,5
+Uncertainty,2,72,5
+Uncertainty,2,73,5
+Uncertainty,2,74,5
+Uncertainty,2,75,6
+Uncertainty,2,76,6
+Uncertainty,2,77,6
+Uncertainty,2,78,6
+Uncertainty,2,79,6
+Uncertainty,2,80,7
+Uncertainty,2,81,7
+Uncertainty,2,82,7
+Uncertainty,2,83,7
+Uncertainty,2,84,7
+Uncertainty,2,85,7
+Uncertainty,2,86,7
+Uncertainty,2,87,7
+Uncertainty,2,88,8
+Uncertainty,2,89,8
+Uncertainty,2,90,8
+Uncertainty,2,91,8
+Uncertainty,2,92,8
+Uncertainty,2,93,8
+Uncertainty,2,94,8
+Uncertainty,2,95,8
+Uncertainty,2,96,8
+Uncertainty,2,97,8
+Uncertainty,2,98,9
+Uncertainty,2,99,9
+Uncertainty,2,100,9
+Uncertainty,2,101,9
+Uncertainty,2,102,9
+Uncertainty,2,103,9
+Uncertainty,2,104,9
+Uncertainty,2,105,9
+Uncertainty,2,106,9
+Uncertainty,2,107,9
+Uncertainty,2,108,9
+Uncertainty,2,109,9
+Uncertainty,2,110,9
+Uncertainty,2,111,9
+Uncertainty,2,112,9
+Uncertainty,2,113,9
+Uncertainty,2,114,9
+Uncertainty,2,115,9
+Uncertainty,2,116,9
+Uncertainty,2,117,9
+Uncertainty,2,118,9
+Uncertainty,2,119,9
+Uncertainty,2,120,9
+Uncertainty,2,121,9
+Uncertainty,2,122,10
+Uncertainty,2,123,10
+Uncertainty,2,124,10
+Uncertainty,2,125,10
+Uncertainty,2,126,10
+Uncertainty,2,127,10
+Uncertainty,2,128,10
+Uncertainty,2,129,10
+Uncertainty,2,130,10
+Uncertainty,2,131,10
+Uncertainty,2,132,10
+Uncertainty,2,133,10
+Uncertainty,2,134,10
+Uncertainty,2,135,10
+Uncertainty,2,136,10
+Uncertainty,2,137,10
+Uncertainty,2,138,10
+Uncertainty,2,139,10
+Uncertainty,2,140,10
+Uncertainty,2,141,10
+Uncertainty,2,142,10
+Uncertainty,2,143,10
+Uncertainty,2,144,10
+Uncertainty,2,145,10
+Uncertainty,2,146,10
+Uncertainty,2,147,10
+Uncertainty,2,148,10
+Uncertainty,2,149,10
+Uncertainty,2,150,10
+Uncertainty,2,151,10
+Uncertainty,2,152,10
+Uncertainty,2,153,10
+Uncertainty,2,154,10
+Uncertainty,2,155,10
+Uncertainty,2,156,10
+Uncertainty,2,157,10
+Uncertainty,2,158,10
+Uncertainty,2,159,10
+Uncertainty,2,160,10
+Uncertainty,2,161,10
+Uncertainty,2,162,10
+Uncertainty,2,163,10
+Uncertainty,2,164,10
+Uncertainty,2,165,10
+Uncertainty,2,166,10
+Uncertainty,2,167,10
+Uncertainty,2,168,10
+Uncertainty,2,169,10
+Uncertainty,2,170,10
+Uncertainty,2,171,10
+Uncertainty,2,172,10
+Uncertainty,2,173,11
+Uncertainty,2,174,11
+Uncertainty,2,175,11
+Uncertainty,2,176,12
+Uncertainty,2,177,12
+Uncertainty,2,178,12
+Uncertainty,2,179,12
+Uncertainty,2,180,12
+Uncertainty,2,181,12
+Uncertainty,2,182,12
+Uncertainty,2,183,12
+Uncertainty,2,184,12
+Uncertainty,2,185,12
+Uncertainty,2,186,12
+Uncertainty,2,187,12
+Uncertainty,2,188,12
+Uncertainty,2,189,12
+Uncertainty,2,190,12
+Uncertainty,2,191,12
+Uncertainty,2,192,12
+Uncertainty,2,193,12
+Uncertainty,2,194,12
+Uncertainty,2,195,12
+Uncertainty,2,196,12
+Uncertainty,2,197,12
+Uncertainty,2,198,12
+Uncertainty,2,199,12
+Uncertainty,2,200,12
+Uncertainty,2,201,12
+Uncertainty,2,202,12
+Uncertainty,2,203,12
+Uncertainty,2,204,12
+Uncertainty,2,205,12
+Uncertainty,2,206,12
+Uncertainty,2,207,13
+Uncertainty,2,208,14
+Uncertainty,2,209,14
+Uncertainty,2,210,14
+Uncertainty,2,211,14
+Uncertainty,2,212,14
+Uncertainty,2,213,14
+Uncertainty,2,214,15
+Uncertainty,2,215,15
+Uncertainty,2,216,15
+Uncertainty,2,217,15
+Uncertainty,2,218,16
+Uncertainty,2,219,16
+Uncertainty,2,220,16
+Uncertainty,2,221,16
+Uncertainty,2,222,16
+Uncertainty,2,223,16
+Uncertainty,2,224,16
+Uncertainty,2,225,16
+Uncertainty,2,226,16
+Uncertainty,2,227,16
+Uncertainty,2,228,16
+Uncertainty,2,229,16
+Uncertainty,2,230,16
+Uncertainty,2,231,16
+Uncertainty,2,232,16
+Uncertainty,2,233,16
+Uncertainty,2,234,16
+Uncertainty,2,235,16
+Uncertainty,2,236,16
+Uncertainty,2,237,16
+Uncertainty,2,238,17
+Uncertainty,2,239,17
+Uncertainty,2,240,18
+Uncertainty,2,241,18
+Uncertainty,2,242,18
+Uncertainty,2,243,18
+Uncertainty,2,244,18
+Uncertainty,2,245,18
+Uncertainty,2,246,18
+Uncertainty,2,247,19
+Uncertainty,2,248,19
+Uncertainty,2,249,19
+Uncertainty,2,250,19
+Uncertainty,3,1,0
+Uncertainty,3,2,0
+Uncertainty,3,3,0
+Uncertainty,3,4,0
+Uncertainty,3,5,0
+Uncertainty,3,6,0
+Uncertainty,3,7,0
+Uncertainty,3,8,0
+Uncertainty,3,9,0
+Uncertainty,3,10,0
+Uncertainty,3,11,0
+Uncertainty,3,12,0
+Uncertainty,3,13,0
+Uncertainty,3,14,0
+Uncertainty,3,15,0
+Uncertainty,3,16,0
+Uncertainty,3,17,0
+Uncertainty,3,18,0
+Uncertainty,3,19,0
+Uncertainty,3,20,0
+Uncertainty,3,21,0
+Uncertainty,3,22,1
+Uncertainty,3,23,1
+Uncertainty,3,24,1
+Uncertainty,3,25,1
+Uncertainty,3,26,1
+Uncertainty,3,27,1
+Uncertainty,3,28,1
+Uncertainty,3,29,1
+Uncertainty,3,30,1
+Uncertainty,3,31,1
+Uncertainty,3,32,1
+Uncertainty,3,33,1
+Uncertainty,3,34,1
+Uncertainty,3,35,1
+Uncertainty,3,36,1
+Uncertainty,3,37,1
+Uncertainty,3,38,1
+Uncertainty,3,39,1
+Uncertainty,3,40,1
+Uncertainty,3,41,1
+Uncertainty,3,42,1
+Uncertainty,3,43,1
+Uncertainty,3,44,1
+Uncertainty,3,45,1
+Uncertainty,3,46,1
+Uncertainty,3,47,1
+Uncertainty,3,48,1
+Uncertainty,3,49,1
+Uncertainty,3,50,1
+Uncertainty,3,51,1
+Uncertainty,3,52,1
+Uncertainty,3,53,1
+Uncertainty,3,54,1
+Uncertainty,3,55,1
+Uncertainty,3,56,1
+Uncertainty,3,57,1
+Uncertainty,3,58,1
+Uncertainty,3,59,1
+Uncertainty,3,60,1
+Uncertainty,3,61,1
+Uncertainty,3,62,1
+Uncertainty,3,63,1
+Uncertainty,3,64,1
+Uncertainty,3,65,1
+Uncertainty,3,66,2
+Uncertainty,3,67,2
+Uncertainty,3,68,2
+Uncertainty,3,69,2
+Uncertainty,3,70,2
+Uncertainty,3,71,2
+Uncertainty,3,72,2
+Uncertainty,3,73,2
+Uncertainty,3,74,2
+Uncertainty,3,75,2
+Uncertainty,3,76,2
+Uncertainty,3,77,2
+Uncertainty,3,78,2
+Uncertainty,3,79,3
+Uncertainty,3,80,3
+Uncertainty,3,81,3
+Uncertainty,3,82,3
+Uncertainty,3,83,3
+Uncertainty,3,84,3
+Uncertainty,3,85,3
+Uncertainty,3,86,3
+Uncertainty,3,87,3
+Uncertainty,3,88,3
+Uncertainty,3,89,3
+Uncertainty,3,90,3
+Uncertainty,3,91,4
+Uncertainty,3,92,4
+Uncertainty,3,93,5
+Uncertainty,3,94,5
+Uncertainty,3,95,5
+Uncertainty,3,96,5
+Uncertainty,3,97,5
+Uncertainty,3,98,5
+Uncertainty,3,99,5
+Uncertainty,3,100,5
+Uncertainty,3,101,5
+Uncertainty,3,102,6
+Uncertainty,3,103,6
+Uncertainty,3,104,6
+Uncertainty,3,105,6
+Uncertainty,3,106,6
+Uncertainty,3,107,6
+Uncertainty,3,108,6
+Uncertainty,3,109,6
+Uncertainty,3,110,6
+Uncertainty,3,111,6
+Uncertainty,3,112,6
+Uncertainty,3,113,6
+Uncertainty,3,114,6
+Uncertainty,3,115,6
+Uncertainty,3,116,6
+Uncertainty,3,117,6
+Uncertainty,3,118,6
+Uncertainty,3,119,6
+Uncertainty,3,120,6
+Uncertainty,3,121,7
+Uncertainty,3,122,7
+Uncertainty,3,123,7
+Uncertainty,3,124,8
+Uncertainty,3,125,8
+Uncertainty,3,126,8
+Uncertainty,3,127,8
+Uncertainty,3,128,8
+Uncertainty,3,129,8
+Uncertainty,3,130,8
+Uncertainty,3,131,8
+Uncertainty,3,132,8
+Uncertainty,3,133,8
+Uncertainty,3,134,8
+Uncertainty,3,135,8
+Uncertainty,3,136,8
+Uncertainty,3,137,8
+Uncertainty,3,138,8
+Uncertainty,3,139,8
+Uncertainty,3,140,8
+Uncertainty,3,141,8
+Uncertainty,3,142,8
+Uncertainty,3,143,8
+Uncertainty,3,144,8
+Uncertainty,3,145,8
+Uncertainty,3,146,8
+Uncertainty,3,147,8
+Uncertainty,3,148,8
+Uncertainty,3,149,8
+Uncertainty,3,150,8
+Uncertainty,3,151,8
+Uncertainty,3,152,8
+Uncertainty,3,153,8
+Uncertainty,3,154,8
+Uncertainty,3,155,8
+Uncertainty,3,156,8
+Uncertainty,3,157,8
+Uncertainty,3,158,8
+Uncertainty,3,159,8
+Uncertainty,3,160,8
+Uncertainty,3,161,8
+Uncertainty,3,162,9
+Uncertainty,3,163,9
+Uncertainty,3,164,9
+Uncertainty,3,165,9
+Uncertainty,3,166,9
+Uncertainty,3,167,9
+Uncertainty,3,168,9
+Uncertainty,3,169,9
+Uncertainty,3,170,9
+Uncertainty,3,171,9
+Uncertainty,3,172,9
+Uncertainty,3,173,9
+Uncertainty,3,174,9
+Uncertainty,3,175,9
+Uncertainty,3,176,9
+Uncertainty,3,177,9
+Uncertainty,3,178,9
+Uncertainty,3,179,9
+Uncertainty,3,180,9
+Uncertainty,3,181,9
+Uncertainty,3,182,9
+Uncertainty,3,183,9
+Uncertainty,3,184,9
+Uncertainty,3,185,9
+Uncertainty,3,186,9
+Uncertainty,3,187,9
+Uncertainty,3,188,9
+Uncertainty,3,189,9
+Uncertainty,3,190,9
+Uncertainty,3,191,9
+Uncertainty,3,192,9
+Uncertainty,3,193,9
+Uncertainty,3,194,9
+Uncertainty,3,195,9
+Uncertainty,3,196,9
+Uncertainty,3,197,10
+Uncertainty,3,198,10
+Uncertainty,3,199,10
+Uncertainty,3,200,10
+Uncertainty,3,201,10
+Uncertainty,3,202,11
+Uncertainty,3,203,11
+Uncertainty,3,204,11
+Uncertainty,3,205,11
+Uncertainty,3,206,11
+Uncertainty,3,207,12
+Uncertainty,3,208,12
+Uncertainty,3,209,12
+Uncertainty,3,210,12
+Uncertainty,3,211,12
+Uncertainty,3,212,13
+Uncertainty,3,213,13
+Uncertainty,3,214,13
+Uncertainty,3,215,13
+Uncertainty,3,216,13
+Uncertainty,3,217,13
+Uncertainty,3,218,13
+Uncertainty,3,219,13
+Uncertainty,3,220,13
+Uncertainty,3,221,13
+Uncertainty,3,222,13
+Uncertainty,3,223,14
+Uncertainty,3,224,14
+Uncertainty,3,225,14
+Uncertainty,3,226,14
+Uncertainty,3,227,14
+Uncertainty,3,228,14
+Uncertainty,3,229,14
+Uncertainty,3,230,14
+Uncertainty,3,231,14
+Uncertainty,3,232,14
+Uncertainty,3,233,14
+Uncertainty,3,234,14
+Uncertainty,3,235,14
+Uncertainty,3,236,14
+Uncertainty,3,237,14
+Uncertainty,3,238,15
+Uncertainty,3,239,15
+Uncertainty,3,240,15
+Uncertainty,3,241,16
+Uncertainty,3,242,17
+Uncertainty,3,243,17
+Uncertainty,3,244,17
+Uncertainty,3,245,18
+Uncertainty,3,246,19
+Uncertainty,3,247,19
+Uncertainty,3,248,19
+Uncertainty,3,249,19
+Uncertainty,3,250,19
+Uncertainty,4,1,0
+Uncertainty,4,2,0
+Uncertainty,4,3,0
+Uncertainty,4,4,0
+Uncertainty,4,5,0
+Uncertainty,4,6,0
+Uncertainty,4,7,0
+Uncertainty,4,8,0
+Uncertainty,4,9,0
+Uncertainty,4,10,0
+Uncertainty,4,11,0
+Uncertainty,4,12,0
+Uncertainty,4,13,0
+Uncertainty,4,14,1
+Uncertainty,4,15,2
+Uncertainty,4,16,2
+Uncertainty,4,17,2
+Uncertainty,4,18,2
+Uncertainty,4,19,2
+Uncertainty,4,20,2
+Uncertainty,4,21,2
+Uncertainty,4,22,2
+Uncertainty,4,23,2
+Uncertainty,4,24,2
+Uncertainty,4,25,2
+Uncertainty,4,26,2
+Uncertainty,4,27,2
+Uncertainty,4,28,2
+Uncertainty,4,29,2
+Uncertainty,4,30,2
+Uncertainty,4,31,2
+Uncertainty,4,32,2
+Uncertainty,4,33,2
+Uncertainty,4,34,2
+Uncertainty,4,35,2
+Uncertainty,4,36,2
+Uncertainty,4,37,2
+Uncertainty,4,38,2
+Uncertainty,4,39,2
+Uncertainty,4,40,2
+Uncertainty,4,41,2
+Uncertainty,4,42,3
+Uncertainty,4,43,3
+Uncertainty,4,44,4
+Uncertainty,4,45,4
+Uncertainty,4,46,4
+Uncertainty,4,47,5
+Uncertainty,4,48,6
+Uncertainty,4,49,6
+Uncertainty,4,50,6
+Uncertainty,4,51,6
+Uncertainty,4,52,7
+Uncertainty,4,53,7
+Uncertainty,4,54,7
+Uncertainty,4,55,7
+Uncertainty,4,56,7
+Uncertainty,4,57,7
+Uncertainty,4,58,7
+Uncertainty,4,59,7
+Uncertainty,4,60,7
+Uncertainty,4,61,7
+Uncertainty,4,62,7
+Uncertainty,4,63,7
+Uncertainty,4,64,7
+Uncertainty,4,65,7
+Uncertainty,4,66,7
+Uncertainty,4,67,7
+Uncertainty,4,68,7
+Uncertainty,4,69,7
+Uncertainty,4,70,7
+Uncertainty,4,71,7
+Uncertainty,4,72,7
+Uncertainty,4,73,7
+Uncertainty,4,74,8
+Uncertainty,4,75,8
+Uncertainty,4,76,8
+Uncertainty,4,77,8
+Uncertainty,4,78,8
+Uncertainty,4,79,8
+Uncertainty,4,80,8
+Uncertainty,4,81,8
+Uncertainty,4,82,8
+Uncertainty,4,83,8
+Uncertainty,4,84,8
+Uncertainty,4,85,8
+Uncertainty,4,86,8
+Uncertainty,4,87,9
+Uncertainty,4,88,9
+Uncertainty,4,89,10
+Uncertainty,4,90,10
+Uncertainty,4,91,10
+Uncertainty,4,92,10
+Uncertainty,4,93,10
+Uncertainty,4,94,10
+Uncertainty,4,95,10
+Uncertainty,4,96,10
+Uncertainty,4,97,10
+Uncertainty,4,98,10
+Uncertainty,4,99,10
+Uncertainty,4,100,10
+Uncertainty,4,101,10
+Uncertainty,4,102,10
+Uncertainty,4,103,10
+Uncertainty,4,104,10
+Uncertainty,4,105,10
+Uncertainty,4,106,10
+Uncertainty,4,107,10
+Uncertainty,4,108,10
+Uncertainty,4,109,10
+Uncertainty,4,110,10
+Uncertainty,4,111,10
+Uncertainty,4,112,10
+Uncertainty,4,113,10
+Uncertainty,4,114,10
+Uncertainty,4,115,10
+Uncertainty,4,116,10
+Uncertainty,4,117,10
+Uncertainty,4,118,10
+Uncertainty,4,119,10
+Uncertainty,4,120,10
+Uncertainty,4,121,10
+Uncertainty,4,122,10
+Uncertainty,4,123,10
+Uncertainty,4,124,10
+Uncertainty,4,125,10
+Uncertainty,4,126,10
+Uncertainty,4,127,10
+Uncertainty,4,128,10
+Uncertainty,4,129,10
+Uncertainty,4,130,10
+Uncertainty,4,131,10
+Uncertainty,4,132,10
+Uncertainty,4,133,10
+Uncertainty,4,134,10
+Uncertainty,4,135,10
+Uncertainty,4,136,10
+Uncertainty,4,137,10
+Uncertainty,4,138,10
+Uncertainty,4,139,10
+Uncertainty,4,140,10
+Uncertainty,4,141,10
+Uncertainty,4,142,10
+Uncertainty,4,143,10
+Uncertainty,4,144,10
+Uncertainty,4,145,10
+Uncertainty,4,146,10
+Uncertainty,4,147,10
+Uncertainty,4,148,10
+Uncertainty,4,149,10
+Uncertainty,4,150,10
+Uncertainty,4,151,10
+Uncertainty,4,152,10
+Uncertainty,4,153,10
+Uncertainty,4,154,10
+Uncertainty,4,155,10
+Uncertainty,4,156,10
+Uncertainty,4,157,10
+Uncertainty,4,158,10
+Uncertainty,4,159,10
+Uncertainty,4,160,10
+Uncertainty,4,161,10
+Uncertainty,4,162,10
+Uncertainty,4,163,10
+Uncertainty,4,164,10
+Uncertainty,4,165,10
+Uncertainty,4,166,10
+Uncertainty,4,167,10
+Uncertainty,4,168,10
+Uncertainty,4,169,10
+Uncertainty,4,170,10
+Uncertainty,4,171,10
+Uncertainty,4,172,10
+Uncertainty,4,173,10
+Uncertainty,4,174,10
+Uncertainty,4,175,10
+Uncertainty,4,176,10
+Uncertainty,4,177,10
+Uncertainty,4,178,10
+Uncertainty,4,179,10
+Uncertainty,4,180,10
+Uncertainty,4,181,10
+Uncertainty,4,182,10
+Uncertainty,4,183,10
+Uncertainty,4,184,10
+Uncertainty,4,185,10
+Uncertainty,4,186,10
+Uncertainty,4,187,10
+Uncertainty,4,188,10
+Uncertainty,4,189,10
+Uncertainty,4,190,10
+Uncertainty,4,191,10
+Uncertainty,4,192,10
+Uncertainty,4,193,10
+Uncertainty,4,194,10
+Uncertainty,4,195,10
+Uncertainty,4,196,10
+Uncertainty,4,197,10
+Uncertainty,4,198,10
+Uncertainty,4,199,10
+Uncertainty,4,200,10
+Uncertainty,4,201,10
+Uncertainty,4,202,10
+Uncertainty,4,203,10
+Uncertainty,4,204,10
+Uncertainty,4,205,10
+Uncertainty,4,206,10
+Uncertainty,4,207,10
+Uncertainty,4,208,10
+Uncertainty,4,209,11
+Uncertainty,4,210,11
+Uncertainty,4,211,11
+Uncertainty,4,212,11
+Uncertainty,4,213,11
+Uncertainty,4,214,11
+Uncertainty,4,215,11
+Uncertainty,4,216,11
+Uncertainty,4,217,11
+Uncertainty,4,218,11
+Uncertainty,4,219,11
+Uncertainty,4,220,12
+Uncertainty,4,221,12
+Uncertainty,4,222,12
+Uncertainty,4,223,12
+Uncertainty,4,224,12
+Uncertainty,4,225,12
+Uncertainty,4,226,12
+Uncertainty,4,227,12
+Uncertainty,4,228,12
+Uncertainty,4,229,12
+Uncertainty,4,230,12
+Uncertainty,4,231,12
+Uncertainty,4,232,12
+Uncertainty,4,233,12
+Uncertainty,4,234,12
+Uncertainty,4,235,12
+Uncertainty,4,236,12
+Uncertainty,4,237,12
+Uncertainty,4,238,12
+Uncertainty,4,239,12
+Uncertainty,4,240,12
+Uncertainty,4,241,12
+Uncertainty,4,242,12
+Uncertainty,4,243,12
+Uncertainty,4,244,12
+Uncertainty,4,245,12
+Uncertainty,4,246,12
+Uncertainty,4,247,12
+Uncertainty,4,248,12
+Uncertainty,4,249,12
+Uncertainty,4,250,12
+Uncertainty,5,1,0
+Uncertainty,5,2,0
+Uncertainty,5,3,0
+Uncertainty,5,4,0
+Uncertainty,5,5,0
+Uncertainty,5,6,0
+Uncertainty,5,7,0
+Uncertainty,5,8,0
+Uncertainty,5,9,0
+Uncertainty,5,10,0
+Uncertainty,5,11,0
+Uncertainty,5,12,0
+Uncertainty,5,13,0
+Uncertainty,5,14,0
+Uncertainty,5,15,0
+Uncertainty,5,16,0
+Uncertainty,5,17,0
+Uncertainty,5,18,0
+Uncertainty,5,19,0
+Uncertainty,5,20,0
+Uncertainty,5,21,0
+Uncertainty,5,22,0
+Uncertainty,5,23,0
+Uncertainty,5,24,0
+Uncertainty,5,25,0
+Uncertainty,5,26,0
+Uncertainty,5,27,0
+Uncertainty,5,28,0
+Uncertainty,5,29,0
+Uncertainty,5,30,0
+Uncertainty,5,31,0
+Uncertainty,5,32,0
+Uncertainty,5,33,0
+Uncertainty,5,34,0
+Uncertainty,5,35,0
+Uncertainty,5,36,0
+Uncertainty,5,37,0
+Uncertainty,5,38,0
+Uncertainty,5,39,0
+Uncertainty,5,40,0
+Uncertainty,5,41,0
+Uncertainty,5,42,0
+Uncertainty,5,43,0
+Uncertainty,5,44,0
+Uncertainty,5,45,0
+Uncertainty,5,46,0
+Uncertainty,5,47,0
+Uncertainty,5,48,0
+Uncertainty,5,49,0
+Uncertainty,5,50,0
+Uncertainty,5,51,0
+Uncertainty,5,52,0
+Uncertainty,5,53,0
+Uncertainty,5,54,0
+Uncertainty,5,55,0
+Uncertainty,5,56,0
+Uncertainty,5,57,0
+Uncertainty,5,58,0
+Uncertainty,5,59,0
+Uncertainty,5,60,0
+Uncertainty,5,61,0
+Uncertainty,5,62,0
+Uncertainty,5,63,0
+Uncertainty,5,64,0
+Uncertainty,5,65,0
+Uncertainty,5,66,0
+Uncertainty,5,67,0
+Uncertainty,5,68,0
+Uncertainty,5,69,0
+Uncertainty,5,70,0
+Uncertainty,5,71,0
+Uncertainty,5,72,0
+Uncertainty,5,73,0
+Uncertainty,5,74,1
+Uncertainty,5,75,1
+Uncertainty,5,76,1
+Uncertainty,5,77,1
+Uncertainty,5,78,1
+Uncertainty,5,79,1
+Uncertainty,5,80,1
+Uncertainty,5,81,1
+Uncertainty,5,82,1
+Uncertainty,5,83,1
+Uncertainty,5,84,1
+Uncertainty,5,85,1
+Uncertainty,5,86,1
+Uncertainty,5,87,1
+Uncertainty,5,88,1
+Uncertainty,5,89,1
+Uncertainty,5,90,1
+Uncertainty,5,91,1
+Uncertainty,5,92,1
+Uncertainty,5,93,1
+Uncertainty,5,94,1
+Uncertainty,5,95,1
+Uncertainty,5,96,1
+Uncertainty,5,97,1
+Uncertainty,5,98,1
+Uncertainty,5,99,1
+Uncertainty,5,100,1
+Uncertainty,5,101,1
+Uncertainty,5,102,1
+Uncertainty,5,103,1
+Uncertainty,5,104,1
+Uncertainty,5,105,1
+Uncertainty,5,106,1
+Uncertainty,5,107,1
+Uncertainty,5,108,1
+Uncertainty,5,109,1
+Uncertainty,5,110,1
+Uncertainty,5,111,1
+Uncertainty,5,112,1
+Uncertainty,5,113,1
+Uncertainty,5,114,1
+Uncertainty,5,115,1
+Uncertainty,5,116,1
+Uncertainty,5,117,1
+Uncertainty,5,118,1
+Uncertainty,5,119,1
+Uncertainty,5,120,1
+Uncertainty,5,121,1
+Uncertainty,5,122,1
+Uncertainty,5,123,1
+Uncertainty,5,124,1
+Uncertainty,5,125,1
+Uncertainty,5,126,1
+Uncertainty,5,127,1
+Uncertainty,5,128,1
+Uncertainty,5,129,1
+Uncertainty,5,130,1
+Uncertainty,5,131,1
+Uncertainty,5,132,1
+Uncertainty,5,133,1
+Uncertainty,5,134,1
+Uncertainty,5,135,1
+Uncertainty,5,136,1
+Uncertainty,5,137,1
+Uncertainty,5,138,1
+Uncertainty,5,139,1
+Uncertainty,5,140,1
+Uncertainty,5,141,1
+Uncertainty,5,142,1
+Uncertainty,5,143,1
+Uncertainty,5,144,1
+Uncertainty,5,145,1
+Uncertainty,5,146,1
+Uncertainty,5,147,1
+Uncertainty,5,148,1
+Uncertainty,5,149,1
+Uncertainty,5,150,1
+Uncertainty,5,151,1
+Uncertainty,5,152,1
+Uncertainty,5,153,1
+Uncertainty,5,154,1
+Uncertainty,5,155,1
+Uncertainty,5,156,1
+Uncertainty,5,157,1
+Uncertainty,5,158,1
+Uncertainty,5,159,2
+Uncertainty,5,160,2
+Uncertainty,5,161,2
+Uncertainty,5,162,2
+Uncertainty,5,163,2
+Uncertainty,5,164,2
+Uncertainty,5,165,2
+Uncertainty,5,166,2
+Uncertainty,5,167,2
+Uncertainty,5,168,2
+Uncertainty,5,169,2
+Uncertainty,5,170,2
+Uncertainty,5,171,2
+Uncertainty,5,172,2
+Uncertainty,5,173,2
+Uncertainty,5,174,2
+Uncertainty,5,175,2
+Uncertainty,5,176,2
+Uncertainty,5,177,2
+Uncertainty,5,178,2
+Uncertainty,5,179,3
+Uncertainty,5,180,4
+Uncertainty,5,181,4
+Uncertainty,5,182,4
+Uncertainty,5,183,4
+Uncertainty,5,184,4
+Uncertainty,5,185,4
+Uncertainty,5,186,4
+Uncertainty,5,187,4
+Uncertainty,5,188,4
+Uncertainty,5,189,4
+Uncertainty,5,190,4
+Uncertainty,5,191,4
+Uncertainty,5,192,4
+Uncertainty,5,193,4
+Uncertainty,5,194,4
+Uncertainty,5,195,4
+Uncertainty,5,196,4
+Uncertainty,5,197,4
+Uncertainty,5,198,4
+Uncertainty,5,199,4
+Uncertainty,5,200,4
+Uncertainty,5,201,4
+Uncertainty,5,202,4
+Uncertainty,5,203,4
+Uncertainty,5,204,4
+Uncertainty,5,205,4
+Uncertainty,5,206,4
+Uncertainty,5,207,4
+Uncertainty,5,208,4
+Uncertainty,5,209,4
+Uncertainty,5,210,4
+Uncertainty,5,211,4
+Uncertainty,5,212,4
+Uncertainty,5,213,4
+Uncertainty,5,214,4
+Uncertainty,5,215,4
+Uncertainty,5,216,4
+Uncertainty,5,217,4
+Uncertainty,5,218,4
+Uncertainty,5,219,4
+Uncertainty,5,220,4
+Uncertainty,5,221,5
+Uncertainty,5,222,5
+Uncertainty,5,223,5
+Uncertainty,5,224,5
+Uncertainty,5,225,5
+Uncertainty,5,226,5
+Uncertainty,5,227,5
+Uncertainty,5,228,5
+Uncertainty,5,229,5
+Uncertainty,5,230,5
+Uncertainty,5,231,5
+Uncertainty,5,232,5
+Uncertainty,5,233,5
+Uncertainty,5,234,5
+Uncertainty,5,235,5
+Uncertainty,5,236,5
+Uncertainty,5,237,5
+Uncertainty,5,238,5
+Uncertainty,5,239,5
+Uncertainty,5,240,5
+Uncertainty,5,241,5
+Uncertainty,5,242,5
+Uncertainty,5,243,5
+Uncertainty,5,244,5
+Uncertainty,5,245,5
+Uncertainty,5,246,5
+Uncertainty,5,247,5
+Uncertainty,5,248,5
+Uncertainty,5,249,5
+Uncertainty,5,250,5
+Uncertainty,6,1,0
+Uncertainty,6,2,0
+Uncertainty,6,3,0
+Uncertainty,6,4,0
+Uncertainty,6,5,0
+Uncertainty,6,6,0
+Uncertainty,6,7,0
+Uncertainty,6,8,0
+Uncertainty,6,9,0
+Uncertainty,6,10,0
+Uncertainty,6,11,0
+Uncertainty,6,12,0
+Uncertainty,6,13,0
+Uncertainty,6,14,0
+Uncertainty,6,15,1
+Uncertainty,6,16,1
+Uncertainty,6,17,1
+Uncertainty,6,18,1
+Uncertainty,6,19,2
+Uncertainty,6,20,2
+Uncertainty,6,21,2
+Uncertainty,6,22,2
+Uncertainty,6,23,2
+Uncertainty,6,24,2
+Uncertainty,6,25,2
+Uncertainty,6,26,2
+Uncertainty,6,27,2
+Uncertainty,6,28,2
+Uncertainty,6,29,2
+Uncertainty,6,30,2
+Uncertainty,6,31,2
+Uncertainty,6,32,2
+Uncertainty,6,33,2
+Uncertainty,6,34,2
+Uncertainty,6,35,2
+Uncertainty,6,36,2
+Uncertainty,6,37,2
+Uncertainty,6,38,2
+Uncertainty,6,39,2
+Uncertainty,6,40,2
+Uncertainty,6,41,2
+Uncertainty,6,42,2
+Uncertainty,6,43,2
+Uncertainty,6,44,2
+Uncertainty,6,45,2
+Uncertainty,6,46,2
+Uncertainty,6,47,2
+Uncertainty,6,48,2
+Uncertainty,6,49,2
+Uncertainty,6,50,2
+Uncertainty,6,51,2
+Uncertainty,6,52,2
+Uncertainty,6,53,2
+Uncertainty,6,54,2
+Uncertainty,6,55,2
+Uncertainty,6,56,2
+Uncertainty,6,57,2
+Uncertainty,6,58,3
+Uncertainty,6,59,3
+Uncertainty,6,60,3
+Uncertainty,6,61,3
+Uncertainty,6,62,3
+Uncertainty,6,63,3
+Uncertainty,6,64,3
+Uncertainty,6,65,3
+Uncertainty,6,66,3
+Uncertainty,6,67,3
+Uncertainty,6,68,3
+Uncertainty,6,69,3
+Uncertainty,6,70,3
+Uncertainty,6,71,3
+Uncertainty,6,72,3
+Uncertainty,6,73,3
+Uncertainty,6,74,3
+Uncertainty,6,75,3
+Uncertainty,6,76,3
+Uncertainty,6,77,3
+Uncertainty,6,78,3
+Uncertainty,6,79,3
+Uncertainty,6,80,3
+Uncertainty,6,81,3
+Uncertainty,6,82,3
+Uncertainty,6,83,3
+Uncertainty,6,84,3
+Uncertainty,6,85,3
+Uncertainty,6,86,3
+Uncertainty,6,87,3
+Uncertainty,6,88,3
+Uncertainty,6,89,3
+Uncertainty,6,90,3
+Uncertainty,6,91,3
+Uncertainty,6,92,3
+Uncertainty,6,93,3
+Uncertainty,6,94,3
+Uncertainty,6,95,3
+Uncertainty,6,96,3
+Uncertainty,6,97,3
+Uncertainty,6,98,3
+Uncertainty,6,99,3
+Uncertainty,6,100,3
+Uncertainty,6,101,3
+Uncertainty,6,102,3
+Uncertainty,6,103,3
+Uncertainty,6,104,3
+Uncertainty,6,105,3
+Uncertainty,6,106,3
+Uncertainty,6,107,3
+Uncertainty,6,108,3
+Uncertainty,6,109,3
+Uncertainty,6,110,3
+Uncertainty,6,111,3
+Uncertainty,6,112,3
+Uncertainty,6,113,3
+Uncertainty,6,114,3
+Uncertainty,6,115,3
+Uncertainty,6,116,3
+Uncertainty,6,117,3
+Uncertainty,6,118,3
+Uncertainty,6,119,3
+Uncertainty,6,120,3
+Uncertainty,6,121,4
+Uncertainty,6,122,4
+Uncertainty,6,123,4
+Uncertainty,6,124,4
+Uncertainty,6,125,4
+Uncertainty,6,126,4
+Uncertainty,6,127,4
+Uncertainty,6,128,4
+Uncertainty,6,129,4
+Uncertainty,6,130,4
+Uncertainty,6,131,4
+Uncertainty,6,132,4
+Uncertainty,6,133,4
+Uncertainty,6,134,4
+Uncertainty,6,135,4
+Uncertainty,6,136,4
+Uncertainty,6,137,4
+Uncertainty,6,138,4
+Uncertainty,6,139,4
+Uncertainty,6,140,4
+Uncertainty,6,141,4
+Uncertainty,6,142,4
+Uncertainty,6,143,4
+Uncertainty,6,144,4
+Uncertainty,6,145,4
+Uncertainty,6,146,4
+Uncertainty,6,147,5
+Uncertainty,6,148,5
+Uncertainty,6,149,5
+Uncertainty,6,150,5
+Uncertainty,6,151,5
+Uncertainty,6,152,5
+Uncertainty,6,153,5
+Uncertainty,6,154,6
+Uncertainty,6,155,6
+Uncertainty,6,156,6
+Uncertainty,6,157,6
+Uncertainty,6,158,6
+Uncertainty,6,159,6
+Uncertainty,6,160,6
+Uncertainty,6,161,6
+Uncertainty,6,162,6
+Uncertainty,6,163,6
+Uncertainty,6,164,6
+Uncertainty,6,165,6
+Uncertainty,6,166,6
+Uncertainty,6,167,6
+Uncertainty,6,168,6
+Uncertainty,6,169,6
+Uncertainty,6,170,6
+Uncertainty,6,171,6
+Uncertainty,6,172,6
+Uncertainty,6,173,6
+Uncertainty,6,174,6
+Uncertainty,6,175,6
+Uncertainty,6,176,6
+Uncertainty,6,177,6
+Uncertainty,6,178,6
+Uncertainty,6,179,6
+Uncertainty,6,180,6
+Uncertainty,6,181,6
+Uncertainty,6,182,6
+Uncertainty,6,183,6
+Uncertainty,6,184,6
+Uncertainty,6,185,6
+Uncertainty,6,186,6
+Uncertainty,6,187,6
+Uncertainty,6,188,6
+Uncertainty,6,189,6
+Uncertainty,6,190,6
+Uncertainty,6,191,6
+Uncertainty,6,192,6
+Uncertainty,6,193,6
+Uncertainty,6,194,6
+Uncertainty,6,195,6
+Uncertainty,6,196,6
+Uncertainty,6,197,6
+Uncertainty,6,198,6
+Uncertainty,6,199,6
+Uncertainty,6,200,6
+Uncertainty,6,201,6
+Uncertainty,6,202,6
+Uncertainty,6,203,6
+Uncertainty,6,204,6
+Uncertainty,6,205,6
+Uncertainty,6,206,6
+Uncertainty,6,207,6
+Uncertainty,6,208,6
+Uncertainty,6,209,6
+Uncertainty,6,210,6
+Uncertainty,6,211,7
+Uncertainty,6,212,7
+Uncertainty,6,213,7
+Uncertainty,6,214,7
+Uncertainty,6,215,7
+Uncertainty,6,216,8
+Uncertainty,6,217,8
+Uncertainty,6,218,8
+Uncertainty,6,219,8
+Uncertainty,6,220,8
+Uncertainty,6,221,8
+Uncertainty,6,222,8
+Uncertainty,6,223,8
+Uncertainty,6,224,8
+Uncertainty,6,225,8
+Uncertainty,6,226,8
+Uncertainty,6,227,8
+Uncertainty,6,228,8
+Uncertainty,6,229,8
+Uncertainty,6,230,8
+Uncertainty,6,231,8
+Uncertainty,6,232,8
+Uncertainty,6,233,8
+Uncertainty,6,234,8
+Uncertainty,6,235,8
+Uncertainty,6,236,8
+Uncertainty,6,237,8
+Uncertainty,6,238,8
+Uncertainty,6,239,8
+Uncertainty,6,240,8
+Uncertainty,6,241,8
+Uncertainty,6,242,8
+Uncertainty,6,243,8
+Uncertainty,6,244,8
+Uncertainty,6,245,8
+Uncertainty,6,246,8
+Uncertainty,6,247,8
+Uncertainty,6,248,8
+Uncertainty,6,249,8
+Uncertainty,6,250,8
+Uncertainty,7,1,0
+Uncertainty,7,2,0
+Uncertainty,7,3,0
+Uncertainty,7,4,0
+Uncertainty,7,5,0
+Uncertainty,7,6,0
+Uncertainty,7,7,0
+Uncertainty,7,8,0
+Uncertainty,7,9,0
+Uncertainty,7,10,0
+Uncertainty,7,11,0
+Uncertainty,7,12,0
+Uncertainty,7,13,0
+Uncertainty,7,14,0
+Uncertainty,7,15,0
+Uncertainty,7,16,0
+Uncertainty,7,17,0
+Uncertainty,7,18,0
+Uncertainty,7,19,0
+Uncertainty,7,20,0
+Uncertainty,7,21,0
+Uncertainty,7,22,0
+Uncertainty,7,23,0
+Uncertainty,7,24,0
+Uncertainty,7,25,0
+Uncertainty,7,26,0
+Uncertainty,7,27,0
+Uncertainty,7,28,0
+Uncertainty,7,29,0
+Uncertainty,7,30,0
+Uncertainty,7,31,0
+Uncertainty,7,32,0
+Uncertainty,7,33,0
+Uncertainty,7,34,0
+Uncertainty,7,35,0
+Uncertainty,7,36,0
+Uncertainty,7,37,0
+Uncertainty,7,38,0
+Uncertainty,7,39,1
+Uncertainty,7,40,1
+Uncertainty,7,41,1
+Uncertainty,7,42,1
+Uncertainty,7,43,1
+Uncertainty,7,44,1
+Uncertainty,7,45,1
+Uncertainty,7,46,1
+Uncertainty,7,47,1
+Uncertainty,7,48,1
+Uncertainty,7,49,1
+Uncertainty,7,50,1
+Uncertainty,7,51,1
+Uncertainty,7,52,1
+Uncertainty,7,53,1
+Uncertainty,7,54,1
+Uncertainty,7,55,1
+Uncertainty,7,56,1
+Uncertainty,7,57,1
+Uncertainty,7,58,1
+Uncertainty,7,59,1
+Uncertainty,7,60,1
+Uncertainty,7,61,1
+Uncertainty,7,62,1
+Uncertainty,7,63,1
+Uncertainty,7,64,1
+Uncertainty,7,65,1
+Uncertainty,7,66,1
+Uncertainty,7,67,1
+Uncertainty,7,68,1
+Uncertainty,7,69,1
+Uncertainty,7,70,1
+Uncertainty,7,71,1
+Uncertainty,7,72,1
+Uncertainty,7,73,1
+Uncertainty,7,74,1
+Uncertainty,7,75,1
+Uncertainty,7,76,1
+Uncertainty,7,77,1
+Uncertainty,7,78,2
+Uncertainty,7,79,2
+Uncertainty,7,80,2
+Uncertainty,7,81,2
+Uncertainty,7,82,2
+Uncertainty,7,83,2
+Uncertainty,7,84,2
+Uncertainty,7,85,2
+Uncertainty,7,86,2
+Uncertainty,7,87,2
+Uncertainty,7,88,2
+Uncertainty,7,89,2
+Uncertainty,7,90,2
+Uncertainty,7,91,2
+Uncertainty,7,92,2
+Uncertainty,7,93,2
+Uncertainty,7,94,2
+Uncertainty,7,95,2
+Uncertainty,7,96,2
+Uncertainty,7,97,2
+Uncertainty,7,98,2
+Uncertainty,7,99,2
+Uncertainty,7,100,2
+Uncertainty,7,101,2
+Uncertainty,7,102,3
+Uncertainty,7,103,3
+Uncertainty,7,104,3
+Uncertainty,7,105,3
+Uncertainty,7,106,4
+Uncertainty,7,107,4
+Uncertainty,7,108,4
+Uncertainty,7,109,5
+Uncertainty,7,110,6
+Uncertainty,7,111,6
+Uncertainty,7,112,6
+Uncertainty,7,113,6
+Uncertainty,7,114,6
+Uncertainty,7,115,6
+Uncertainty,7,116,6
+Uncertainty,7,117,6
+Uncertainty,7,118,6
+Uncertainty,7,119,6
+Uncertainty,7,120,7
+Uncertainty,7,121,7
+Uncertainty,7,122,7
+Uncertainty,7,123,7
+Uncertainty,7,124,7
+Uncertainty,7,125,7
+Uncertainty,7,126,7
+Uncertainty,7,127,7
+Uncertainty,7,128,7
+Uncertainty,7,129,7
+Uncertainty,7,130,7
+Uncertainty,7,131,7
+Uncertainty,7,132,8
+Uncertainty,7,133,8
+Uncertainty,7,134,8
+Uncertainty,7,135,9
+Uncertainty,7,136,9
+Uncertainty,7,137,9
+Uncertainty,7,138,10
+Uncertainty,7,139,10
+Uncertainty,7,140,10
+Uncertainty,7,141,10
+Uncertainty,7,142,10
+Uncertainty,7,143,10
+Uncertainty,7,144,10
+Uncertainty,7,145,10
+Uncertainty,7,146,10
+Uncertainty,7,147,10
+Uncertainty,7,148,10
+Uncertainty,7,149,10
+Uncertainty,7,150,10
+Uncertainty,7,151,10
+Uncertainty,7,152,10
+Uncertainty,7,153,10
+Uncertainty,7,154,10
+Uncertainty,7,155,10
+Uncertainty,7,156,10
+Uncertainty,7,157,10
+Uncertainty,7,158,10
+Uncertainty,7,159,10
+Uncertainty,7,160,10
+Uncertainty,7,161,10
+Uncertainty,7,162,10
+Uncertainty,7,163,10
+Uncertainty,7,164,10
+Uncertainty,7,165,10
+Uncertainty,7,166,10
+Uncertainty,7,167,10
+Uncertainty,7,168,10
+Uncertainty,7,169,10
+Uncertainty,7,170,10
+Uncertainty,7,171,10
+Uncertainty,7,172,10
+Uncertainty,7,173,10
+Uncertainty,7,174,10
+Uncertainty,7,175,10
+Uncertainty,7,176,10
+Uncertainty,7,177,10
+Uncertainty,7,178,10
+Uncertainty,7,179,10
+Uncertainty,7,180,10
+Uncertainty,7,181,10
+Uncertainty,7,182,10
+Uncertainty,7,183,10
+Uncertainty,7,184,10
+Uncertainty,7,185,10
+Uncertainty,7,186,10
+Uncertainty,7,187,10
+Uncertainty,7,188,10
+Uncertainty,7,189,10
+Uncertainty,7,190,10
+Uncertainty,7,191,10
+Uncertainty,7,192,10
+Uncertainty,7,193,10
+Uncertainty,7,194,10
+Uncertainty,7,195,10
+Uncertainty,7,196,10
+Uncertainty,7,197,10
+Uncertainty,7,198,10
+Uncertainty,7,199,10
+Uncertainty,7,200,10
+Uncertainty,7,201,10
+Uncertainty,7,202,10
+Uncertainty,7,203,10
+Uncertainty,7,204,10
+Uncertainty,7,205,10
+Uncertainty,7,206,10
+Uncertainty,7,207,10
+Uncertainty,7,208,10
+Uncertainty,7,209,11
+Uncertainty,7,210,11
+Uncertainty,7,211,11
+Uncertainty,7,212,11
+Uncertainty,7,213,11
+Uncertainty,7,214,11
+Uncertainty,7,215,11
+Uncertainty,7,216,11
+Uncertainty,7,217,11
+Uncertainty,7,218,11
+Uncertainty,7,219,11
+Uncertainty,7,220,11
+Uncertainty,7,221,11
+Uncertainty,7,222,11
+Uncertainty,7,223,11
+Uncertainty,7,224,11
+Uncertainty,7,225,11
+Uncertainty,7,226,11
+Uncertainty,7,227,11
+Uncertainty,7,228,11
+Uncertainty,7,229,11
+Uncertainty,7,230,11
+Uncertainty,7,231,11
+Uncertainty,7,232,11
+Uncertainty,7,233,11
+Uncertainty,7,234,11
+Uncertainty,7,235,11
+Uncertainty,7,236,11
+Uncertainty,7,237,11
+Uncertainty,7,238,11
+Uncertainty,7,239,11
+Uncertainty,7,240,11
+Uncertainty,7,241,11
+Uncertainty,7,242,11
+Uncertainty,7,243,11
+Uncertainty,7,244,11
+Uncertainty,7,245,11
+Uncertainty,7,246,11
+Uncertainty,7,247,11
+Uncertainty,7,248,11
+Uncertainty,7,249,11
+Uncertainty,7,250,11
+Uncertainty,8,1,0
+Uncertainty,8,2,0
+Uncertainty,8,3,0
+Uncertainty,8,4,0
+Uncertainty,8,5,0
+Uncertainty,8,6,0
+Uncertainty,8,7,0
+Uncertainty,8,8,1
+Uncertainty,8,9,1
+Uncertainty,8,10,1
+Uncertainty,8,11,1
+Uncertainty,8,12,1
+Uncertainty,8,13,1
+Uncertainty,8,14,1
+Uncertainty,8,15,1
+Uncertainty,8,16,2
+Uncertainty,8,17,3
+Uncertainty,8,18,3
+Uncertainty,8,19,3
+Uncertainty,8,20,3
+Uncertainty,8,21,3
+Uncertainty,8,22,3
+Uncertainty,8,23,3
+Uncertainty,8,24,3
+Uncertainty,8,25,3
+Uncertainty,8,26,3
+Uncertainty,8,27,3
+Uncertainty,8,28,3
+Uncertainty,8,29,3
+Uncertainty,8,30,3
+Uncertainty,8,31,3
+Uncertainty,8,32,3
+Uncertainty,8,33,3
+Uncertainty,8,34,3
+Uncertainty,8,35,3
+Uncertainty,8,36,3
+Uncertainty,8,37,3
+Uncertainty,8,38,3
+Uncertainty,8,39,3
+Uncertainty,8,40,3
+Uncertainty,8,41,3
+Uncertainty,8,42,3
+Uncertainty,8,43,3
+Uncertainty,8,44,3
+Uncertainty,8,45,3
+Uncertainty,8,46,3
+Uncertainty,8,47,3
+Uncertainty,8,48,3
+Uncertainty,8,49,3
+Uncertainty,8,50,3
+Uncertainty,8,51,3
+Uncertainty,8,52,3
+Uncertainty,8,53,3
+Uncertainty,8,54,3
+Uncertainty,8,55,3
+Uncertainty,8,56,3
+Uncertainty,8,57,3
+Uncertainty,8,58,3
+Uncertainty,8,59,3
+Uncertainty,8,60,3
+Uncertainty,8,61,3
+Uncertainty,8,62,3
+Uncertainty,8,63,3
+Uncertainty,8,64,4
+Uncertainty,8,65,4
+Uncertainty,8,66,4
+Uncertainty,8,67,4
+Uncertainty,8,68,4
+Uncertainty,8,69,4
+Uncertainty,8,70,4
+Uncertainty,8,71,4
+Uncertainty,8,72,4
+Uncertainty,8,73,4
+Uncertainty,8,74,4
+Uncertainty,8,75,4
+Uncertainty,8,76,4
+Uncertainty,8,77,4
+Uncertainty,8,78,4
+Uncertainty,8,79,4
+Uncertainty,8,80,4
+Uncertainty,8,81,4
+Uncertainty,8,82,4
+Uncertainty,8,83,4
+Uncertainty,8,84,4
+Uncertainty,8,85,4
+Uncertainty,8,86,4
+Uncertainty,8,87,4
+Uncertainty,8,88,5
+Uncertainty,8,89,5
+Uncertainty,8,90,5
+Uncertainty,8,91,5
+Uncertainty,8,92,5
+Uncertainty,8,93,5
+Uncertainty,8,94,5
+Uncertainty,8,95,5
+Uncertainty,8,96,5
+Uncertainty,8,97,5
+Uncertainty,8,98,5
+Uncertainty,8,99,5
+Uncertainty,8,100,5
+Uncertainty,8,101,5
+Uncertainty,8,102,5
+Uncertainty,8,103,5
+Uncertainty,8,104,5
+Uncertainty,8,105,5
+Uncertainty,8,106,5
+Uncertainty,8,107,5
+Uncertainty,8,108,5
+Uncertainty,8,109,5
+Uncertainty,8,110,5
+Uncertainty,8,111,5
+Uncertainty,8,112,5
+Uncertainty,8,113,5
+Uncertainty,8,114,5
+Uncertainty,8,115,5
+Uncertainty,8,116,5
+Uncertainty,8,117,5
+Uncertainty,8,118,5
+Uncertainty,8,119,5
+Uncertainty,8,120,5
+Uncertainty,8,121,5
+Uncertainty,8,122,5
+Uncertainty,8,123,5
+Uncertainty,8,124,5
+Uncertainty,8,125,5
+Uncertainty,8,126,5
+Uncertainty,8,127,5
+Uncertainty,8,128,5
+Uncertainty,8,129,5
+Uncertainty,8,130,5
+Uncertainty,8,131,5
+Uncertainty,8,132,5
+Uncertainty,8,133,5
+Uncertainty,8,134,5
+Uncertainty,8,135,5
+Uncertainty,8,136,5
+Uncertainty,8,137,5
+Uncertainty,8,138,5
+Uncertainty,8,139,5
+Uncertainty,8,140,5
+Uncertainty,8,141,5
+Uncertainty,8,142,5
+Uncertainty,8,143,5
+Uncertainty,8,144,5
+Uncertainty,8,145,5
+Uncertainty,8,146,5
+Uncertainty,8,147,5
+Uncertainty,8,148,5
+Uncertainty,8,149,5
+Uncertainty,8,150,5
+Uncertainty,8,151,5
+Uncertainty,8,152,5
+Uncertainty,8,153,5
+Uncertainty,8,154,5
+Uncertainty,8,155,5
+Uncertainty,8,156,5
+Uncertainty,8,157,5
+Uncertainty,8,158,5
+Uncertainty,8,159,5
+Uncertainty,8,160,5
+Uncertainty,8,161,5
+Uncertainty,8,162,5
+Uncertainty,8,163,5
+Uncertainty,8,164,5
+Uncertainty,8,165,5
+Uncertainty,8,166,5
+Uncertainty,8,167,5
+Uncertainty,8,168,5
+Uncertainty,8,169,5
+Uncertainty,8,170,5
+Uncertainty,8,171,5
+Uncertainty,8,172,5
+Uncertainty,8,173,5
+Uncertainty,8,174,5
+Uncertainty,8,175,5
+Uncertainty,8,176,5
+Uncertainty,8,177,5
+Uncertainty,8,178,5
+Uncertainty,8,179,5
+Uncertainty,8,180,5
+Uncertainty,8,181,5
+Uncertainty,8,182,5
+Uncertainty,8,183,5
+Uncertainty,8,184,5
+Uncertainty,8,185,5
+Uncertainty,8,186,5
+Uncertainty,8,187,5
+Uncertainty,8,188,5
+Uncertainty,8,189,5
+Uncertainty,8,190,5
+Uncertainty,8,191,5
+Uncertainty,8,192,5
+Uncertainty,8,193,5
+Uncertainty,8,194,5
+Uncertainty,8,195,5
+Uncertainty,8,196,5
+Uncertainty,8,197,5
+Uncertainty,8,198,5
+Uncertainty,8,199,5
+Uncertainty,8,200,5
+Uncertainty,8,201,5
+Uncertainty,8,202,5
+Uncertainty,8,203,5
+Uncertainty,8,204,5
+Uncertainty,8,205,5
+Uncertainty,8,206,5
+Uncertainty,8,207,5
+Uncertainty,8,208,5
+Uncertainty,8,209,5
+Uncertainty,8,210,6
+Uncertainty,8,211,6
+Uncertainty,8,212,6
+Uncertainty,8,213,6
+Uncertainty,8,214,6
+Uncertainty,8,215,6
+Uncertainty,8,216,6
+Uncertainty,8,217,6
+Uncertainty,8,218,6
+Uncertainty,8,219,6
+Uncertainty,8,220,6
+Uncertainty,8,221,6
+Uncertainty,8,222,6
+Uncertainty,8,223,6
+Uncertainty,8,224,6
+Uncertainty,8,225,6
+Uncertainty,8,226,6
+Uncertainty,8,227,6
+Uncertainty,8,228,6
+Uncertainty,8,229,6
+Uncertainty,8,230,6
+Uncertainty,8,231,6
+Uncertainty,8,232,6
+Uncertainty,8,233,6
+Uncertainty,8,234,6
+Uncertainty,8,235,6
+Uncertainty,8,236,6
+Uncertainty,8,237,6
+Uncertainty,8,238,6
+Uncertainty,8,239,6
+Uncertainty,8,240,6
+Uncertainty,8,241,6
+Uncertainty,8,242,6
+Uncertainty,8,243,6
+Uncertainty,8,244,6
+Uncertainty,8,245,6
+Uncertainty,8,246,6
+Uncertainty,8,247,6
+Uncertainty,8,248,6
+Uncertainty,8,249,6
+Uncertainty,8,250,6
+Uncertainty,9,1,0
+Uncertainty,9,2,0
+Uncertainty,9,3,0
+Uncertainty,9,4,0
+Uncertainty,9,5,0
+Uncertainty,9,6,0
+Uncertainty,9,7,0
+Uncertainty,9,8,0
+Uncertainty,9,9,0
+Uncertainty,9,10,0
+Uncertainty,9,11,0
+Uncertainty,9,12,0
+Uncertainty,9,13,0
+Uncertainty,9,14,0
+Uncertainty,9,15,1
+Uncertainty,9,16,2
+Uncertainty,9,17,2
+Uncertainty,9,18,2
+Uncertainty,9,19,2
+Uncertainty,9,20,2
+Uncertainty,9,21,2
+Uncertainty,9,22,2
+Uncertainty,9,23,2
+Uncertainty,9,24,2
+Uncertainty,9,25,2
+Uncertainty,9,26,2
+Uncertainty,9,27,2
+Uncertainty,9,28,2
+Uncertainty,9,29,2
+Uncertainty,9,30,2
+Uncertainty,9,31,2
+Uncertainty,9,32,2
+Uncertainty,9,33,2
+Uncertainty,9,34,2
+Uncertainty,9,35,2
+Uncertainty,9,36,2
+Uncertainty,9,37,2
+Uncertainty,9,38,2
+Uncertainty,9,39,2
+Uncertainty,9,40,2
+Uncertainty,9,41,2
+Uncertainty,9,42,2
+Uncertainty,9,43,2
+Uncertainty,9,44,2
+Uncertainty,9,45,2
+Uncertainty,9,46,2
+Uncertainty,9,47,2
+Uncertainty,9,48,2
+Uncertainty,9,49,2
+Uncertainty,9,50,2
+Uncertainty,9,51,2
+Uncertainty,9,52,3
+Uncertainty,9,53,3
+Uncertainty,9,54,3
+Uncertainty,9,55,3
+Uncertainty,9,56,3
+Uncertainty,9,57,3
+Uncertainty,9,58,3
+Uncertainty,9,59,3
+Uncertainty,9,60,3
+Uncertainty,9,61,4
+Uncertainty,9,62,5
+Uncertainty,9,63,5
+Uncertainty,9,64,5
+Uncertainty,9,65,5
+Uncertainty,9,66,5
+Uncertainty,9,67,5
+Uncertainty,9,68,5
+Uncertainty,9,69,5
+Uncertainty,9,70,5
+Uncertainty,9,71,5
+Uncertainty,9,72,5
+Uncertainty,9,73,5
+Uncertainty,9,74,5
+Uncertainty,9,75,5
+Uncertainty,9,76,5
+Uncertainty,9,77,5
+Uncertainty,9,78,5
+Uncertainty,9,79,5
+Uncertainty,9,80,5
+Uncertainty,9,81,5
+Uncertainty,9,82,5
+Uncertainty,9,83,5
+Uncertainty,9,84,5
+Uncertainty,9,85,5
+Uncertainty,9,86,5
+Uncertainty,9,87,5
+Uncertainty,9,88,5
+Uncertainty,9,89,5
+Uncertainty,9,90,5
+Uncertainty,9,91,5
+Uncertainty,9,92,5
+Uncertainty,9,93,5
+Uncertainty,9,94,5
+Uncertainty,9,95,5
+Uncertainty,9,96,6
+Uncertainty,9,97,7
+Uncertainty,9,98,7
+Uncertainty,9,99,7
+Uncertainty,9,100,7
+Uncertainty,9,101,7
+Uncertainty,9,102,7
+Uncertainty,9,103,7
+Uncertainty,9,104,7
+Uncertainty,9,105,7
+Uncertainty,9,106,8
+Uncertainty,9,107,8
+Uncertainty,9,108,8
+Uncertainty,9,109,8
+Uncertainty,9,110,8
+Uncertainty,9,111,8
+Uncertainty,9,112,8
+Uncertainty,9,113,8
+Uncertainty,9,114,8
+Uncertainty,9,115,8
+Uncertainty,9,116,8
+Uncertainty,9,117,8
+Uncertainty,9,118,8
+Uncertainty,9,119,8
+Uncertainty,9,120,8
+Uncertainty,9,121,8
+Uncertainty,9,122,8
+Uncertainty,9,123,8
+Uncertainty,9,124,8
+Uncertainty,9,125,8
+Uncertainty,9,126,8
+Uncertainty,9,127,8
+Uncertainty,9,128,8
+Uncertainty,9,129,8
+Uncertainty,9,130,8
+Uncertainty,9,131,8
+Uncertainty,9,132,9
+Uncertainty,9,133,9
+Uncertainty,9,134,9
+Uncertainty,9,135,9
+Uncertainty,9,136,9
+Uncertainty,9,137,9
+Uncertainty,9,138,9
+Uncertainty,9,139,9
+Uncertainty,9,140,9
+Uncertainty,9,141,9
+Uncertainty,9,142,9
+Uncertainty,9,143,9
+Uncertainty,9,144,9
+Uncertainty,9,145,9
+Uncertainty,9,146,9
+Uncertainty,9,147,9
+Uncertainty,9,148,9
+Uncertainty,9,149,9
+Uncertainty,9,150,9
+Uncertainty,9,151,9
+Uncertainty,9,152,9
+Uncertainty,9,153,9
+Uncertainty,9,154,9
+Uncertainty,9,155,9
+Uncertainty,9,156,9
+Uncertainty,9,157,9
+Uncertainty,9,158,9
+Uncertainty,9,159,9
+Uncertainty,9,160,9
+Uncertainty,9,161,9
+Uncertainty,9,162,9
+Uncertainty,9,163,9
+Uncertainty,9,164,9
+Uncertainty,9,165,9
+Uncertainty,9,166,9
+Uncertainty,9,167,9
+Uncertainty,9,168,9
+Uncertainty,9,169,9
+Uncertainty,9,170,9
+Uncertainty,9,171,9
+Uncertainty,9,172,9
+Uncertainty,9,173,9
+Uncertainty,9,174,9
+Uncertainty,9,175,9
+Uncertainty,9,176,9
+Uncertainty,9,177,9
+Uncertainty,9,178,9
+Uncertainty,9,179,9
+Uncertainty,9,180,9
+Uncertainty,9,181,9
+Uncertainty,9,182,9
+Uncertainty,9,183,9
+Uncertainty,9,184,9
+Uncertainty,9,185,9
+Uncertainty,9,186,9
+Uncertainty,9,187,10
+Uncertainty,9,188,10
+Uncertainty,9,189,10
+Uncertainty,9,190,10
+Uncertainty,9,191,10
+Uncertainty,9,192,10
+Uncertainty,9,193,10
+Uncertainty,9,194,10
+Uncertainty,9,195,10
+Uncertainty,9,196,10
+Uncertainty,9,197,10
+Uncertainty,9,198,10
+Uncertainty,9,199,10
+Uncertainty,9,200,10
+Uncertainty,9,201,10
+Uncertainty,9,202,10
+Uncertainty,9,203,10
+Uncertainty,9,204,10
+Uncertainty,9,205,11
+Uncertainty,9,206,11
+Uncertainty,9,207,11
+Uncertainty,9,208,11
+Uncertainty,9,209,11
+Uncertainty,9,210,11
+Uncertainty,9,211,11
+Uncertainty,9,212,11
+Uncertainty,9,213,11
+Uncertainty,9,214,11
+Uncertainty,9,215,11
+Uncertainty,9,216,11
+Uncertainty,9,217,11
+Uncertainty,9,218,11
+Uncertainty,9,219,11
+Uncertainty,9,220,11
+Uncertainty,9,221,11
+Uncertainty,9,222,11
+Uncertainty,9,223,11
+Uncertainty,9,224,11
+Uncertainty,9,225,11
+Uncertainty,9,226,11
+Uncertainty,9,227,11
+Uncertainty,9,228,11
+Uncertainty,9,229,11
+Uncertainty,9,230,11
+Uncertainty,9,231,11
+Uncertainty,9,232,11
+Uncertainty,9,233,11
+Uncertainty,9,234,11
+Uncertainty,9,235,11
+Uncertainty,9,236,11
+Uncertainty,9,237,11
+Uncertainty,9,238,11
+Uncertainty,9,239,11
+Uncertainty,9,240,11
+Uncertainty,9,241,11
+Uncertainty,9,242,11
+Uncertainty,9,243,11
+Uncertainty,9,244,11
+Uncertainty,9,245,11
+Uncertainty,9,246,11
+Uncertainty,9,247,11
+Uncertainty,9,248,11
+Uncertainty,9,249,11
+Uncertainty,9,250,11

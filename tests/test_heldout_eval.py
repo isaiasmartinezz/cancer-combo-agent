@@ -2,7 +2,14 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from ccagent.heldout_eval import covers, null_gaps, score, summarize
+from ccagent.heldout_eval import (
+    covers,
+    null_gaps,
+    null_gaps_shared,
+    score,
+    summarize,
+    summarize_shared,
+)
 
 LINES = [f"L{i}" for i in range(10)]
 
@@ -59,3 +66,21 @@ def test_summary_counts_no_fit_and_dedupes_repeats():
 def test_empty_summary_has_no_scores():
     out = summarize([{"drugs": ["A", "B"], "predicted_responders": []}], T)
     assert out["tested"] == 0 and out["mean_gap"] is None and out["p_value"] is None
+
+
+def test_shared_null_is_one_when_every_line_has_the_same_value():
+    equal = truth({("A", "B"): [0.5] * 10})
+    s = score(["A", "B"], ["L0"], equal)
+    assert s.gap == pytest.approx(0.0)
+    null = null_gaps_shared([s], draws=200)
+    assert np.allclose(null, 0.0)
+    out = summarize_shared([{"drugs": ["A", "B"], "predicted_responders": ["L0"]}], equal)
+    assert out["p_value"] == 1.0
+
+
+def test_shared_null_gives_a_perfect_prediction_a_small_p():
+    s = score(["A", "B"], ["L0", "L1"], T)
+    null = null_gaps_shared([s], draws=5000)
+    assert (null >= s.gap).mean() < 0.05
+    out = summarize_shared([{"drugs": ["A", "B"], "predicted_responders": ["L0", "L1"]}], T)
+    assert out["p_value"] < 0.05

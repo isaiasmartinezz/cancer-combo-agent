@@ -45,6 +45,8 @@ METHODS = {  # name: (file pattern with {seed}, colour, line style)
     "Random from shortlist": ("runs/baselines/shortlist_random_joint_seed{seed}.csv",
                               "#9a9992", "--"),
     "Random": ("runs/baselines/random_joint_seed{seed}.csv", "#c3c2b7", ":"),
+    "Greedy (k=0)": ("runs/baselines/bo_greedy_joint_seed{seed}.csv", "#c47b2b", "--"),
+    "Uncertainty": ("runs/baselines/uncertainty_joint_seed{seed}.csv", "#d4537e", "-."),
 }
 LLM_RUN_IDS = {"SHELDON": "sheldon_joint_seed{seed}",
                "Agent + literature": "agent_real_none_joint_seed{seed}",
@@ -55,7 +57,11 @@ PAIRS = [("Agent + literature", "Bayesian optimization"),
          ("Agent + literature", "Agent, no literature"),
          ("SHELDON", "Agent + literature"),
          ("SHELDON", "Agent, no literature"),
-         ("Agent + literature", "Random from shortlist")]
+         ("Agent + literature", "Random from shortlist"),
+         # Explore/exploit trio: Greedy (k=0) / UCB (Bayesian optimization) / Uncertainty.
+         ("Greedy (k=0)", "Bayesian optimization"),
+         ("Uncertainty", "Bayesian optimization"),
+         ("Greedy (k=0)", "Uncertainty")]
 
 
 def load_runs() -> dict[str, dict[int, pd.DataFrame]]:
@@ -170,7 +176,11 @@ def paired_differences(table: pd.DataFrame) -> pd.DataFrame:
         wide = table[table["seed"].isin(SHARED_SEEDS)].pivot(index="seed", columns="method",
                                                              values=column)
         for a, b in PAIRS:
-            d = (wide[a] - wide[b]).to_numpy(dtype=float)
+            if a not in wide.columns or b not in wide.columns:
+                continue
+            d = (wide[a] - wide[b]).dropna().to_numpy(dtype=float)
+            if len(d) == 0:
+                continue
             boot = rng.choice(d, size=(BOOT, len(d)), replace=True).mean(axis=1)
             rows.append({"definition": "within-line" if column == "strong" else "pooled",
                          "comparison": f"{a} - {b}", "per_seed": list(d.astype(int)),

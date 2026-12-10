@@ -17,3 +17,9 @@ Random from shortlist,2,58,14,56
 Random,0,11,1,11
 Random,1,8,9,10
 Random,2,8,6,6
+Greedy (k=0),0,24,0,26
+Greedy (k=0),1,32,0,32
+Greedy (k=0),2,36,10,36
+Uncertainty,0,16,1,16
+Uncertainty,1,11,0,12
+Uncertainty,2,19,8,16

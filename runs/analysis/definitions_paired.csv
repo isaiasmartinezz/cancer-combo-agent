@@ -1,0 +1,21 @@
+definition,comparison,per_seed,mean
+joint_within_line,SHELDON - Bayesian optimization,"[34, 13, 9]",18.7
+joint_within_line,Agent + literature - Bayesian optimization,"[30, 5, 7]",14.0
+joint_within_line,"Agent, no literature - Bayesian optimization","[34, 15, -15]",11.3
+joint_within_line,SHELDON - Agent + literature,"[4, 8, 2]",4.7
+joint_within_line,"SHELDON - Agent, no literature","[0, -2, 24]",7.3
+joint,SHELDON - Bayesian optimization,"[28, 23, -10]",13.7
+joint,Agent + literature - Bayesian optimization,"[55, 11, -7]",19.7
+joint,"Agent, no literature - Bayesian optimization","[43, 10, -28]",8.3
+joint,SHELDON - Agent + literature,"[-27, 12, -3]",-6.0
+joint,"SHELDON - Agent, no literature","[-15, 13, 18]",5.3
+synergy,SHELDON - Bayesian optimization,"[34, 35, -10]",19.7
+synergy,Agent + literature - Bayesian optimization,"[62, 6, 4]",24.0
+synergy,"Agent, no literature - Bayesian optimization","[50, 10, -28]",10.7
+synergy,SHELDON - Agent + literature,"[-28, 29, -14]",-4.3
+synergy,"SHELDON - Agent, no literature","[-16, 25, 18]",9.0
+inhibition,SHELDON - Bayesian optimization,"[-10, 19, -28]",-6.3
+inhibition,Agent + literature - Bayesian optimization,"[28, -1, 17]",14.7
+inhibition,"Agent, no literature - Bayesian optimization","[-2, 6, -26]",-7.3
+inhibition,SHELDON - Agent + literature,"[-38, 20, -45]",-21.0
+inhibition,"SHELDON - Agent, no literature","[-8, 13, -2]",1.0
